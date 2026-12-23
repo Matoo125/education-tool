@@ -411,12 +411,15 @@ func _walk_input() -> Vector2:
 
 
 func test_music_loops_and_mutes() -> void:
+	for song in PlayMode.MUSIC:
+		check(ResourceLoader.exists(song), "%s is there" % song)
 	var play = PlayMode.new()
 	play.setup(sample())
 	root.add_child(play)
 	await _frames(2)
 	check(play.music_button.visible, "the music is there")
 	check(play.music.playing and play.music.stream.loop, "music plays and loops")
+	var first: AudioStream = play.music.stream
 	play.music_button.pressed.emit()
 	check(not play.music.playing, "the button turns the music off")
 	play.queue_free()
@@ -426,6 +429,7 @@ func test_music_loops_and_mutes() -> void:
 	root.add_child(play)
 	await _frames(2)
 	check(not play.music.playing, "it stays off in the next story")
+	check(play.music.stream != first, "the next story has another song")
 	play.music_button.pressed.emit()
 	check(play.music.playing, "the button turns it back on")
 	play.queue_free()

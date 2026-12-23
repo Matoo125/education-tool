@@ -14,8 +14,12 @@ const TouchStick = preload("res://scripts/touch_stick.gd")
 const JumpButton = preload("res://scripts/jump_button.gd")
 ## Prop kinds students can't stand in; a jump into them puts the student back.
 const WATER := ["river", "pond", "fountain"]
-## Made by scripts/make_music.py.
-const MUSIC := "res://audio/story_theme.ogg"
+## Made by scripts/make_music.py. Each story opened plays the next one.
+const MUSIC: Array[String] = [
+	"res://audio/lofi_sunny_walk.ogg",
+	"res://audio/lofi_window_seat.ogg",
+	"res://audio/lofi_bike_ride.ogg",
+]
 const MUSIC_VOLUME_DB := -12.0
 
 ## True on phones and tablets, and anywhere once the screen has been touched.
@@ -23,6 +27,7 @@ const MUSIC_VOLUME_DB := -12.0
 static var touch := OS.has_feature("mobile") or OS.has_feature("web_android") or OS.has_feature("web_ios")
 ## Whether music plays. Also kept between stories.
 static var music_on := true
+static var next_song := 0
 
 var story: Dictionary
 var exit_text := "Exit"
@@ -315,9 +320,11 @@ func _start_music() -> void:
 	music = AudioStreamPlayer.new()
 	music.volume_db = MUSIC_VOLUME_DB
 	add_child(music)
-	music_button.visible = ResourceLoader.exists(MUSIC)
+	var song := MUSIC[next_song]
+	next_song = (next_song + 1) % MUSIC.size()
+	music_button.visible = ResourceLoader.exists(song)
 	if music_button.visible:
-		music.stream = load(MUSIC)
+		music.stream = load(song)
 		music.stream.loop = true
 		_set_music(music_on)
 
