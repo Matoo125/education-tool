@@ -78,8 +78,9 @@ the right mouse button and dragging looks around. On a tablet, students walk
 with an on-screen joystick, jump with the round Jump button, drag to look
 around, pinch to zoom and tap to talk.
 
-Quiet lofi music plays during a story; the "Music" button at the top right turns it
-off, and it stays off in later stories until the app is closed.
+Quiet lofi music plays during a story; the "Music" button at the top right switches
+between music with drums, without drums, and off. The choice holds for later
+stories until the app is closed.
 
 The left panel lists problems to fix before playing, such as doors that lead
 nowhere or a story with no ending. Play tries the story straight from the
@@ -107,7 +108,7 @@ prints its link without calling Claude.
 
 ## Music
 
-The three lofi loops in `audio/` are written in code. Each story you open
+The three lofi loops in `audio/`, each with and without drums, are written in code. Each story you open
 plays the next one. To change a tune, edit its tempo, chords, melody and
 drums in `SONGS` in `scripts/make_music.py`, then:
 

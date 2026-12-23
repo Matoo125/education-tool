@@ -4,7 +4,8 @@
     python3 scripts/make_music.py            # writes godot/audio/lofi_*.ogg
 
 Each song is electric piano chords, bass, swung drums and a sparse melody,
-finished with tape wobble and a little vinyl crackle. Everything is mixed into
+finished with tape wobble and a little vinyl crackle. Each is also written
+without drums, as lofi_*_no_drums.ogg. Everything is mixed into
 a circular buffer: notes and echoes that ring past the end carry on at the
 start, so the loops have no seam.
 """
@@ -18,7 +19,7 @@ import soundfile
 
 RATE = 44100
 STEPS = 8  # Eighth notes in a bar.
-DRUMS = 0.55  # How loud the drums are; 0 leaves them out.
+DRUMS = 0.55  # How loud the drums are, in the versions that have them.
 OUT = Path(__file__).resolve().parent.parent / "godot" / "audio"
 
 NOTES = {"C": 0, "C#": 1, "D": 2, "D#": 3, "E": 4, "F": 5, "F#": 6,
@@ -164,7 +165,7 @@ def crackle(n: int, rng) -> np.ndarray:
     return band(dust, 900, 5000) + 0.0012 * band(rng.standard_normal((n, 2)), 400, 5000)
 
 
-def compose(song: dict) -> np.ndarray:
+def compose(song: dict, with_drums: bool) -> np.ndarray:
     chords, melody = song["chords"].split(), song["melody"]
     assert len(chords) == len(melody)
     rng = np.random.default_rng(7)
@@ -208,7 +209,8 @@ def compose(song: dict) -> np.ndarray:
             add(drums, hat(rng), when(i, step), (0.22 if step % 2 == 0 else 0.34) * DRUMS * rng.uniform(0.7, 1), 0.3)
 
     keys = reverb(keys, 0.3, rng)
-    mix = (keys + low) * duck[:, None] + reverb(drums, 0.08, rng)
+    beats = reverb(drums, 0.08, rng)
+    mix = (keys + low) * duck[:, None] + beats if with_drums else keys + low
     mix = tape_wobble(np.tanh(1.3 * mix), n / RATE)
     mix = band(mix, 30, 8500) + 0.12 * crackle(n, rng)
     mix *= 10 ** (-17 / 20) / np.sqrt((mix ** 2).mean())
@@ -216,9 +218,9 @@ def compose(song: dict) -> np.ndarray:
     return mix * min(1, 0.8 / peak)
 
 
-def render(name: str, folder: Path) -> str:
-    music = compose(SONGS[name])
-    path = folder / f"{name}.ogg"
+def render(name: str, with_drums: bool, folder: Path) -> str:
+    music = compose(SONGS[name], with_drums)
+    path = folder / f"{name}{'' if with_drums else '_no_drums'}.ogg"
     with soundfile.SoundFile(path, "w", RATE, 2, format="OGG", subtype="VORBIS") as file:
         # Short blocks: libsndfile can overflow the stack on one long write.
         for start in range(0, len(music), 4096):
@@ -231,9 +233,11 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=OUT, help="folder to write to")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
-    with ProcessPoolExecutor(len(SONGS)) as pool:
-        for line in pool.map(render, SONGS, [args.out] * len(SONGS)):
-            print(line)
+    with ProcessPoolExecutor() as pool:
+        jobs = [pool.submit(render, name, with_drums, args.out)
+                for name in SONGS for with_drums in (True, False)]
+        for job in jobs:
+            print(job.result())
 
 
 if __name__ == "__main__":
