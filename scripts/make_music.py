@@ -18,6 +18,7 @@ import soundfile
 
 RATE = 44100
 STEPS = 8  # Eighth notes in a bar.
+DRUMS = 0.55  # How loud the drums are; 0 leaves them out.
 OUT = Path(__file__).resolve().parent.parent / "godot" / "audio"
 
 NOTES = {"C": 0, "C#": 1, "D": 2, "D#": 3, "E": 4, "F": 5, "F#": 6,
@@ -122,7 +123,7 @@ def band(wave: np.ndarray, low: float, high: float) -> np.ndarray:
 
 def snare(rng) -> np.ndarray:
     t = times(0.3)
-    noise = band(rng.standard_normal(len(t)), 700, 4500) * np.exp(-t / 0.07)
+    noise = band(rng.standard_normal(len(t)), 500, 3000) * np.exp(-t / 0.07) * (1 - np.exp(-t / 0.004))
     return noise + 0.45 * np.sin(2 * np.pi * 185 * t) * np.exp(-t / 0.05)
 
 
@@ -172,7 +173,7 @@ def compose(song: dict) -> np.ndarray:
     n = int(round(len(chords) * bar * RATE))
     keys, low, drums = np.zeros((n, 2)), np.zeros((n, 2)), np.zeros((n, 2))
     duck = np.ones(n)
-    dip = 1 - 0.3 * np.exp(-times(0.4) / 0.1)
+    dip = 1 - 0.18 * np.exp(-times(0.4) / 0.1)
 
     def when(i: int, step: float) -> float:
         """Start of an eighth note in seconds; the off-beats swing late."""
@@ -198,13 +199,13 @@ def compose(song: dict) -> np.ndarray:
         assert step == STEPS, f"bar {i + 1} has {step} eighths"
 
         for step in song["kick"]:
-            add(drums, kick(), when(i, step), 0.42)
+            add(drums, kick(), when(i, step), 0.42 * DRUMS)
             at = (int(when(i, step) * RATE) + np.arange(len(dip))) % n
             duck[at] *= dip
         for step in song["snare"]:
-            add(drums, snare(rng), when(i, step) + 0.012, 0.42)
+            add(drums, snare(rng), when(i, step) + 0.012, 0.42 * DRUMS)
         for step in range(STEPS):
-            add(drums, hat(rng), when(i, step), (0.22 if step % 2 == 0 else 0.34) * rng.uniform(0.7, 1), 0.3)
+            add(drums, hat(rng), when(i, step), (0.22 if step % 2 == 0 else 0.34) * DRUMS * rng.uniform(0.7, 1), 0.3)
 
     keys = reverb(keys, 0.3, rng)
     mix = (keys + low) * duck[:, None] + reverb(drums, 0.08, rng)
