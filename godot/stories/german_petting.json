@@ -1,0 +1,1014 @@
+{
+	"title": "Darf ich dich streicheln?",
+	"intro": "V parku je dnes spousta zvířat a tvoje kamarádka Lea by nejradši pohladila všechna. Ví ale, že ne každé zvíře o to stojí. Zvířata v tomhle parku ti to řeknou sama. Ovšem jenom německy...",
+	"goal": "Zeptej se každého zvířete, jestli ho smíš pohladit, a zachovej se podle toho, co odpoví.",
+	"start_place": "park",
+	"start_pos": [
+		0,
+		15
+	],
+	"places": [
+		{
+			"id": "park",
+			"name": "Městský park",
+			"size": 38,
+			"props": [
+				{
+					"kind": "fountain",
+					"pos": [
+						0,
+						-3
+					]
+				},
+				{
+					"kind": "pond",
+					"pos": [
+						11,
+						9
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						7,
+						-10.5
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-11,
+						2
+					],
+					"rot": 90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-2,
+						11
+					],
+					"rot": 180
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-4,
+						-7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						4,
+						4
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-6,
+						9
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						10,
+						-5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-17,
+						-17
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-8,
+						-16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						2,
+						-17
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						12,
+						-16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						17,
+						-9
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						17,
+						1
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-17,
+						-4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-17,
+						10
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-10,
+						16.5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						6,
+						17
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-4,
+						2
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						5,
+						-5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						17,
+						16
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-16,
+						17
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						17.5,
+						-17
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						14.5,
+						11
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						8.5,
+						12.5
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-14,
+						-13
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-6,
+						-11
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						3,
+						8
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-13,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						12,
+						-11
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-2,
+						-12
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						14,
+						4
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-12.5,
+						-10.5
+					],
+					"color": "#c9772e"
+				},
+				{
+					"kind": "duck",
+					"pos": [
+						14,
+						13
+					],
+					"rot": 200,
+					"color": "#8a6a4a"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "lea",
+			"name": "Lea",
+			"place": "park",
+			"pos": [
+				2,
+				10
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Ahoj, já jsem Lea! Nejradši bych pohladila každé zvíře v parku. Jenže ne každé o to stojí. Proto se vždycky nejdřív zeptám: „Darf ich?“ Vezmi si moji kartičku, leží tady vedle mě, a zkus to taky.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Vezmu si ji!",
+							"next": -1
+						}
+					],
+					"unless": "petting_card"
+				},
+				{
+					"text": "Zeptej se psa Rexe, kočky Mimi, mého psa Bruna a kachny Emmy, jestli je smíš pohladit. A dobře poslouchej, co odpoví! Tak co, darfst du Rex streicheln?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja! Rex sagt: Ja, gern!",
+							"next": 2,
+							"requires": "petted_rex"
+						},
+						{
+							"text": "Ještě nevím, jdu se zeptat.",
+							"next": -1
+						}
+					],
+					"requires": "petting_card"
+				},
+				{
+					"text": "Schön! Und Mimi?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Nein. Mimi möchte Ruhe.",
+							"next": 3,
+							"requires": "respected_mimi"
+						},
+						{
+							"text": "Ještě nevím, jdu za ní.",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Aha! Und Bruno?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Jetzt ja! Bruno ist fertig.",
+							"next": 4,
+							"requires": "petted_bruno"
+						},
+						{
+							"text": "Ještě nevím, jdu za ním.",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Super! Und die Ente Emma?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Nein. Emma hat Angst. Ich schaue nur.",
+							"next": 5,
+							"requires": "respected_emma"
+						},
+						{
+							"text": "Ještě nevím, jdu za ní.",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Výborně! Ještě mi pověz: Mimi řekla „Nein, danke.“ Co uděláš?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Pohladím ji aspoň jednou, je přece tak hebká.",
+							"next": 6
+						},
+						{
+							"text": "Nechám ji být. Nein znamená ne.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "To by se Mimi nelíbilo. Její tělo patří jí, stejně jako tvoje patří tobě. Když někdo řekne „Nein“, co to znamená?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Přesně tak. A Bruno řekl „Jetzt nicht“. Znamená to, že ho nesmíš pohladit nikdy?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ano, nikdy.",
+							"next": 8
+						},
+						{
+							"text": "Ne, jenom teď ne. Počkám a zeptám se později.",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "Ale ne. „Jetzt“ znamená teď a „später“ později. Bruno zrovna jedl. Co tedy znamená „Jetzt nicht“?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Genau! Zeptat se, poslouchat a počkat. Takhle tě budou mít zvířata ráda. Vielen Dank!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen, Lea!",
+							"next": -1,
+							"ending": "Rex a Bruno se nechali pohladit, Mimi měla svůj klid a kachna Emma se přestala bát. Umíš teď německy požádat o dovolení (Darf ich dich streicheln? Darf ich Ihren Hund streicheln?) a rozumíš odpovědím Ja, gern!, Nein, danke a Jetzt nicht. A víš, že zvíře není hračka: nejdřív se zeptáme, cizího psa nehladíme bez svolení, na divoká zvířata se jen díváme a „ne“ platí, i když je to škoda."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "braun",
+			"name": "Frau Braun",
+			"place": "park",
+			"pos": [
+				-9,
+				5
+			],
+			"color": "#7b5ea7",
+			"lines": [
+				{
+					"text": "Guten Tag! Das ist Rex. Rex wohnt bei mir.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Leinu kartičku.)",
+							"next": -1
+						}
+					],
+					"unless": "petting_card"
+				},
+				{
+					"text": "Frag Rex! Halte die Hand hin. Langsam!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Frau Braun!",
+							"next": -1
+						}
+					],
+					"requires": "asked_braun"
+				},
+				{
+					"text": "Guten Tag! Das ist Rex. Rex wohnt bei mir.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Na nic se neptáš a rovnou Rexe pohladíš.)",
+							"next": 3
+						},
+						{
+							"text": "Darf ich deinen Hund streicheln?",
+							"next": 4
+						},
+						{
+							"text": "Darf ich Ihren Hund streicheln?",
+							"next": 5
+						}
+					],
+					"requires": "petting_card"
+				},
+				{
+					"text": "Stop! Rex tě nezná a Frau Braun také ne. Cizího psa nikdy nehladíme bez zeptání. Jak se na to zeptat, najdeš na kartičce.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Skoro! Frau Braun je dospělá a neznáte se, takže jí vykáš: místo „deinen“ řekni „Ihren“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Ja, gern! Aber frag auch Rex. Halte die Hand hin, langsam.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Mám Rexe rychle obejmout?",
+							"next": 6
+						},
+						{
+							"text": "Mám se zeptat i Rexe a pomalu mu nastavit ruku?",
+							"next": 7,
+							"sets": "asked_braun"
+						}
+					]
+				},
+				{
+					"text": "„Nein, nein! Langsam!“ Frau Braun řekla „frag auch Rex“: zeptej se i Rexe. A „halte die Hand hin“: nastav ruku, aby si tě mohl očichat.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Genau! Rex sagt dir, was er möchte.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Frau Braun!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "rex",
+			"name": "Rex",
+			"place": "park",
+			"pos": [
+				-7,
+				6.5
+			],
+			"color": "#a0703c",
+			"look": "dog",
+			"lines": [
+				{
+					"text": "Wuff!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Leinu kartičku.)",
+							"next": -1
+						}
+					],
+					"unless": "petting_card"
+				},
+				{
+					"text": "Wuff, wuff! (Rex tě poznává a vrtí ocasem.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Hallo, Rex!",
+							"next": -1
+						}
+					],
+					"requires": "petted_rex"
+				},
+				{
+					"text": "(Rex sedí u Frau Braun a zvědavě se na tebe dívá. Nejdřív se zeptej jí.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Jdeš za Frau Braun.)",
+							"next": -1
+						}
+					],
+					"unless": "asked_braun"
+				},
+				{
+					"text": "Wuff? (Rex se na tebe dívá.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Rychle ho chytíš kolem krku.)",
+							"next": 4
+						},
+						{
+							"text": "(Pomalu nastavíš ruku.) Darf ich dich streicheln?",
+							"next": 5
+						}
+					],
+					"requires": "petting_card"
+				},
+				{
+					"text": "Rex ucukne. Rychlý pohyb psa vyleká, i když je hodný. Zkus to „langsam“ a nejdřív se zeptej.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "(Rex ti očichá ruku a vrtí ocasem.) Wuff! Ja, gern!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Rex říká ne. Nechám ho být.",
+							"next": 6
+						},
+						{
+							"text": "Rex říká ano! (Pohladíš ho po boku.)",
+							"next": 7,
+							"sets": "petted_rex"
+						}
+					]
+				},
+				{
+					"text": "Ale ne! Rex řekl „Ja, gern!“, tedy „Ano, rád!“. A vrtí ocasem: „Er wedelt mit dem Schwanz.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Wuff! Das ist schön!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "(Rex se k tobě spokojeně přitiskne.)",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "mimi",
+			"name": "Mimi",
+			"place": "park",
+			"pos": [
+				7,
+				-8
+			],
+			"color": "#e08a3c",
+			"look": "cat",
+			"lines": [
+				{
+					"text": "Miau.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Leinu kartičku.)",
+							"next": -1
+						}
+					],
+					"unless": "petting_card"
+				},
+				{
+					"text": "(Mimi klidně leží na sluníčku a mhouří oči.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Necháš ji odpočívat.)",
+							"next": -1
+						}
+					],
+					"requires": "respected_mimi"
+				},
+				{
+					"text": "Miau. (Mimi leží u lavičky na sluníčku.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Darf ich dich streicheln?",
+							"next": 4
+						},
+						{
+							"text": "(Rovnou ji pohladíš.)",
+							"next": 3
+						}
+					],
+					"requires": "petting_card"
+				},
+				{
+					"text": "Mimi sebou trhne a uskočí. Nikdo nemá rád, když na něj někdo sáhne bez zeptání. Zkus se nejdřív zeptat.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Nein, danke. Ich möchte Ruhe.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "(Stejně ji pohladíš, je přece tak hebká.)",
+							"next": 5
+						},
+						{
+							"text": "Okay, Mimi. Kein Problem!",
+							"next": 7,
+							"sets": "respected_mimi"
+						},
+						{
+							"text": "Bitte, bitte! Nur einmal! (Prosím, jen jednou!)",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Mimi zasyčí a švihne ocasem. Řekla „Nein, danke“: Ne, děkuji. Když zvíře řekne ne, platí to.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Mimi odvrátí hlavu. Přemlouvání nepomůže: „Nein“ znamená ne, i když hezky poprosíš. Co jí odpovíš?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Danke! (Mimi spokojeně zamhouří oči. Je ráda, že má klid.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "(Potichu odejdeš.)",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "bruno",
+			"name": "Bruno",
+			"place": "park",
+			"pos": [
+				-11,
+				-9
+			],
+			"color": "#f4f4f0",
+			"look": "dog",
+			"lines": [
+				{
+					"text": "Knurps, knurps...",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Leinu kartičku.)",
+							"next": -1
+						}
+					],
+					"unless": "petting_card"
+				},
+				{
+					"text": "Wuff! (Bruno ti olízne ruku.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Hallo, Bruno!",
+							"next": -1
+						}
+					],
+					"requires": "petted_bruno"
+				},
+				{
+					"text": "(Bruno dojedl a sám k tobě přiběhne.) Wuff! Ich bin fertig. Jetzt darfst du mich streicheln!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Bruno pořád nechce. Nechám ho být.",
+							"next": 9
+						},
+						{
+							"text": "Teď už smím! (Pohladíš Bruna po zádech.)",
+							"next": 10,
+							"sets": "petted_bruno"
+						}
+					],
+					"requires": "respected_bruno"
+				},
+				{
+					"text": "(Bruno leží v trávě a křoupe mrkev.) Knurps, knurps...",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Darf ich dich streicheln?",
+							"next": 5
+						},
+						{
+							"text": "(Pohladíš ho po hlavě, zatímco jí.)",
+							"next": 4
+						}
+					],
+					"requires": "petting_card"
+				},
+				{
+					"text": "Bruno ztuhne a zavrčí. Psa, který jí, nikdy nerušíme: bojí se, že mu jídlo vezmeš. Zkus se nejdřív zeptat.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Jetzt nicht! Ich esse gerade.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bruno nechce nikdy. Odejdu a už se nevrátím.",
+							"next": 6
+						},
+						{
+							"text": "Gut, ich warte. Bis später!",
+							"next": 8,
+							"sets": "respected_bruno"
+						},
+						{
+							"text": "(Vezmeš mu mrkev, aby si tě všiml.)",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Tak zlé to není! „Jetzt nicht“ znamená teď ne. A „Ich esse gerade“: Zrovna jím. Zkus chvíli počkat. Jak se to řekne, najdeš na kartičce.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "To ne! Brát zvířeti jídlo je nebezpečné a nefér. Bruno řekl „Jetzt nicht“: teď ne. Co mu odpovíš?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Danke! Bis später! (Bruno spokojeně křoupe dál.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "(Chvíli počkáš opodál.)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Ale ano! „Ich bin fertig“ znamená Jsem hotový. A „Jetzt darfst du“: Teď smíš.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Wuff! Das ist schön! (Bruno vrtí ocasem.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Bruno!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "emma",
+			"name": "Ente Emma",
+			"place": "park",
+			"pos": [
+				9,
+				13.5
+			],
+			"color": "#f2efe6",
+			"look": "duck",
+			"lines": [
+				{
+					"text": "Quak! Quak!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Leinu kartičku.)",
+							"next": -1
+						}
+					],
+					"unless": "petting_card"
+				},
+				{
+					"text": "Quak! (Emma si v klidu čistí peří. Už se tě nebojí.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Díváš se na ni z dálky.)",
+							"next": -1
+						}
+					],
+					"requires": "respected_emma"
+				},
+				{
+					"text": "Quak! Quak! (Kachna Emma o krok ustoupí.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Běžíš k ní a zkusíš ji chytit.)",
+							"next": 3
+						},
+						{
+							"text": "Darf ich dich streicheln?",
+							"next": 4
+						}
+					],
+					"requires": "petting_card"
+				},
+				{
+					"text": "Emma s křikem uletí na vodu. Honit zvířata je pro ně děsivé: myslí si, že je chceš ulovit. Zůstaň stát a zkus se zeptat.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Nein! Ich habe Angst. Ich bin ein Wildtier.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Emma je unavená, protože je to domácí zvíře.",
+							"next": 5
+						},
+						{
+							"text": "Emma má strach, protože je to divoké zvíře.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "To ne. „Ich habe Angst“ znamená Mám strach. A „Wildtier“ je divoké zvíře. Obojí najdeš na kartičce.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Ja. Bitte komm nicht näher! (Prosím, nechoď blíž!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "(Jdeš pomalu blíž, třeba si zvykne.)",
+							"next": 7
+						},
+						{
+							"text": "Keine Angst, Emma. Ich schaue nur.",
+							"next": 8,
+							"sets": "respected_emma"
+						}
+					]
+				},
+				{
+					"text": "Emma zase ustoupí. Poprosila tě: „Komm nicht näher!“ Divoká zvířata se nehladí. Nejhezčí je dívat se na ně z dálky.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Danke! (Emma se uklidní a začne si čistit peří.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "(Tiše se díváš.)",
+							"next": -1
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "petting_card",
+			"name": "Kartička „Darf ich?“",
+			"place": "park",
+			"pos": [
+				4.5,
+				12
+			],
+			"color": "#f2c14e",
+			"description": "Darf ich ...? = Smím ...?   Darf ich dich streicheln? = Smím tě pohladit?\nDarf ich Ihren Hund streicheln? = Smím pohladit vašeho psa? (dospělým vykáme)\nJa, gern! = Ano, rád / ráda!   Nein, danke. = Ne, děkuji.\nJetzt nicht. = Teď ne.   später = později   Ich warte. = Počkám.\nIch esse gerade. = Zrovna jím.   Ich bin fertig. = Jsem hotový / hotová.\nIch möchte Ruhe. = Chci klid.   Ich habe Angst. = Mám strach.   Keine Angst! = Neboj se!\nfragen = ptát se   auch = také   die Hand = ruka   langsam = pomalu\nder Schwanz = ocas   wedeln = vrtět   das Wildtier = divoké zvíře\nKein Problem! = To nevadí!   Ich schaue nur. = Jenom se dívám.\nPamatuj: nejdřív se zeptej. A „Nein“ znamená ne."
+		}
+	]
+}

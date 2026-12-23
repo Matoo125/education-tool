@@ -1,0 +1,819 @@
+{
+	"title": "Kein Brot für Enten!",
+	"intro": "Tvůj kamarád Jonas chtěl udělat kachnám u rybníka radost a hodil jim chleba. Jenže kachna Paula teď smutně sedí na břehu a nejí. Co se jí stalo? Paula mluví jenom německy...",
+	"goal": "Zjisti, co je Paule, a pomoz Jonasovi dát kachnám něco, co jim neublíží.",
+	"start_place": "pondside",
+	"start_pos": [
+		0,
+		14
+	],
+	"places": [
+		{
+			"id": "pondside",
+			"name": "U rybníka",
+			"size": 36,
+			"props": [
+				{
+					"kind": "pond",
+					"pos": [
+						8,
+						4
+					]
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-9,
+						-11
+					],
+					"color": "#f2d16b"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						9,
+						-12
+					],
+					"color": "#e9d8b8"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-6,
+						11
+					],
+					"rot": 180
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						2,
+						0
+					],
+					"rot": -90
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-12,
+						-7.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-6,
+						-7.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						3,
+						9
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-16,
+						-16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						0,
+						-16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						16,
+						-16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						16,
+						-4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-16,
+						-2
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-16,
+						8
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-10,
+						16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						7,
+						16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						16,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-3,
+						-5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						16.5,
+						6
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-16.5,
+						15
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						11.5,
+						7
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						5,
+						1
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						12,
+						0.5
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-13,
+						3
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-5,
+						4
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						13,
+						11
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						4,
+						-9
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-12,
+						12
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						14,
+						-8
+					]
+				},
+				{
+					"kind": "duck",
+					"pos": [
+						12.5,
+						3
+					],
+					"rot": -90,
+					"color": "#8a6a4a"
+				},
+				{
+					"kind": "duck",
+					"pos": [
+						6,
+						8.5
+					],
+					"rot": 30,
+					"color": "#8a6a4a"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-9,
+						-8.4
+					],
+					"to": "kitchen",
+					"label": "Jonasova kuchyně"
+				}
+			]
+		},
+		{
+			"id": "kitchen",
+			"name": "Jonasova kuchyně",
+			"indoor": true,
+			"size": 14,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-4,
+						-6.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						0,
+						-6.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						4,
+						-6.2
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						4.8,
+						-1
+					],
+					"rot": 90,
+					"color": "#d9c7a3"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-5,
+						2
+					],
+					"rot": 90,
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-3.6,
+						2
+					],
+					"rot": 90
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						5.8,
+						3
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-5.8,
+						-4
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						5.6,
+						5.6
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-5.6,
+						5.6
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						5.8,
+						-5.6
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						6.6
+					],
+					"rot": 180,
+					"to": "pondside",
+					"label": "K rybníku"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "jonas",
+			"name": "Jonas",
+			"place": "pondside",
+			"pos": [
+				-2,
+				9
+			],
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Ahoj, já jsem Jonas! Hodil jsem kachnám chleba, aby měly radost. Ale Paula teď jen smutně sedí a nejí. Nerozumím jí, mluví německy. Vedle mě leží tabule o kachnách. Přečti si ji a zeptej se Pauly, co jí je, prosím!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Zeptám se jí.",
+							"next": -1
+						}
+					],
+					"unless": "duck_board"
+				},
+				{
+					"text": "Otto je najedený a já mezitím vylovil z vody všechen chleba. Ještě si to zopakujme, ať to můžu říct ostatním dětem. Jak se řekne: Žádný chleba pro kachny?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Viel Brot für Enten!",
+							"next": 2
+						},
+						{
+							"text": "Kein Brot für Enten!",
+							"next": 3
+						}
+					],
+					"requires": "fed_otto"
+				},
+				{
+					"text": "To by bylo „hodně chleba“! Slovo „viel“ znamená hodně. Jak se řekne žádný?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Kein Brot für Enten! A kolik jim smím dát vloček nebo hrášku?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Sehr viel.",
+							"next": 4
+						},
+						{
+							"text": "Nur wenig.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Radši ne. Otto říkal „nur wenig“. Co se zbytky jídla udělají s vodou v rybníce? Zkus to ještě jednou.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Nur wenig, jen trochu. A nejlíp je nechat kachny, ať si jídlo najdou samy. Děkuju, bez tebe bych to nezjistil!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen, Jonas!",
+							"next": -1,
+							"ending": "Paule se brzy ulevilo a Jonas od té doby říká všem dětem u rybníka: Kein Brot für Enten! Umíš teď německy jídlo (das Brot, die Haferflocken, die Erbsen, der Salat), slova gut, schlecht, viel, wenig a kein. A víš, že udělat zvířeti radost neznamená dát mu to, co chutná nám, ale to, co je dobré pro něj. Kachny si potravu najdou samy, a když už je krmíme, tak jen trochu a ničím, co jim škodí."
+						}
+					]
+				},
+				{
+					"text": "Vločky i hrášek máme doma v kuchyni, je to ten žlutý dům. Vyber tam něco pro Otta, ten ještě nejedl. Já zatím vylovím chleba z vody.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Jdu na to!",
+							"next": -1
+						}
+					],
+					"requires": "told_jonas"
+				},
+				{
+					"text": "Tak co říkala Paula?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Brot ist gut für Enten. Paula möchte viel Brot.",
+							"next": 8
+						},
+						{
+							"text": "Brot ist nicht gut für Enten. Ihr Bauch tut weh.",
+							"next": 9
+						}
+					],
+					"requires": "knows_food"
+				},
+				{
+					"text": "Vážně? Vždyť ho ani nedojedla. Paula řekla „Brot ist nicht gut für Enten“. Co znamená „nicht“?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Bolí ji břicho? Z mého chleba? To mě mrzí, to jsem nevěděl! Co tedy kachny jedí?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Schokolade und Brot.",
+							"next": 10
+						},
+						{
+							"text": "Haferflocken, Erbsen und Salat.",
+							"next": 11,
+							"sets": "told_jonas"
+						}
+					]
+				},
+				{
+					"text": "Čokoládu? To se mi nezdá. Paula řekla: „Enten essen Haferflocken, Erbsen und Salat.“ Najdi ta slova na tabuli.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "Ovesné vločky a hrášek máme doma v kuchyni, je to ten žlutý dům. Vyber tam něco pro Otta, ten ještě nejedl. Já zatím vylovím chleba z vody.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Jdu na to!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Paula sedí kousek odtud na břehu. Zeptej se jí, co jí je!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Už jdu.",
+							"next": -1
+						}
+					],
+					"requires": "duck_board"
+				}
+			]
+		},
+		{
+			"id": "paula",
+			"name": "Ente Paula",
+			"place": "pondside",
+			"pos": [
+				4,
+				7.5
+			],
+			"color": "#f2efe6",
+			"look": "duck",
+			"lines": [
+				{
+					"text": "Quak... Mein Bauch tut weh.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si přečti tabuli u rybníka.)",
+							"next": -1
+						}
+					],
+					"unless": "duck_board"
+				},
+				{
+					"text": "Quak! Danke! Kein Brot für Enten!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Kein Brot für Enten!",
+							"next": -1
+						}
+					],
+					"requires": "told_jonas"
+				},
+				{
+					"text": "Quak... Sag es Jonas, bitte: Brot ist nicht gut für Enten.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ich sage es Jonas!",
+							"next": -1
+						}
+					],
+					"requires": "knows_food"
+				},
+				{
+					"text": "Quak... Mein Bauch tut weh. Brot ist nicht gut für Enten.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Bolí tě hlava, protože chleba bylo málo?",
+							"next": 4
+						},
+						{
+							"text": "Bolí tě břicho, protože chleba není pro kachny dobrý?",
+							"next": 5
+						}
+					],
+					"requires": "duck_board"
+				},
+				{
+					"text": "Paula smutně zavrtí hlavou a opakuje: „Mein Bauch tut weh. Brot ist nicht gut für Enten.“ Najdi na tabuli slova „Bauch“ a „nicht gut“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Ja. Enten essen Haferflocken, Erbsen und Salat. Kein Brot, bitte!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Kachny jedí chleba, čokoládu a kukuřici.",
+							"next": 6
+						},
+						{
+							"text": "Kachny jedí ovesné vločky, hrášek a salát. Chleba ne.",
+							"next": 7,
+							"sets": "knows_food"
+						}
+					]
+				},
+				{
+					"text": "„Nein, nein! Kein Brot!“ Paula řekla: „Haferflocken, Erbsen und Salat.“ Najdi ta slova na tabuli.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Genau! Sag es Jonas, bitte!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, ich sage es Jonas!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "otto",
+			"name": "Ente Otto",
+			"place": "pondside",
+			"pos": [
+				11,
+				10
+			],
+			"color": "#8a6a4a",
+			"look": "duck",
+			"lines": [
+				{
+					"text": "Quak! Ich habe Hunger!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si přečti tabuli u rybníka.)",
+							"next": -1
+						}
+					],
+					"unless": "duck_board"
+				},
+				{
+					"text": "Quak! Ich bin satt. Danke!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Bitte, Otto!",
+							"next": -1
+						}
+					],
+					"requires": "fed_otto"
+				},
+				{
+					"text": "Quak! Ich habe Hunger! (Otto má hlad. Nejdřív ale zjisti, co se stalo Paule, ať mu nedáš něco špatného.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Jdeš za Paulou a za Jonasem.)",
+							"next": -1
+						}
+					],
+					"unless": "told_jonas"
+				},
+				{
+					"text": "Quak! Ich habe Hunger! Was hast du für mich?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Hier ist Brot!",
+							"next": 4,
+							"requires": "bread"
+						},
+						{
+							"text": "Hier ist Schokolade!",
+							"next": 5,
+							"requires": "chocolate"
+						},
+						{
+							"text": "Hier sind Haferflocken!",
+							"next": 6,
+							"requires": "oats",
+							"takes": "oats"
+						},
+						{
+							"text": "Hier sind Erbsen!",
+							"next": 6,
+							"requires": "peas",
+							"takes": "peas"
+						},
+						{
+							"text": "Hned ti něco přinesu z kuchyně.",
+							"next": -1
+						}
+					],
+					"requires": "duck_board"
+				},
+				{
+					"text": "Otto couvne: „Nein, danke! Kein Brot! Brot ist nicht gut für Enten.“ Podívej se na tabuli, co kachny jedí, a přines mu to z kuchyně.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Otto zavrtí hlavou: „Nein! Schokolade ist sehr schlecht für Tiere!“ Čokoláda je pro zvířata jedovatá. Podívej se na tabuli, co kachny jedí.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Mmm, lecker! Danke! Aber bitte nur wenig!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Mám ti toho nasypat hodně?",
+							"next": 7
+						},
+						{
+							"text": "Mám ti dát jen trochu?",
+							"next": 8,
+							"sets": "fed_otto"
+						}
+					]
+				},
+				{
+					"text": "„Nein! Nur wenig!“ Hodně je „viel“, málo je „wenig“. Když je jídla moc, zbytky ve vodě hnijí a škodí kachnám i rybám.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Ja, genau! Jetzt bin ich satt. Danke!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen, Otto!",
+							"next": -1
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "duck_board",
+			"name": "Tabule o kachnách",
+			"place": "pondside",
+			"pos": [
+				-4.5,
+				7.5
+			],
+			"color": "#9bbb59",
+			"description": "Was essen Enten? = Co jedí kachny?\ndas Brot = chléb   die Haferflocken = ovesné vločky   die Erbsen = hrášek\nder Salat = salát   der Mais = kukuřice   die Schokolade = čokoláda\ngut = dobrý   schlecht = špatný   lecker = dobrota\nBrot ist nicht gut für Enten. = Chléb není pro kachny dobrý.\nkein Brot = žádný chléb   viel = hodně   wenig = málo   nur wenig = jen trochu\nMein Bauch tut weh. = Bolí mě břicho.   Ich habe Hunger. = Mám hlad.\nIch bin satt. = Jsem sytý / sytá.   Sag es Jonas! = Řekni to Jonasovi!\nPamatuj: kachny si potravu najdou samy. Když už je krmíš, tak jen trochu a jen tím, co jim neškodí."
+		},
+		{
+			"id": "bread",
+			"name": "Brot (chléb)",
+			"place": "kitchen",
+			"pos": [
+				-2.5,
+				-3
+			],
+			"color": "#c98a4b",
+			"description": "Krajíc chleba. Das Brot = chléb. Lidem chutná, ale kachnám nacpe břicho a nemá v sobě nic, co potřebují."
+		},
+		{
+			"id": "oats",
+			"name": "Haferflocken (ovesné vločky)",
+			"place": "kitchen",
+			"pos": [
+				1.5,
+				-3
+			],
+			"color": "#e9d8b8",
+			"description": "Sáček ovesných vloček. Die Haferflocken = ovesné vločky. Podobají se semínkům, která kachny hledají samy."
+		},
+		{
+			"id": "peas",
+			"name": "Erbsen (hrášek)",
+			"place": "kitchen",
+			"pos": [
+				-1,
+				0.5
+			],
+			"color": "#6aa84f",
+			"description": "Miska hrášku. Die Erbsen = hrášek. Kachny mají zeleninu rády."
+		},
+		{
+			"id": "chocolate",
+			"name": "Schokolade (čokoláda)",
+			"place": "kitchen",
+			"pos": [
+				2.5,
+				1.5
+			],
+			"color": "#6b4226",
+			"description": "Tabulka čokolády. Die Schokolade = čokoláda. Pro lidi dobrota, pro zvířata jed!"
+		}
+	]
+}
