@@ -68,9 +68,9 @@ static func build_place(story: Dictionary, place_id: String, collected := {}, ed
 		_put(node, props[i])
 		root.add_child(node)
 		entities["prop:%d" % i] = node
-		if props[i]["kind"] == "bench":
+		if props[i]["kind"] == "bench" or props[i]["kind"] == "chair":
 			interactables.append({"kind": "seat", "id": i, "node": node,
-					"label": "Sit on the bench", "radius": 1.6})
+					"label": "Sit on the %s" % props[i]["kind"], "radius": 1.6})
 
 	var doors: Array = place["doors"]
 	for i in doors.size():
@@ -254,6 +254,45 @@ static func make_prop(kind: String, color: Color) -> StaticBody3D:
 			sphere(body, 0.45, Vector3(0, 0.85, 0), color)
 			sphere(body, 0.3, Vector3(0.25, 1.15, 0.1), color.lightened(0.08))
 			_cylinder_shape(body, 0.3, 1.2, Vector3(0, 0.6, 0))
+		"desk":
+			# A school desk for one: a wooden top on metal legs, with a shelf
+			# for bags underneath and a book and pencil on top.
+			box(body, Vector3(1.2, 0.06, 0.65), Vector3(0, 0.74, 0), color)
+			box(body, Vector3(1.1, 0.04, 0.5), Vector3(0, 0.5, -0.03), Color("#8a8d93"))
+			for x in [-0.55, 0.55]:
+				for z in [-0.27, 0.27]:
+					box(body, Vector3(0.05, 0.72, 0.05), Vector3(x, 0.36, z), Color("#6f737a"))
+			box(body, Vector3(0.34, 0.04, 0.26), Vector3(-0.25, 0.79, 0.05), Color("#c0504d"))
+			box(body, Vector3(0.32, 0.03, 0.03), Vector3(0.25, 0.785, 0.12), Color("#f2c14e"))
+			_box_shape(body, Vector3(1.2, 0.8, 0.65), Vector3(0, 0.4, 0))
+		"chair":
+			# Faces +z like a bench, so students sit looking the same way.
+			box(body, Vector3(0.46, 0.05, 0.44), Vector3(0, 0.48, 0), color)
+			box(body, Vector3(0.46, 0.36, 0.04), Vector3(0, 0.78, -0.21), color)
+			for x in [-0.2, 0.2]:
+				for z in [-0.19, 0.19]:
+					box(body, Vector3(0.04, 0.47, 0.04), Vector3(x, 0.235, z), Color("#6f737a"))
+			_box_shape(body, Vector3(0.46, 0.95, 0.46), Vector3(0, 0.475, 0))
+		"blackboard":
+			# Hangs against a wall, facing +z, with chalk writing and a tray.
+			box(body, Vector3(3.0, 1.3, 0.06), Vector3(0, 1.65, 0), color)
+			box(body, Vector3(3.16, 1.46, 0.04), Vector3(0, 1.65, -0.03), WOOD)
+			box(body, Vector3(3.0, 0.06, 0.16), Vector3(0, 0.98, 0.08), WOOD)
+			var chalk := Color("#eef2ea")
+			for line in [[-0.9, 2.05, 1.0], [-1.0, 1.82, 0.8], [-0.85, 1.59, 1.1], [0.75, 2.0, 0.9], [0.6, 1.5, 1.2]]:
+				box(body, Vector3(line[2], 0.035, 0.01), Vector3(line[0], line[1], 0.035), chalk, 0.15)
+			box(body, Vector3(0.09, 0.025, 0.025), Vector3(0.9, 1.025, 0.08), chalk)
+			_box_shape(body, Vector3(3.16, 2.3, 0.25), Vector3(0, 1.15, 0))
+		"locker":
+			# Three lockers side by side, doors facing +z.
+			for i in 3:
+				var x := -0.5 + i * 0.5
+				var shade := color if i % 2 == 0 else color.darkened(0.08)
+				box(body, Vector3(0.48, 1.9, 0.5), Vector3(x, 0.95, 0), shade)
+				for y in [1.6, 1.52, 1.44]:
+					box(body, Vector3(0.26, 0.03, 0.02), Vector3(x, y, 0.255), shade.darkened(0.35))
+				box(body, Vector3(0.04, 0.16, 0.04), Vector3(x + 0.15, 1.0, 0.26), Color("#c9ccd1"))
+			_box_shape(body, Vector3(1.5, 1.9, 0.5), Vector3(0, 0.95, 0))
 		_:
 			box(body, Vector3.ONE, Vector3(0, 0.5, 0), color)
 			_box_shape(body, Vector3.ONE, Vector3(0, 0.5, 0))

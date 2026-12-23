@@ -10,6 +10,7 @@ const VERSION := 1
 const PROP_KINDS: Array[String] = [
 	"house", "tree", "pine", "rock", "fence", "lamp",
 	"bench", "well", "crate", "table", "shelf", "plant",
+	"desk", "chair", "blackboard", "locker",
 	"pond", "river", "bridge", "fountain",
 	"dog", "cat", "chicken", "duck", "sheep", "cow", "rabbit", "fox", "owl",
 ]
@@ -23,6 +24,7 @@ const PROP_COLORS := {
 	"rock": "#9b9a92", "fence": "#a27a52", "lamp": "#3c3c46",
 	"bench": "#8c5b3c", "well": "#a9a297", "crate": "#ba8b50",
 	"table": "#8c5b3c", "shelf": "#7b4f33", "plant": "#50995b",
+	"desk": "#c9a06b", "chair": "#4f81bd", "blackboard": "#2f5240", "locker": "#5b8fc7",
 	"pond": "#3f8fcf", "river": "#3f8fcf", "bridge": "#8c5b3c", "fountain": "#b9b3a7",
 	"dog": "#a0703c", "cat": "#e08a3c", "chicken": "#f4f1ea", "duck": "#f2efe6",
 	"sheep": "#f1efe8", "cow": "#f4f4f0", "rabbit": "#c9b8a6", "fox": "#d9672b", "owl": "#8a6a4a",
@@ -32,6 +34,7 @@ const PROP_COLORS := {
 const PROP_RADIUS := {
 	"house": 2.4, "well": 1.2, "fence": 1.5, "rock": 1.0,
 	"table": 1.1, "shelf": 1.1, "bench": 0.9,
+	"desk": 0.8, "chair": 0.5, "blackboard": 1.5, "locker": 0.9,
 	"pond": 2.6, "river": 2.0, "bridge": 1.8, "fountain": 1.5,
 	"cow": 1.2, "sheep": 0.8, "dog": 0.7, "fox": 0.7,
 }

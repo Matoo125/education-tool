@@ -1,0 +1,1484 @@
+{
+	"title": "Mein erster Schultag",
+	"intro": "Tvoje rodina se na rok přestěhovala do Lindenbergu v Německu a dnes je tvůj první den v nové škole! Na školním dvoře je plno dětí a všechny mluví německy. Trochu německy už umíš, tak hurá do toho!",
+	"goal": "Najdi svou třídu 4b, pomoz spolužačce Leně, zvládni první hodinu u paní Schneiderové a objednej si oběd v jídelně.",
+	"start_place": "schulhof",
+	"start_pos": [
+		0,
+		11
+	],
+	"places": [
+		{
+			"id": "schulhof",
+			"name": "Školní dvůr (der Schulhof)",
+			"size": 34,
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-10,
+						-13
+					],
+					"color": "#f2e3c6"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-6,
+						-13
+					],
+					"color": "#f2e3c6"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-2,
+						-13
+					],
+					"color": "#f2e3c6"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						2,
+						-13
+					],
+					"color": "#f2e3c6"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						6,
+						-13
+					],
+					"color": "#f2e3c6"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						10,
+						-13
+					],
+					"color": "#f2e3c6"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-2,
+						-10.2
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						2,
+						-10.2
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-4,
+						-9
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						4,
+						-9
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-7,
+						2
+					],
+					"rot": 90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						7,
+						2
+					],
+					"rot": -90
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-9,
+						2
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						9.5,
+						-1
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-14,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						14,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-6,
+						15.5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						6,
+						15.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-15.5,
+						-14
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15.5,
+						-14
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-11,
+						16.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-8,
+						16.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						8,
+						16.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						11,
+						16.5
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-12,
+						9
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						12.5,
+						10
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-3,
+						14.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						3,
+						14.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-3,
+						7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						3,
+						7
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						-10.4
+					],
+					"rot": 0,
+					"to": "flur",
+					"label": "Schule"
+				}
+			]
+		},
+		{
+			"id": "flur",
+			"name": "Chodba (der Flur)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "locker",
+					"pos": [
+						-5.6,
+						-7.45
+					]
+				},
+				{
+					"kind": "locker",
+					"pos": [
+						-4.1,
+						-7.45
+					]
+				},
+				{
+					"kind": "locker",
+					"pos": [
+						-2.6,
+						-7.45
+					]
+				},
+				{
+					"kind": "locker",
+					"pos": [
+						2.6,
+						-7.45
+					]
+				},
+				{
+					"kind": "locker",
+					"pos": [
+						4.1,
+						-7.45
+					]
+				},
+				{
+					"kind": "locker",
+					"pos": [
+						5.6,
+						-7.45
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-0.5,
+						-6.8
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						0.6,
+						-6.9
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-6.9,
+						4.5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						6.9,
+						4.5
+					],
+					"rot": -90
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7.1,
+						-2.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7.1,
+						-2.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						-5.8
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						7,
+						-5.8
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "schulhof",
+					"label": "Schulhof"
+				},
+				{
+					"pos": [
+						-7.6,
+						0
+					],
+					"rot": 90,
+					"to": "klasse",
+					"label": "Klasse 4b"
+				},
+				{
+					"pos": [
+						7.6,
+						0
+					],
+					"rot": -90,
+					"to": "mensa",
+					"label": "Mensa"
+				}
+			]
+		},
+		{
+			"id": "klasse",
+			"name": "Třída 4b (die Klasse 4b)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "blackboard",
+					"pos": [
+						0,
+						-7.7
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-4.5,
+						-5.6
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-4.5,
+						-6.45
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-5,
+						-1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-5,
+						-0.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-3.6,
+						-1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.6,
+						-0.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						0.4,
+						-1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0.4,
+						-0.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						1.8,
+						-1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1.8,
+						-0.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-5,
+						1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-5,
+						2.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-3.6,
+						1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.6,
+						2.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						0.4,
+						1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0.4,
+						2.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						1.8,
+						1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1.8,
+						2.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-5,
+						4.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-5,
+						5.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-3.6,
+						4.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.6,
+						5.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						0.4,
+						4.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0.4,
+						5.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						1.8,
+						4.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1.8,
+						5.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						3
+					],
+					"rot": 90
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						6.8,
+						7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						6.9,
+						-2
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						7.6,
+						4
+					],
+					"rot": -90,
+					"to": "flur",
+					"label": "Flur"
+				}
+			]
+		},
+		{
+			"id": "mensa",
+			"name": "Školní jídelna (die Mensa)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "table",
+					"pos": [
+						-2,
+						-6.8
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						2,
+						-6.8
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						5,
+						-7.5
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-0.2,
+						-7.5
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						0.8,
+						-7.4
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-3,
+						1.5
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-3,
+						0.6
+					],
+					"rot": 0
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-3,
+						2.4
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-3,
+						5
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-3,
+						4.1
+					],
+					"rot": 0
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-3,
+						5.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3.5,
+						1.5
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						3.5,
+						0.6
+					],
+					"rot": 0
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						3.5,
+						2.4
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3.5,
+						5
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						3.5,
+						4.1
+					],
+					"rot": 0
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						3.5,
+						5.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						7,
+						-4
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						-4
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-7.6,
+						0
+					],
+					"rot": 90,
+					"to": "flur",
+					"label": "Flur"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "max",
+			"name": "Max",
+			"place": "schulhof",
+			"pos": [
+				-4,
+				3
+			],
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Die Klasse 4b ist drinnen, im Flur links. Frau Schneider ist sehr nett! (Paní Schneiderová je moc milá!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Bis später, Max! (Zatím ahoj!)",
+							"next": -1
+						}
+					],
+					"requires": "met_max"
+				},
+				{
+					"text": "Hallo! Bist du neu hier? Ich bin Max. Wie heißt du? (Jsi tu nový? Jak se jmenuješ?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Hallo, Max! Ich heiße …",
+							"next": 3
+						},
+						{
+							"text": "Ich bin neu. Tschüss!",
+							"next": 2
+						},
+						{
+							"text": "Danke, gut!",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Hm? Ich frage: Wie heißt du? (Ptám se, jak se jmenuješ. Odpověz: „Ich heiße …“)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Freut mich! (Těší mě!) Und wie alt bist du? (A kolik ti je?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich heiße zehn.",
+							"next": 4
+						},
+						{
+							"text": "Ich bin zehn Jahre alt.",
+							"next": 5
+						},
+						{
+							"text": "Es ist zehn Uhr.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Nein, nein! „Wie alt bist du?“ se ptá na věk. Řekni: „Ich bin … Jahre alt.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Ich bin auch zehn! Dann bist du in der Klasse 4b, wie ich. (Tak jsi ve 4.b, stejně jako já.) Die Klasse ist drinnen, im Flur links. (Třída je uvnitř, na chodbě vlevo.) Und schau: Bei der Bank dort liegt eine Wortliste für dich! (A koukni, tamhle u lavičky pro tebe leží slovníček!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Max!",
+							"next": -1,
+							"sets": "met_max"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "wagner",
+			"name": "Herr Wagner",
+			"place": "flur",
+			"pos": [
+				0,
+				-4.2
+			],
+			"color": "#6b8e5a",
+			"lines": [
+				{
+					"text": "Schnell, schnell! Die Klasse 4b ist links. Die Mensa ist rechts, aber erst um zwölf Uhr. (Jídelna je vpravo, ale až ve dvanáct.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Herr Wagner!",
+							"next": -1
+						}
+					],
+					"requires": "got_case"
+				},
+				{
+					"text": "Hallo! Brauchst du etwas? (Potřebuješ něco?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Haben Sie ein Federmäppchen? Lena sucht es. (Máte penál? Lena ho hledá.)",
+							"next": 2
+						},
+						{
+							"text": "Nein, danke.",
+							"next": -1
+						}
+					],
+					"requires": "lena_asked"
+				},
+				{
+					"text": "In meiner Kiste sind drei Federmäppchen: ein rotes, ein grünes und ein blaues. Welches ist Lenas Federmäppchen? (Které je Lenino?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Das rote.",
+							"next": 3
+						},
+						{
+							"text": "Das grüne.",
+							"next": 3
+						},
+						{
+							"text": "Das blaue.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Hm, das ist nicht Lenas Federmäppchen. Welche Farbe hat es? (Jakou má barvu?) Schau in die Wortliste! (Podívej se do slovníčku!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Ah, das blaue mit Sternen! Bitte schön. (Tady máš.) Und jetzt schnell in die Klasse! (A teď rychle do třídy!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Vielen Dank, Herr Wagner! (Moc děkuju!)",
+							"next": -1,
+							"gives": "federmaeppchen",
+							"sets": "got_case"
+						}
+					]
+				},
+				{
+					"text": "Guten Morgen! Ich bin Herr Wagner, der Hausmeister. (Dobré ráno, jsem pan Wagner, školník.) Suchst du etwas? (Hledáš něco?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wo ist die Klasse 4b, bitte? (Kde je třída 4b, prosím?)",
+							"next": 6
+						},
+						{
+							"text": "Nein, danke. Auf Wiedersehen!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Die Klasse 4b? Hier links! (Tady vlevo!) Und die Mensa ist rechts. (A jídelna je vpravo.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke schön!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "klasse",
+			"pos": [
+				-1.6,
+				-3.2
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Danke noch einmal! Jetzt habe ich alles. Psst, Frau Schneider beginnt! (Psst, paní Schneiderová začíná!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay!",
+							"next": -1
+						}
+					],
+					"requires": "helped_lena"
+				},
+				{
+					"text": "Mein Federmäppchen! Wo war es? (Můj penál! Kde byl?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Herr Wagner hatte es. Hier, bitte! (Měl ho pan Wagner. Tady, prosím!)",
+							"next": 2,
+							"takes": "federmaeppchen",
+							"sets": "helped_lena"
+						}
+					],
+					"requires": "federmaeppchen"
+				},
+				{
+					"text": "Danke, du bist super! Komm, setz dich neben mich. (Pojď, sedni si vedle mě.) Und jetzt sprich mit Frau Schneider. (A teď si promluv s paní Schneiderovou.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern! (Rád/a!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Hat Herr Wagner mein Federmäppchen? Es ist blau, mit Sternen. Er ist im Flur.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich gehe zu ihm. (Jdu za ním.)",
+							"next": -1
+						}
+					],
+					"requires": "lena_asked"
+				},
+				{
+					"text": "Hallo! Ich bin Lena. Oh nein, wo ist mein Federmäppchen? (Kde je můj penál?) Ich habe keinen Stift, keinen Bleistift, kein Lineal… nichts!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wie ist dein Federmäppchen? (Jaký je tvůj penál?)",
+							"next": 5
+						},
+						{
+							"text": "Ich helfe dir! (Pomůžu ti!)",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Es ist blau, mit Sternen! (Je modrý, s hvězdičkami!) Vielleicht hat es Herr Wagner, der Hausmeister. Er ist im Flur. (Možná ho má pan Wagner, školník. Je na chodbě.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich frage Herrn Wagner. (Zeptám se pana Wagnera.)",
+							"next": -1,
+							"sets": "lena_asked"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "schneider",
+			"name": "Frau Schneider",
+			"place": "klasse",
+			"pos": [
+				2.6,
+				-5.2
+			],
+			"color": "#8064a2",
+			"lines": [
+				{
+					"text": "Jetzt ist Mittagspause. Geh in die Mensa! (Teď je polední přestávka. Jdi do jídelny!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Frau Schneider!",
+							"next": -1
+						}
+					],
+					"requires": "lesson_done"
+				},
+				{
+					"text": "Guten Morgen! Du bist neu, oder? Ich bin Frau Schneider, die Lehrerin. Wir beginnen gleich, aber Lena hat ein Problem. Sprich bitte mit ihr! (Hned začneme, ale Lena má problém. Promluv si s ní, prosím!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay, Frau Schneider.",
+							"next": -1
+						}
+					],
+					"unless": "helped_lena"
+				},
+				{
+					"text": "Schau auf den Stundenplan. Heute ist Montag. Was haben wir in der ersten Stunde? (Podívej se na rozvrh. Dnes je pondělí. Co máme první hodinu?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich habe keinen Stundenplan. (Nemám rozvrh.)",
+							"next": 3,
+							"unless": "stundenplan"
+						},
+						{
+							"text": "In der ersten Stunde haben wir Deutsch.",
+							"next": 4,
+							"requires": "stundenplan"
+						},
+						{
+							"text": "In der ersten Stunde haben wir Mathe.",
+							"next": 5,
+							"requires": "stundenplan"
+						},
+						{
+							"text": "In der ersten Stunde haben wir Kunst.",
+							"next": 4,
+							"requires": "stundenplan"
+						}
+					],
+					"requires": "introduced"
+				},
+				{
+					"text": "Der Stundenplan liegt dort, vor meinem Tisch. Hol ihn bitte! (Rozvrh leží tamhle před mým stolem. Dojdi si pro něj, prosím!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, sofort! (Ano, hned!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Nein, schau noch einmal: Montag, die erste Stunde. (Pondělí, první hodina.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Richtig, Mathe! Und noch eine Frage. Was ist das? (A ještě jedna otázka. Co je tohle?) *Paní Schneiderová ukazuje na tabuli.*",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Das ist der Stift.",
+							"next": 6
+						},
+						{
+							"text": "Das ist die Tafel.",
+							"next": 7
+						},
+						{
+							"text": "Das ist das Heft.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Nein, schau genau! Sie ist groß und grün, und ich schreibe mit Kreide darauf. (Je velká a zelená a píšu na ni křídou.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Sehr gut! Und wenn du etwas nicht verstehst, was sagst du? (A když něčemu nerozumíš, co řekneš?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Guten Appetit!",
+							"next": 8
+						},
+						{
+							"text": "Wie bitte? Ich verstehe das nicht.",
+							"next": 9
+						},
+						{
+							"text": "Ich habe Hunger.",
+							"next": 8
+						}
+					]
+				},
+				{
+					"text": "Haha, das sagt man später, in der Mensa! (To se říká až potom, v jídelně!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Perfekt! Du lernst schnell. (Učíš se rychle.) *Hodiny utečou jako voda: matika, němčina, tělocvik…* Rrrring! Es ist zwölf Uhr. Mittagspause! Geh in die Mensa. (Je dvanáct. Polední přestávka! Jdi do jídelny.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Super! Bis später, Frau Schneider!",
+							"next": -1,
+							"sets": "lesson_done"
+						}
+					]
+				},
+				{
+					"text": "So, alle sind da. Guten Morgen, Klasse 4b! Wir haben heute ein neues Kind in der Klasse. Bitte stell dich vor! (Dnes máme ve třídě nové dítě. Představ se, prosím!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Gute Nacht! Ich bin Tschechien.",
+							"next": 11
+						},
+						{
+							"text": "Guten Morgen! Ich heiße … Ich bin zehn Jahre alt. Ich komme aus Tschechien.",
+							"next": 12
+						},
+						{
+							"text": "Tschüss! Ich habe zehn Jahre.",
+							"next": 11
+						}
+					]
+				},
+				{
+					"text": "Hm, nicht ganz. (Ne úplně.) Ráno se zdraví „Guten Morgen“, věk řekneš „Ich bin … Jahre alt“ a odkud jsi „Ich komme aus …“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 10
+						}
+					]
+				},
+				{
+					"text": "Willkommen in der Klasse 4b! (Vítej ve 4.b!) Alle: „Hallo!“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Hallo! (Ahoj všichni!)",
+							"next": 2,
+							"sets": "introduced"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "yilmaz",
+			"name": "Frau Yilmaz",
+			"place": "mensa",
+			"pos": [
+				0,
+				-5.2
+			],
+			"color": "#f2c14e",
+			"lines": [
+				{
+					"text": "Hallo! Die Mensa ist noch zu. Das Mittagessen gibt es um zwölf Uhr. (Jídelna je ještě zavřená. Oběd je ve dvanáct.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay, bis später!",
+							"next": -1
+						}
+					],
+					"unless": "lesson_done"
+				},
+				{
+					"text": "Hallo! Ich bin Frau Yilmaz, die Köchin. Heute gibt es Gemüsesuppe, Nudeln mit Tomatensoße oder Reis mit Bohnen. Was möchtest du? (Co si dáš?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich möchte die Gemüsesuppe, bitte.",
+							"next": 3
+						},
+						{
+							"text": "Ich bin die Nudeln.",
+							"next": 2
+						},
+						{
+							"text": "Ich möchte die Nudeln, bitte.",
+							"next": 3
+						},
+						{
+							"text": "Ich möchte Reis mit Bohnen, bitte.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Haha! Du bist doch keine Nudel! (Přece nejsi nudle!) Sag: „Ich möchte …, bitte.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Gute Wahl! (Dobrá volba!) Und was möchtest du trinken? (A co si dáš k pití?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Wasser, bitte.",
+							"next": 5
+						},
+						{
+							"text": "Einen Teller, bitte.",
+							"next": 4
+						},
+						{
+							"text": "Apfelsaft, bitte.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Einen Teller? Den bekommst du sowieso! (Talíř dostaneš tak jako tak!) Ich frage: Was möchtest du trinken?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Hier, bitte schön! Guten Appetit! (Dobrou chuť!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke schön! Guten Appetit!",
+							"next": -1,
+							"ending": "Sedneš si s tácem ke stolu k Leně a Maxovi. „Und? Wie war dein erster Schultag?“ ptá se Max. „Super!“ odpovíš s plnou pusou. Dnes ses naučil/a představit se, ptát se na cestu, číst rozvrh, pojmenovat věci ve třídě a objednat si oběd. Bis morgen, Klasse 4b! (Zítra na viděnou, 4.b!)"
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "wortliste",
+			"name": "Slovníček: die Schule",
+			"place": "schulhof",
+			"pos": [
+				5,
+				4.5
+			],
+			"color": "#f2c14e",
+			"description": "VE TŘÍDĚ: die Schule = škola, die Klasse = třída, die Lehrerin = učitelka, die Tafel = tabule, der Tisch = stůl, der Stuhl = židle, der Stift = pero, der Bleistift = tužka, das Heft = sešit, das Buch = kniha, das Lineal = pravítko, das Federmäppchen = penál\nBARVY: rot = červená, blau = modrá, grün = zelená, gelb = žlutá\nPŘEDMĚTY: Mathe = matematika, Deutsch = němčina, Kunst = výtvarka, Musik = hudebka, Sport = tělocvik\nVĚTY: Ich heiße … = Jmenuji se …   Ich bin zehn Jahre alt. = Je mi deset let.   Ich komme aus Tschechien. = Jsem z Česka.\nWo ist …? = Kde je …?   links = vlevo, rechts = vpravo\nWie bitte? = Prosím? (když neslyšíš)   Ich verstehe das nicht. = Nerozumím tomu.   Ich möchte …, bitte. = Chtěl/a bych …, prosím.\nTip: V němčině se všechna podstatná jména píšou s velkým písmenem: der Stift, die Tafel, das Heft."
+		},
+		{
+			"id": "stundenplan",
+			"name": "Stundenplan (rozvrh) třídy 4b",
+			"place": "klasse",
+			"pos": [
+				-4.5,
+				-4
+			],
+			"color": "#4bacc6",
+			"description": "Montag: 1. Mathe, 2. Deutsch, 3. Sport\nDienstag: 1. Deutsch, 2. Musik, 3. Mathe\nMittwoch: 1. Kunst, 2. Mathe, 3. Deutsch\nDonnerstag: 1. Sport, 2. Deutsch, 3. Musik\nFreitag: 1. Musik, 2. Kunst, 3. Mathe\n\nMontag = pondělí, Dienstag = úterý, Mittwoch = středa, Donnerstag = čtvrtek, Freitag = pátek.\ndie erste Stunde = první hodina, die zweite Stunde = druhá hodina."
+		},
+		{
+			"id": "federmaeppchen",
+			"name": "Lenin penál (das Federmäppchen)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#4f81bd",
+			"description": "Modrý penál s hvězdičkami. Uvnitř je ein Bleistift (tužka), zwei Stifte (dvě pera), ein Lineal (pravítko) und ein Radiergummi (guma)."
+		}
+	]
+}

@@ -40,6 +40,7 @@ func _run() -> void:
 		"test_new_ids_are_unique",
 		"test_every_place_builds",
 		"test_water_and_weather_build",
+		"test_school_props_build",
 		"test_animals_build",
 	]:
 		current = test
@@ -258,6 +259,24 @@ func test_water_and_weather_build() -> void:
 	story["places"][0]["indoor"] = true
 	var room := Builder.build_place(story, "a")
 	check(room.get_children().filter(func(n): return n.get_script() == Builder.Drifter).is_empty(), "rooms have no clouds")
+	room.free()
+
+
+func test_school_props_build() -> void:
+	var props := []
+	for kind in ["desk", "chair", "blackboard", "locker"]:
+		check(StoryData.PROP_KINDS.has(kind), "%s is a prop kind" % kind)
+		props.append({"kind": kind, "pos": [props.size() * 3, 0], "rot": 0, "color": StoryData.PROP_COLORS[kind]})
+	var story := StoryData.normalized({"places": [{"id": "a", "indoor": true, "props": props}]})
+	check(story["places"][0]["props"][0]["kind"] == "desk", "school props stay what they are")
+	var room := Builder.build_place(story, "a")
+	var entities: Dictionary = room.get_meta("entities")
+	for i in props.size():
+		var body: Node = entities["prop:%d" % i]
+		var shapes := body.get_children().filter(func(n): return n is CollisionShape3D)
+		check(not shapes.is_empty(), "the %s is solid" % props[i]["kind"])
+	var seats: Array = room.get_meta("interactables").filter(func(e): return e["kind"] == "seat")
+	check(seats.size() == 1 and seats[0]["id"] == 1, "chairs can be sat on, desks can't")
 	room.free()
 
 
