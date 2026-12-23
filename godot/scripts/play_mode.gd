@@ -14,10 +14,15 @@ const TouchStick = preload("res://scripts/touch_stick.gd")
 const JumpButton = preload("res://scripts/jump_button.gd")
 ## Prop kinds students can't stand in; a jump into them puts the student back.
 const WATER := ["river", "pond", "fountain"]
+## Made by scripts/make_music.py.
+const MUSIC := "res://audio/story_theme.ogg"
+const MUSIC_VOLUME_DB := -12.0
 
 ## True on phones and tablets, and anywhere once the screen has been touched.
 ## Kept between stories, so the joystick stays after "Play again".
 static var touch := OS.has_feature("mobile") or OS.has_feature("web_android") or OS.has_feature("web_ios")
+## Whether music plays. Also kept between stories.
+static var music_on := true
 
 var story: Dictionary
 var exit_text := "Exit"
@@ -37,6 +42,8 @@ var goal_label: Label
 var backpack: HFlowContainer
 var prompt: Button
 var exit_button: Button
+var music: AudioStreamPlayer
+var music_button: Button
 var stick: Control
 var jump_button: Control
 var toasts: VBoxContainer
@@ -62,6 +69,7 @@ func _ready() -> void:
 	player.seat_changed.connect(_update_prompt)
 	player.splashed.connect(_toast.bind("Splash! The water is too deep."))
 	_build_hud()
+	_start_music()
 	if touch:
 		_use_touch()
 	_start()
@@ -303,6 +311,26 @@ func _restart() -> void:
 	_start()
 
 
+func _start_music() -> void:
+	music = AudioStreamPlayer.new()
+	music.volume_db = MUSIC_VOLUME_DB
+	add_child(music)
+	music_button.visible = ResourceLoader.exists(MUSIC)
+	if music_button.visible:
+		music.stream = load(MUSIC)
+		music.stream.loop = true
+		_set_music(music_on)
+
+
+func _set_music(on: bool) -> void:
+	music_on = on
+	music_button.text = "Music: on" if on else "Music: off"
+	if not on:
+		music.stop()
+	elif not music.playing:
+		music.play()
+
+
 # HUD -------------------------------------------------------------------------
 
 func _build_hud() -> void:
@@ -349,6 +377,11 @@ func _build_hud() -> void:
 	goal_box.add_child(backpack)
 
 	top.add_child(_spacer(true, false))
+	music_button = Button.new()
+	music_button.focus_mode = Control.FOCUS_NONE
+	music_button.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
+	music_button.pressed.connect(func(): _set_music(not music_on))
+	top.add_child(music_button)
 	exit_button = Button.new()
 	exit_button.text = exit_text
 	exit_button.focus_mode = Control.FOCUS_NONE

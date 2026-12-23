@@ -78,6 +78,9 @@ the right mouse button and dragging looks around. On a tablet, students walk
 with an on-screen joystick, jump with the round Jump button, drag to look
 around, pinch to zoom and tap to talk.
 
+Quiet music plays during a story; the "Music" button at the top right turns it
+off, and it stays off in later stories until the app is closed.
+
 The left panel lists problems to fix before playing, such as doors that lead
 nowhere or a story with no ending. Play tries the story straight from the
 editor.
@@ -101,6 +104,16 @@ class: the checks can tell that it works, not that it teaches well.
 
 `python3 scripts/make_story.py --check story.json` checks a story file and
 prints its link without calling Claude.
+
+## Music
+
+`audio/story_theme.ogg` is a 32-second loop written in code. To change the
+tune, edit the chords and melody at the top of `scripts/make_music.py`, then:
+
+```sh
+pip install numpy soundfile
+python3 scripts/make_music.py
+```
 
 ## Story files
 
