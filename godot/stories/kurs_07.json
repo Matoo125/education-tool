@@ -1,0 +1,1374 @@
+{
+	"title": "Kurs 7: Wir kochen zusammen!",
+	"intro": "Je sobota a k tobě domů do Lindenbergu přišli spolužáci Lena a Max. Dnes spolu uvaříte oběd: nudle s rajčatovou omáčkou a salát! Máma vám dala peníze na nákup a v kuchyni leží slovníček z Deutschkursu pana Schulze.",
+	"goal": "Zjisti, co na oběd chybí, nakup to v supermarketu a pomoz Leně a Maxovi v kuchyni.",
+	"start_place": "kueche",
+	"start_pos": [
+		0,
+		4.5
+	],
+	"places": [
+		{
+			"id": "kueche",
+			"name": "Vaše kuchyně (die Küche)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-5,
+						-7.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						0,
+						-7.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						5,
+						-7.2
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-7,
+						-3.5
+					],
+					"rot": 90,
+					"color": "#d9d9d9"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-7,
+						-1.2
+					],
+					"rot": 90,
+					"color": "#d9d9d9"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-6.8,
+						-6.6
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-2.4,
+						-6.8
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3,
+						1
+					],
+					"color": "#d9c7a3"
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						2.4,
+						0.15
+					],
+					"rot": 0
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3.6,
+						0.15
+					],
+					"rot": 0
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3,
+						1.85
+					],
+					"rot": 180
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						4.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						7,
+						-2
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "strasse",
+					"label": "Straße"
+				}
+			]
+		},
+		{
+			"id": "strasse",
+			"name": "Lindenstraße",
+			"size": 34,
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-13,
+						-13
+					],
+					"color": "#e8b4a8"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-8,
+						-13
+					],
+					"color": "#f2e3c6"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-3,
+						-13
+					],
+					"color": "#9cc3e0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						3,
+						-13
+					],
+					"color": "#f0c9a0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						8,
+						-13
+					],
+					"color": "#9bbb59"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						13,
+						-13
+					],
+					"color": "#e8b4a8"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-10,
+						-10.2
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-6,
+						-10.2
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6,
+						-9.8
+					],
+					"color": "#9bbb59"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						10.2,
+						-9.8
+					],
+					"color": "#c0504d"
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-4,
+						-8
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						4,
+						-8
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-3,
+						8
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						3,
+						8
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-5.5,
+						1
+					],
+					"rot": 90
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-8.5,
+						1
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						9.5,
+						0
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						-5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						-5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-13,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						13,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-5,
+						15.5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						5,
+						15.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-15.5,
+						-15
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15.5,
+						-15
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-10,
+						16.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						10,
+						16.5
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						12,
+						10
+					]
+				},
+				{
+					"kind": "cat",
+					"pos": [
+						5,
+						6
+					],
+					"rot": -120,
+					"color": "#f4f1ea"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-8,
+						-10.4
+					],
+					"rot": 0,
+					"to": "kueche",
+					"label": "Zuhause (domů)"
+				},
+				{
+					"pos": [
+						8,
+						-10.4
+					],
+					"rot": 0,
+					"to": "supermarkt",
+					"label": "Supermarkt"
+				}
+			]
+		},
+		{
+			"id": "supermarkt",
+			"name": "Supermarket (der Supermarkt)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-5,
+						-7.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-2.5,
+						-7.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						2.5,
+						-7.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						5,
+						-7.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.2,
+						-4
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-1.5,
+						-3.5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						1.5,
+						-3.5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.8,
+						2.5
+					],
+					"color": "#c0504d"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.8,
+						3.7
+					],
+					"color": "#9bbb59"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.8,
+						4.9
+					],
+					"color": "#f2c14e"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.8,
+						1.3
+					],
+					"color": "#e46c0a"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-6.8,
+						3
+					],
+					"rot": 90,
+					"color": "#4f81bd"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-6.8,
+						5.4
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-1
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						7,
+						-5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						-0.8
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "strasse",
+					"label": "Straße"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "kueche",
+			"pos": [
+				-4.5,
+				-4.5
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Das Mittagessen ist fertig: Nudeln mit Tomatensoße und Salat! Komm, setz dich! (Pojď, sedni si!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ist dieser Platz frei? (Je toto místo volné?)",
+							"next": 1
+						}
+					],
+					"requires": "table_set"
+				},
+				{
+					"text": "Ja, er ist frei. Guten Appetit! … Und? Wie schmeckt es? (Jak to chutná?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich schmecke gut.",
+							"next": 2
+						},
+						{
+							"text": "Das schmeckt kein.",
+							"next": 3
+						},
+						{
+							"text": "Mmm, das schmeckt sehr gut!",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Haha, du schmeckst gut? Nein! Tady chutná jídlo, ne ty. Řekni: „Das schmeckt gut!“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Hm, „kein“ patří jen před podstatné jméno (kein Salz). Když ti něco nechutná, řekneš „Das schmeckt nicht.“ A když chutná: „Das schmeckt gut!“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Das freut mich! (To mě těší!) *Max už má druhý talíř.* Max, du isst so schnell! Nimmst du noch Nudeln? Max: „Ja, ich nehme noch Nudeln! Wir haben genug!“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Guten Appetit, Lena und Max!",
+							"next": -1,
+							"ending": "Sedíte spolu u stolu, jíte nudle s rajčatovou omáčkou a salát a smějete se Maxovi, který si bere už třetí talíř. Dnes jsi nakoupil/a v supermarketu, zeptal/a ses na cestu (vorn, hinten, links, rechts), zaplatil/a u pokladny a pomáhal/a v kuchyni. Procvičil/a sis sloveso haben, 4. pád (einen Löffel, den Supermarkt → ihn; die Nudeln → sie), rozdíl mezi „kein“ a „nicht“ a větu „Das schmeckt!“ Guten Appetit!"
+						}
+					]
+				},
+				{
+					"text": "Die Soße kocht schon. (Omáčka už se vaří.) Hilf bitte Max, er deckt den Tisch! (Pomoz Maxovi, prostírá stůl!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay, Lena!",
+							"next": -1
+						}
+					],
+					"requires": "cooking"
+				},
+				{
+					"text": "Da bist du ja! Super! Hast du die Nudeln? (Máš nudle?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ich habe ihn.",
+							"next": 7
+						},
+						{
+							"text": "Ja, ich habe sie. Hier, bitte!",
+							"next": 8,
+							"takes": "nudeln"
+						},
+						{
+							"text": "Ja, ich habe es.",
+							"next": 7
+						}
+					],
+					"requires": "paid"
+				},
+				{
+					"text": "Pozor: „die Nudeln“ je množné číslo. Množné číslo ve 4. pádě = „sie“: Ich habe sie.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Danke! Und die Tomaten? Gib sie mir bitte! (Dej mi je, prosím!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Hier sind sie! (Tady jsou!)",
+							"next": 9,
+							"takes": "tomaten"
+						}
+					]
+				},
+				{
+					"text": "Ich schneide jetzt die Tomaten. Ich brauche ein Messer. Hast du ein Messer für mich?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, hier ist ein Löffel.",
+							"next": 10
+						},
+						{
+							"text": "Ja, hier ist ein Messer.",
+							"next": 11
+						},
+						{
+							"text": "Ja, hier ist eine Gabel.",
+							"next": 10
+						}
+					]
+				},
+				{
+					"text": "Danke, aber damit kann ich nicht schneiden! (Tím nemůžu krájet!) Schau in die Wortliste.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "Perfekt, danke! Jetzt koche ich die Soße. Max deckt den Tisch, aber er findet etwas nicht. Hilf ihm bitte! (Pomoz mu, prosím!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern! (Rád/a!)",
+							"next": -1,
+							"sets": "cooking"
+						}
+					]
+				},
+				{
+					"text": "Wir brauchen Nudeln und Tomaten. Der Supermarkt ist in der Lindenstraße. Bis gleich! (Zatím!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Bis gleich, Lena!",
+							"next": -1
+						}
+					],
+					"requires": "need_shopping"
+				},
+				{
+					"text": "Hallo! Heute kochen wir Nudeln mit Tomatensoße und Salat. Ich schaue in den Schrank: Wir haben nur noch wenig Nudeln, das ist nicht genug. Tomaten haben wir keine, aber Salat haben wir noch.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Und was brauchen wir? (A co potřebujeme?)",
+							"next": 14
+						}
+					]
+				},
+				{
+					"text": "Also, was brauchen wir? Was kaufen wir im Supermarkt?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Wir brauchen Salat.",
+							"next": 15
+						},
+						{
+							"text": "Wir brauchen keine Nudeln.",
+							"next": 16
+						},
+						{
+							"text": "Wir brauchen Nudeln und Tomaten.",
+							"next": 17
+						}
+					]
+				},
+				{
+					"text": "Nein, Salat haben wir noch! „noch“ = ještě (pořád máme). Poslouchej ještě jednou, co chybí.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 13
+						}
+					]
+				},
+				{
+					"text": "Doch! Wir haben nicht genug Nudeln. „nicht genug“ = nedost.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 13
+						}
+					]
+				},
+				{
+					"text": "Genau! (Přesně!) Max und ich bleiben hier und machen den Salat. Gehst du in den Supermarkt? Er ist in der Lindenstraße.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, ich gehe! Bis gleich! (Jasně, jdu! Zatím!)",
+							"next": -1,
+							"sets": "need_shopping"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "max",
+			"name": "Max",
+			"place": "kueche",
+			"pos": [
+				5,
+				4
+			],
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Der Tisch ist fertig und ich habe meinen Becher. Ich habe Hunger! Lena, ist das Essen fertig? (Je jídlo hotové?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich frage Lena. (Zeptám se Leny.)",
+							"next": -1
+						}
+					],
+					"requires": "table_set"
+				},
+				{
+					"text": "Ich decke den Tisch. Wir essen Nudeln mit Tomatensoße. Was brauchen wir? (Co potřebujeme?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wir brauchen Teller und Gabeln.",
+							"next": 3
+						},
+						{
+							"text": "Wir brauchen Flaschen und Kartoffeln.",
+							"next": 2
+						},
+						{
+							"text": "Wir brauchen keinen Teller.",
+							"next": 2
+						}
+					],
+					"requires": "cooking"
+				},
+				{
+					"text": "Hm, nein. Nudeln essen wir vom Teller, mit der Gabel. (Nudle jíme z talíře, vidličkou.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Richtig! Drei Teller, drei Gabeln, drei Gläser… Aber wo ist mein Becher? Er ist rot. Ich finde ihn nicht! Hast du meinen Becher?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, ich habe sie.",
+							"next": 4,
+							"requires": "becher"
+						},
+						{
+							"text": "Ja, ich habe ihn. Hier!",
+							"next": 5,
+							"requires": "becher",
+							"takes": "becher"
+						},
+						{
+							"text": "Ja, ich habe es.",
+							"next": 4,
+							"requires": "becher"
+						},
+						{
+							"text": "Nein, ich habe ihn nicht. Ich suche ihn! (Nemám ho. Hledám ho!)",
+							"next": 6,
+							"unless": "becher"
+						}
+					]
+				},
+				{
+					"text": "Hm? „der Becher“ je rodu mužského, takže ve 4. pádě: ich habe IHN.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Mein Becher! Danke, du bist super! Jetzt ist der Tisch fertig. Sag es Lena! (Řekni to Leně!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Okay!",
+							"next": -1,
+							"sets": "table_set"
+						}
+					]
+				},
+				{
+					"text": "Danke! Vielleicht ist er hinten rechts, beim Regal? (Možná je vzadu vpravo u police?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich suche ihn. (Hledám ho.)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Ich habe Hunger! Schnell, geh in den Supermarkt! (Rychle, jdi do supermarketu!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ja! Ich gehe schon!",
+							"next": -1
+						}
+					],
+					"requires": "max_hungry"
+				},
+				{
+					"text": "Hallo! Puh, ich habe Hunger! Und du? Hast du auch Hunger? (Máš taky hlad?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ich hast Hunger.",
+							"next": 9
+						},
+						{
+							"text": "Ja, ich bin Hunger.",
+							"next": 9
+						},
+						{
+							"text": "Ja, ich habe Hunger.",
+							"next": 10
+						}
+					]
+				},
+				{
+					"text": "Fast! (Skoro!) Česky „mám hlad“, německy taky „mít“: ich habe, du hast, er hat. Also: „Ich habe Hunger.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 8
+						}
+					]
+				},
+				{
+					"text": "Ich auch! Ich esse sehr gern Nudeln. Isst du auch gern Nudeln? (Jíš taky rád/a nudle?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, ich isst gern Nudeln.",
+							"next": 11
+						},
+						{
+							"text": "Ja, ich esse gern Nudeln.",
+							"next": 12
+						},
+						{
+							"text": "Ja, ich esst gern Nudeln.",
+							"next": 11
+						}
+					]
+				},
+				{
+					"text": "Fast! essen: ich esse, du isst, er isst. Also: „Ich esse gern Nudeln.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 10
+						}
+					]
+				},
+				{
+					"text": "Super! Dann essen wir heute zusammen. Aber zuerst brauchen wir Nudeln und Tomaten!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich weiß! (Já vím!)",
+							"next": -1,
+							"sets": "max_hungry"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "winter",
+			"name": "Frau Winter",
+			"place": "strasse",
+			"pos": [
+				-3,
+				1
+			],
+			"color": "#8064a2",
+			"lines": [
+				{
+					"text": "Oh, du hast eine volle Tüte! Du hast heute Besuch, oder? Wen hast du zu Hause? (Koho máš doma?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Nudeln und Tomaten.",
+							"next": 1
+						},
+						{
+							"text": "Lena und Max. Lena ist meine Freundin und Max ist mein Freund.",
+							"next": 2
+						}
+					],
+					"requires": "paid"
+				},
+				{
+					"text": "Haha, das ist dein Essen! „Was?“ = co (věc), ale „Wen?“ = koho (osoba). Wen hast du zu Hause?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0
+						}
+					]
+				},
+				{
+					"text": "Wie schön! Viel Spaß beim Kochen und guten Appetit! (Ať se vaření povede a dobrou chuť!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Frau Winter!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Der Supermarkt ist dort hinten rechts, das grüne Haus. (Supermarket je tamhle vzadu vpravo, ten zelený dům.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Frau Winter!",
+							"next": -1
+						}
+					],
+					"requires": "met_winter"
+				},
+				{
+					"text": "Guten Tag! Schön, dich zu sehen! Ich sitze hier und lese. Und du? Was suchst du? (Co hledáš?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich suche der Supermarkt.",
+							"next": 5
+						},
+						{
+							"text": "Ich suche den Supermarkt.",
+							"next": 6
+						},
+						{
+							"text": "Ich suche dem Supermarkt.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Fast! Po „suchen“ je 4. pád: der Supermarkt → den Supermarkt.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Den Supermarkt? Er ist ganz nah, dort hinten rechts. Siehst du den Supermarkt? (Vidíš ten supermarket?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, ich sehe sie.",
+							"next": 7
+						},
+						{
+							"text": "Ja, ich sehe es.",
+							"next": 7
+						},
+						{
+							"text": "Ja, ich sehe ihn.",
+							"next": 8
+						}
+					]
+				},
+				{
+					"text": "Hm, der Supermarkt je rodu mužského: den Supermarkt → ihn. „Ich sehe ihn.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Prima! Viel Spaß beim Einkaufen! (Ať se nákup povede!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke! Auf Wiedersehen!",
+							"next": -1,
+							"sets": "met_winter"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "krause",
+			"name": "Herr Krause",
+			"place": "supermarkt",
+			"pos": [
+				2,
+				1.5
+			],
+			"color": "#6b8e5a",
+			"lines": [
+				{
+					"text": "Danke für deinen Einkauf! Viel Spaß beim Kochen! (Ať se vaření povede!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, tschüss!",
+							"next": -1
+						}
+					],
+					"requires": "paid"
+				},
+				{
+					"text": "Die Nudeln sind hinten links, neben dem Reis. Die Tomaten sind vorn rechts, beim Gemüse. Und die Kasse ist vorn links.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke!",
+							"next": -1
+						}
+					],
+					"requires": "asked_krause"
+				},
+				{
+					"text": "Guten Tag! Ich bin Herr Krause. Ich arbeite hier im Supermarkt. Suchst du etwas? (Hledáš něco?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ich suche den Nudeln und den Tomaten.",
+							"next": 3
+						},
+						{
+							"text": "Ja, ich suche die Nudeln und die Tomaten.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Pozor: die Nudeln a die Tomaten jsou množné číslo. Ve 4. pádě zůstává „die“: Ich suche die Nudeln.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Die Nudeln sind hinten links, neben dem Reis. Die Tomaten sind vorn rechts, beim Obst und Gemüse.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke!",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Also: Wo sind die Nudeln?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Vorn links.",
+							"next": 6
+						},
+						{
+							"text": "Hinten rechts.",
+							"next": 6
+						},
+						{
+							"text": "Hinten links.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Nein. Die Nudeln sind HINTEN LINKS. Podívej se do slovníčku: hinten = ?, links = ?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Richtig! Hinten links. Und die Kasse ist vorn links. Viel Spaß beim Einkaufen!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Herr Krause!",
+							"next": -1,
+							"sets": "asked_krause"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "aydin",
+			"name": "Frau Aydin",
+			"place": "supermarkt",
+			"pos": [
+				-4.6,
+				3
+			],
+			"color": "#f2c14e",
+			"lines": [
+				{
+					"text": "Danke schön und guten Appetit! Tschüss! (Dobrou chuť a ahoj!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Tschüss, Frau Aydin!",
+							"next": -1
+						}
+					],
+					"requires": "paid"
+				},
+				{
+					"text": "Hallo! Ich bin Frau Aydin, hier ist die Kasse. Hast du alles? (Máš všechno?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ich habe die Nudeln und die Tomaten.",
+							"next": 3,
+							"requires": "tomaten"
+						},
+						{
+							"text": "Nein, ich habe noch keine Tomaten. Ich hole sie! (Ještě nemám rajčata. Dojdu pro ně!)",
+							"next": 2,
+							"unless": "tomaten"
+						}
+					],
+					"requires": "nudeln"
+				},
+				{
+					"text": "Die Tomaten findest du vorn rechts, beim Gemüse.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Prima! Hast du eine Tüte dabei? (Máš s sebou tašku?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Nein, ich habe nicht Tüte.",
+							"next": 4
+						},
+						{
+							"text": "Nein, ich habe kein Tüte.",
+							"next": 4
+						},
+						{
+							"text": "Nein, ich habe keine Tüte.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Fast! „die Tüte“ → „keine Tüte“. Před podstatným jménem se říká kein/keine, ne „nicht“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Kein Problem, hier ist eine Papiertüte. Das macht drei Euro zwanzig, bitte. (To dělá 3,20 €.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich bezahle. Hier, bitte! (Zaplatím. Tady, prosím!)",
+							"next": 0,
+							"sets": "paid"
+						}
+					]
+				},
+				{
+					"text": "Hallo! Du hast Tomaten, aber du hast keine Nudeln. Die Nudeln sind hinten links.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke! Ich hole sie. (Dojdu pro ně.)",
+							"next": -1
+						}
+					],
+					"requires": "tomaten"
+				},
+				{
+					"text": "Hallo! Ich bin Frau Aydin. Hier ist die Kasse, hier bezahlst du. (Tady se platí.) Aber du hast noch nichts! (Ale ještě nic nemáš!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich suche noch. (Ještě hledám.)",
+							"next": -1
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "wortliste",
+			"name": "Slovníček: Mittagessen und Einkaufen",
+			"place": "kueche",
+			"pos": [
+				-1.5,
+				1
+			],
+			"color": "#f2c14e",
+			"description": "Z Deutschkursu pana Schulze (lekce 8 a 9)\nSLOVESA: haben = mít (ich habe, du hast, er/sie hat, wir haben); essen = jíst (du isst, er isst); nehmen = vzít si (du nimmst, er nimmt); lesen = číst (du liest); sehen = vidět (du siehst); sprechen = mluvit (du sprichst); brauchen = potřebovat; suchen = hledat; finden = najít; holen = dojít pro; kaufen = koupit; bezahlen = zaplatit; schmecken = chutnat\nV SUPERMARKETU: der Supermarkt, die Kasse = pokladna, das Obst = ovoce, das Gemüse = zelenina, der Apfel = jablko, die Tomate = rajče, die Kartoffel = brambora, die Nudeln = nudle, der Reis = rýže, das Brot = chléb, der Saft = džus, die Hafermilch = ovesné mléko, die Tüte = taška\nNA STOLE: der Löffel = lžíce, die Gabel = vidlička, das Messer = nůž, der Teller = talíř, der Becher = hrnek, die Tasse = šálek, das Glas = sklenice, die Flasche = láhev\nKDE? vorn = vepředu, hinten = vzadu, links = vlevo, rechts = vpravo   noch = ještě   genug = dost\n4. PÁD (koho? co?): der → den / einen / keinen / meinen, místo něj „ihn“: Ich brauche einen Löffel. Ich finde ihn nicht.\ndie → die / eine / keine → „sie“; das → das / ein / kein → „es“; množné číslo die → „sie“: Hast du mein Glas? Ja, ich habe es. Hast du die Nudeln? Ja, ich habe sie.\nKEIN nebo NICHT? kein/keine před podstatným jménem: Ich habe keinen Löffel. Jinak nicht: Das schmeckt nicht.\nWen? = koho? (osoba)   Was? = co? (věc)\nder Freund = kamarád, die Freundin = kamarádka   Ist dieser Platz frei? = Je toto místo volné?   Das schmeckt (gut)! = To chutná!"
+		},
+		{
+			"id": "nudeln",
+			"name": "Nudle (die Nudeln)",
+			"place": "supermarkt",
+			"pos": [
+				-5,
+				-4.5
+			],
+			"color": "#f2e3c6",
+			"description": "Balíček nudlí z tvrdé pšenice, 500 g. Vedle na polici je rýže (der Reis). Die Nudeln sind hinten links."
+		},
+		{
+			"id": "tomaten",
+			"name": "Rajčata (die Tomaten)",
+			"place": "supermarkt",
+			"pos": [
+				4.6,
+				3.7
+			],
+			"color": "#c0504d",
+			"description": "Šest červených rajčat na omáčku. Bedýnky vedle jsou plné ovoce a zeleniny (das Obst und das Gemüse): Äpfel, Kartoffeln, Gurken. Die Tomaten sind vorn rechts."
+		},
+		{
+			"id": "becher",
+			"name": "Maxův červený hrnek (der Becher)",
+			"place": "kueche",
+			"pos": [
+				5.5,
+				-4.5
+			],
+			"color": "#c0504d",
+			"description": "Červený hrnek s nápisem „MAX“. Ležel vzadu u police. Der Becher → ihn: Ich habe ihn!"
+		}
+	]
+}

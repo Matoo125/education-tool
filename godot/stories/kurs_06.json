@@ -1,0 +1,1346 @@
+{
+	"title": "Kurs 6: Meine Familie, deine Familie",
+	"intro": "Je neděle, tři hodiny odpoledne, a Lena tě pozvala k Hoffmannovým, do žlutého domu vedle vašeho. Pozor: ráno jsi na lavičce u paní Winterové zapomněl/a kartičku z Deutschkursu. Dnes poznáš celou Leninu rodinu!",
+	"goal": "Vyzvedni si kartičku u paní Winterové, poznej rodinu Hoffmannových a pomoz babičce vyplnit týdenní plán.",
+	"start_place": "strasse",
+	"start_pos": [
+		0,
+		11
+	],
+	"places": [
+		{
+			"id": "strasse",
+			"name": "Mühlenstraße (ulice)",
+			"indoor": false,
+			"size": 34,
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						0,
+						-12
+					],
+					"color": "#f2d16b"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-10,
+						-12
+					],
+					"color": "#9cc3e0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						10,
+						-12
+					],
+					"color": "#f4f1ea"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-13,
+						5
+					],
+					"rot": 90,
+					"color": "#a8c99a"
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-4,
+						-7.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-2.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						2.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						4,
+						-7.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-1.6,
+						-8.6
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						1.6,
+						-8.6
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-5,
+						-4
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						5,
+						-4
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						5,
+						7
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-9,
+						1
+					],
+					"rot": 90
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-9.4,
+						8.5
+					]
+				},
+				{
+					"kind": "cat",
+					"pos": [
+						-7,
+						9
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						14,
+						4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						14,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-6,
+						15.5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						6,
+						15.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-15.5,
+						-15
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15.5,
+						-15
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						11,
+						9
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-11.5,
+						-3.5
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						9.5,
+						-7.5
+					],
+					"color": "#ba8b50"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						-9.4
+					],
+					"rot": 0,
+					"to": "wohnzimmer",
+					"label": "Familie Hoffmann"
+				}
+			]
+		},
+		{
+			"id": "wohnzimmer",
+			"name": "Obývák Hoffmannových (das Wohnzimmer)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-4.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						4.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						0,
+						-7.3
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-6.9,
+						-4
+					],
+					"rot": 90,
+					"color": "#c0504d"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						1,
+						-1.5
+					],
+					"color": "#a0784f"
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1,
+						-2.4
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1,
+						-0.6
+					],
+					"rot": 180
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						4
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						7,
+						-4.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.8,
+						3.5
+					],
+					"color": "#8b6b4a"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "strasse",
+					"label": "Mühlenstraße"
+				},
+				{
+					"pos": [
+						-7.6,
+						0
+					],
+					"rot": 90,
+					"to": "kueche",
+					"label": "Küche"
+				},
+				{
+					"pos": [
+						7.6,
+						0
+					],
+					"rot": -90,
+					"to": "garten",
+					"label": "Garten"
+				}
+			]
+		},
+		{
+			"id": "kueche",
+			"name": "Kuchyně (die Küche)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "blackboard",
+					"pos": [
+						0,
+						-7.7
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-4.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						4.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-7,
+						-5
+					],
+					"color": "#7fae4e"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-7,
+						-3.8
+					],
+					"color": "#c0504d"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-2,
+						2.5
+					],
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-2,
+						1.6
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-2,
+						3.4
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.2,
+						1.6
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.2,
+						3.4
+					],
+					"rot": 180
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						1
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						4.8
+					],
+					"rot": 90
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						7.6,
+						0
+					],
+					"rot": -90,
+					"to": "wohnzimmer",
+					"label": "Wohnzimmer"
+				}
+			]
+		},
+		{
+			"id": "garten",
+			"name": "Zahrada (der Garten)",
+			"indoor": false,
+			"size": 30,
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						0,
+						-11
+					],
+					"color": "#f2d16b"
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-11,
+						-10
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						11,
+						-10
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-12,
+						8
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						12,
+						9
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-13,
+						-2
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						13,
+						0
+					]
+				},
+				{
+					"kind": "pond",
+					"pos": [
+						-7,
+						6
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-6,
+						13
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-3,
+						13
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						0,
+						13
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						3,
+						13
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						6,
+						13
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-3
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						8,
+						-1.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						9,
+						-3
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7.5,
+						0
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						10,
+						1.5
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						3,
+						7
+					],
+					"rot": 180
+				},
+				{
+					"kind": "rabbit",
+					"pos": [
+						9,
+						7
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-10,
+						2
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						10.5,
+						-6
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-3,
+						-7.5
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						-8.4
+					],
+					"rot": 0,
+					"to": "wohnzimmer",
+					"label": "Wohnzimmer"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "frau_winter",
+			"name": "Frau Winter",
+			"place": "strasse",
+			"pos": [
+				-6.5,
+				3.5
+			],
+			"color": "#8064a2",
+			"lines": [
+				{
+					"text": "Viel Spaß bei Familie Hoffmann! (Ať se ti u Hoffmannových líbí!) Ihr Haus ist das gelbe Haus dort.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Frau Winter!",
+							"next": -1
+						}
+					],
+					"requires": "karte"
+				},
+				{
+					"text": "Guten Tag! Ist das deine Karte? Sie war hier auf der Bank. (Je to tvoje kartička? Byla tady na lavičce.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, das ist deine Karte!",
+							"next": 2
+						},
+						{
+							"text": "Ja, das ist meine Karte!",
+							"next": 3,
+							"gives": "karte"
+						},
+						{
+							"text": "Ja, das ist ihre Karte!",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Hm? Kartička je tvoje, ne moje ani její. O své věci řekneš „mein“, a protože je to die Karte, tak „meine“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Bitte schön! (Tady máš!) Und sag mal: Welcher Tag ist heute? (A řekni: Jaký je dnes den?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Heute ist Nachmittag.",
+							"next": 4
+						},
+						{
+							"text": "Heute ist Samstag.",
+							"next": 4
+						},
+						{
+							"text": "Heute ist Sonntag.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Nein, nein! Gestern war Samstag. (Včera byla sobota.) A „Nachmittag“ (odpoledne) je část dne, ne den v týdnu.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Richtig, Sonntag! Und es ist drei Uhr am Nachmittag. (A jsou tři hodiny odpoledne.) Familie Hoffmann wohnt dort, im gelben Haus. (Hoffmannovi bydlí tamhle ve žlutém domě.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Frau Winter! Auf Wiedersehen!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "frau_hoffmann",
+			"name": "Frau Hoffmann",
+			"place": "wohnzimmer",
+			"pos": [
+				2.6,
+				3.8
+			],
+			"color": "#f2c14e",
+			"lines": [
+				{
+					"text": "Fühl dich wie zu Hause! (Buď jako doma!) Lena ist dort, beim Regal.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke!",
+							"next": -1
+						}
+					],
+					"requires": "met_mother"
+				},
+				{
+					"text": "Hallo! Herzlich willkommen! (Vítej!) Ich bin Frau Hoffmann, Lenas Mutter. Du bist aus Tschechien, oder? Und deine Eltern? (A tví rodiče?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, wir seid alle aus Tschechien.",
+							"next": 2
+						},
+						{
+							"text": "Ja, wir bist alle aus Tschechien.",
+							"next": 2
+						},
+						{
+							"text": "Ja, wir sind alle aus Tschechien.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Fast! (Skoro!) Podívej se na kartičku: ich bin, du bist, er/sie/es ist, wir …?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Schön! Lena wartet schon auf dich. Sie ist dort, beim Regal. (Lena už na tebe čeká. Je tamhle u police.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Frau Hoffmann!",
+							"next": -1,
+							"sets": "met_mother"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "wohnzimmer",
+			"pos": [
+				-3,
+				-4.5
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Oma ist in der Küche, links. Papa und Paul sind im Garten, rechts. Oma braucht deine Hilfe! (Babička potřebuje tvou pomoc!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay, Lena!",
+							"next": -1
+						}
+					],
+					"requires": "photo_done"
+				},
+				{
+					"text": "Schau auf das Foto! Wer ist die Frau mit den grauen Haaren? (Kdo je ta paní se šedivými vlasy?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Das ist meine Oma.",
+							"next": 2
+						},
+						{
+							"text": "Das ist deine Oma.",
+							"next": 3
+						},
+						{
+							"text": "Das ist dein Opa.",
+							"next": 2
+						}
+					],
+					"requires": "familienfoto"
+				},
+				{
+					"text": "Hm, nicht ganz! Je to Lenina babička, takže jí řekneš „tvoje“ = deine. A die Oma je babička, der Opa je děda.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Richtig! Das ist meine Oma. Sie ist heute hier, in der Küche. Und der Junge mit dem grünen T-Shirt? (A ten kluk v zeleném tričku?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Das ist deine Schwester.",
+							"next": 4
+						},
+						{
+							"text": "Das ist deine Bruder Paul.",
+							"next": 4
+						},
+						{
+							"text": "Das ist dein Bruder Paul.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Fast! Paul je kluk: der Bruder (bratr), ne die Schwester (sestra). A u slov se „der“ je „dein“, bez -e.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Genau! Paul ist mein Bruder. Er ist sechs. Und wer bin ich für Paul? (A kdo jsem já pro Paula?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Du bist ihre Schwester.",
+							"next": 6
+						},
+						{
+							"text": "Du bist seine Schwester.",
+							"next": 7
+						},
+						{
+							"text": "Du bist sein Schwester.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Hm! „Jeho“ (Paulova) = sein, „její“ = ihr. A die Schwester je ženský rod, proto přidej -e.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Super! Du lernst schnell. (Učíš se rychle.) Oma ist in der Küche und macht unseren Wochenplan. Hilfst du ihr? (Pomůžeš jí?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, gern! (Ano, rád/a!)",
+							"next": -1,
+							"sets": "photo_done"
+						}
+					]
+				},
+				{
+					"text": "Hallo! Schön, dass du da bist! (Jsem ráda, že jsi tu!) Schau, das ist ein Foto von meiner Familie. (Koukej, to je fotka mojí rodiny.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Zeig mal! (Ukaž!)",
+							"next": 1,
+							"gives": "familienfoto"
+						}
+					],
+					"requires": "met_mother"
+				},
+				{
+					"text": "Hallo! Komm rein! Sag zuerst Hallo zu meiner Mutter. Sie ist dort, bei der Tür. (Nejdřív pozdrav mou mámu. Je tamhle u dveří.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "oma",
+			"name": "Oma Hoffmann",
+			"place": "kueche",
+			"pos": [
+				2,
+				-5
+			],
+			"color": "#9b7653",
+			"lines": [
+				{
+					"text": "Ah, Papas Zettel! Danke! Schauen wir mal. (Tak se podíváme.) Wann ist Pauls Fußball?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Am Donnerstag um drei Uhr.",
+							"next": 1
+						},
+						{
+							"text": "Am Dienstag um drei Uhr.",
+							"next": 2
+						},
+						{
+							"text": "Am Mittwoch um vier Uhr.",
+							"next": 1
+						}
+					],
+					"requires": "zettel"
+				},
+				{
+					"text": "Nein, schau genau auf den Zettel! Pozor: Dienstag = úterý, Donnerstag = čtvrtek. A ve středu ve čtyři má plavání Lena.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0
+						}
+					]
+				},
+				{
+					"text": "Richtig! Ich klebe einen Aufkleber auf den Dienstag. (Nalepím nálepku na úterý.) Welche Farbe hat Pauls Aufkleber?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Rot.",
+							"next": 3
+						},
+						{
+							"text": "Grün.",
+							"next": 4
+						},
+						{
+							"text": "Blau.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Nein! Rot ist Lenas Farbe und Blau ist Papas Farbe. Pauls Farbe ist die Farbe vom Gras. (Paulova barva je barva trávy.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Genau, Grün! Und du? Du hast auch eine Farbe: Schwarz. Wann ist dein Deutschkurs bei Herrn Schulz? (Kdy máš kurz němčiny?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Am Dienstag um vier Uhr.",
+							"next": 5,
+							"requires": "karte"
+						},
+						{
+							"text": "Seit Montag.",
+							"next": 5,
+							"requires": "karte"
+						},
+						{
+							"text": "Am Montag um vier Uhr.",
+							"next": 7,
+							"requires": "karte"
+						},
+						{
+							"text": "Ich weiß es nicht. Meine Karte ist bei Frau Winter.",
+							"next": 6,
+							"unless": "karte"
+						}
+					]
+				},
+				{
+					"text": "Schau auf deine Karte! Dole je napsáno, kdy máš Deutschkurs. A pozor: „seit“ = od kdy, „am … um …“ = kdy.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Dann hol deine Karte bei Frau Winter ab! Sie sitzt draußen auf der Bank. (Tak si pro ni dojdi. Sedí venku na lavičce.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Okay, bis gleich! (Hned jsem zpátky!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Wunderbar! Unser Wochenplan ist fertig. Und jetzt ist es sechs Uhr am Abend. Zeit fürs Abendessen! (Čas na večeři!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Super! Ich habe Hunger! (Mám hlad!)",
+							"next": -1,
+							"ending": "Babička Hoffmannová nalepí poslední černou nálepku na pondělí a celá rodina se sejde v kuchyni u stolu. Venku je večer, na stole voní zeleninová polévka, chleba a veganer Apfelkuchen. „Das ist unser Gast aus Tschechien!“ hlásí Paul hrdě. Dnes ses naučil/a představit rodinu (mein Vater, deine Oma, seine Schwester, unser Haus), časovat sloveso sein (ich bin, wir sind …), říct den a čas (am Dienstag um drei Uhr) a odpovědět na „Seit wann …?“. Bis Montag im Deutschkurs!"
+						}
+					]
+				},
+				{
+					"text": "Papa und Paul sind im Garten. Bring mir bitte Papas Zettel! (Přines mi prosím tátův lísteček!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ich hole ihn!",
+							"next": -1
+						}
+					],
+					"requires": "oma_asked"
+				},
+				{
+					"text": "Hallo! Ich bin Lenas Oma. Das ist unser Wochenplan für die neue Woche. (To je náš týdenní plán.) Jeder hat eine Farbe: Lena hat Rot, Paul Grün, Papa Blau, Mama Gelb und ich Braun. (Každý má svou barvu.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Toll! (Super!)",
+							"next": 10
+						}
+					],
+					"requires": "photo_done"
+				},
+				{
+					"text": "Aber Papas Termine und Pauls Termine fehlen. (Ale chybí tátovy a Paulovy termíny.) Sie sind im Garten. Papa hat einen Zettel für mich. Holst du ihn?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, ich hole den Zettel! (Ano, přinesu ten lísteček!)",
+							"next": -1,
+							"sets": "oma_asked"
+						}
+					]
+				},
+				{
+					"text": "Hallo! Ich bin Lenas Oma. Lena ist im Wohnzimmer. Sie hat ein Foto für dich! (Má pro tebe fotku!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "paul",
+			"name": "Paul",
+			"place": "garten",
+			"pos": [
+				-3,
+				1
+			],
+			"color": "#6aa84f",
+			"lines": [
+				{
+					"text": "Kommst du am Freitag am Nachmittag zum Spielen? (Přijdeš v pátek odpoledne si hrát?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, gern!",
+							"next": -1
+						}
+					],
+					"requires": "paul_done"
+				},
+				{
+					"text": "Hallo! Ich bin Paul. Ich bin sechs! Seit wann wohnst du in Lindenberg? (Od kdy bydlíš v Lindenbergu?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Um acht Uhr.",
+							"next": 2
+						},
+						{
+							"text": "Am Sonntag.",
+							"next": 2
+						},
+						{
+							"text": "Seit August.",
+							"next": 3
+						}
+					],
+					"requires": "oma_asked"
+				},
+				{
+					"text": "Hä? (Cože?) „Seit wann?“ znamená „od kdy?“. Odpověď začíná taky „Seit …“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Seit August? Ich wohne hier schon immer! (Já tu bydlím odjakživa!) Papa ist dort. Er hat den Zettel für Oma.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Paul!",
+							"next": -1,
+							"sets": "paul_done"
+						}
+					]
+				},
+				{
+					"text": "Ich spiele im Garten! Lena ist drinnen. (Hraju si na zahradě! Lena je uvnitř.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Viel Spaß, Paul! (Užij si to!)",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "herr_hoffmann",
+			"name": "Herr Hoffmann",
+			"place": "garten",
+			"pos": [
+				4.5,
+				-2.5
+			],
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Bring den Zettel bitte zu Oma in die Küche! (Odnes prosím ten lísteček babičce do kuchyně!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Mache ich! (Udělám!)",
+							"next": -1
+						}
+					],
+					"requires": "got_zettel"
+				},
+				{
+					"text": "So, hier ist mein Zettel. Aber zuerst eine Frage: Unser Garten ist klein. Und eure Wohnung? Wie ist sie? (A váš byt? Jaký je?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Eure Wohnung ist klein und hell.",
+							"next": 2
+						},
+						{
+							"text": "Unsere Wohnung ist klein und hell.",
+							"next": 3
+						},
+						{
+							"text": "Unsere Wohnung sind klein und hell.",
+							"next": 2
+						}
+					],
+					"requires": "paul_done"
+				},
+				{
+					"text": "Hm! „euer“ = váš, když mluvíš s víc lidmi. O bytě své rodiny řekneš „unsere“ (náš; die Wohnung, proto -e). A byt je jeden, takže „ist“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Klein und hell – wie schön! Hier ist der Zettel für Oma. (Tady je lísteček pro babičku.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Herr Hoffmann!",
+							"next": -1,
+							"gives": "zettel",
+							"sets": "got_zettel"
+						}
+					]
+				},
+				{
+					"text": "Den Zettel für Oma? Moment, ich suche ihn. Sprich inzwischen mit Paul! (Mezitím si promluv s Paulem!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay!",
+							"next": -1
+						}
+					],
+					"requires": "oma_asked"
+				},
+				{
+					"text": "Hallo! Ich bin Herr Hoffmann, Lenas Vater. Willkommen in unserem Garten! (Vítej v naší zahradě!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke! Guten Tag!",
+							"next": -1
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "karte",
+			"name": "Kartička z Deutschkursu (Lektion 7)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#f2c14e",
+			"description": "SEIN (být): ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind\nDIE FAMILIE (rodina): der Vater = táta, die Mutter = máma, die Eltern = rodiče, der Bruder = bratr, die Schwester = sestra, das Kind = dítě, die Oma = babička, der Opa = děda\nMŮJ, TVŮJ…: mein = můj, dein = tvůj, sein = jeho, ihr = její, unser = náš, euer = váš (víc lidí), Ihr = Váš (vykání). U slov se „die“ přidej -e: meine Oma, deine Mutter, seine Schwester, unsere Familie, eure Karte. Das ist mein Bruder. Ist das dein Vater? Das ist unser Haus.\nČÁSTI DNE: der Morgen = ráno, der Vormittag = dopoledne, der Mittag = poledne, der Nachmittag = odpoledne, der Abend = večer, die Nacht = noc\nDNY: Montag = pondělí, Dienstag = úterý, Mittwoch = středa, Donnerstag = čtvrtek, Freitag = pátek, Samstag = sobota, Sonntag = neděle\nBARVY: blau = modrá, braun = hnědá, gelb = žlutá, grün = zelená, grau = šedá, rot = červená, schwarz = černá, weiß = bílá\nČAS: Es ist acht Uhr. = Je osm hodin. Wann? = Kdy? am Mittwoch um vier Uhr = ve středu ve čtyři. Seit wann …? = Od kdy …? Seit Montag. = Od pondělí. Seit August. = Od srpna.\nMŮJ DEUTSCHKURS: am Montag um vier Uhr, in der Bibliothek, bei Herrn Schulz."
+		},
+		{
+			"id": "familienfoto",
+			"name": "Rodinná fotka Hoffmannových (das Familienfoto)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#4bacc6",
+			"description": "Na zadní straně stojí: „Familie Hoffmann – Sommer in Lindenberg“.\nVzadu stojí der Vater (Herr Hoffmann) v modré bundě (blau) a die Mutter (Frau Hoffmann) v žlutých šatech (gelb).\nUprostřed sedí die Oma – má šedivé vlasy (grau) – a der Opa s bílým vousem (weiß) a černým kloboukem (schwarz).\nVpředu jsou die Kinder (děti): Lena v červeném tričku (rot) a Paul v zeleném tričku (grün).\nLena říká: Das ist mein Vater. Das ist meine Mutter. Das sind meine Oma und mein Opa. Paul ist mein Bruder."
+		},
+		{
+			"id": "zettel",
+			"name": "Tátův lísteček s termíny (der Zettel)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#f4f1ea",
+			"description": "Termine – nächste Woche (termíny na příští týden):\nMontag, um acht Uhr am Morgen: Papa – Zahnarzt (zubař)\nDienstag, um drei Uhr am Nachmittag: Paul – Fußball\nMittwoch, um vier Uhr am Nachmittag: Lena – Schwimmen (plavání)\nDonnerstag, um sieben Uhr am Abend: Mama – Yoga\nFreitag, am Abend: Papa – Chor (sbor)\nSamstag, am Vormittag: alle – Markt (trh)\nSonntag, am Mittag: Opa kommt zum Mittagessen! (Děda přijde na oběd!)"
+		}
+	]
+}

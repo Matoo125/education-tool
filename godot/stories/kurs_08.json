@@ -1,0 +1,1964 @@
+{
+	"title": "Kurs 8: Ein Geschenk für dich",
+	"intro": "Je sobota a tvoje spolužačka Lena Hoffmannová má dnes narozeniny! Odpoledne je oslava v parku a jsi taky pozván/a. Jenže ještě nemáš dárek… Na náměstí v Lindenbergu na tebe čeká Max.",
+	"goal": "Kup s Maxovou pomocí dárek pro Lenu, dojdi do parku a německy jí popřej k narozeninám.",
+	"start_place": "marktplatz",
+	"start_pos": [
+		0,
+		12
+	],
+	"places": [
+		{
+			"id": "marktplatz",
+			"name": "Náměstí (der Marktplatz)",
+			"indoor": false,
+			"size": 36,
+			"ground": "",
+			"sky": "",
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-13,
+						-13
+					],
+					"rot": 0,
+					"color": "#e8d5b5"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-9,
+						-13
+					],
+					"rot": 0,
+					"color": "#f5d76e"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-5,
+						-13
+					],
+					"rot": 0,
+					"color": "#e8d5b5"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						5,
+						-13
+					],
+					"rot": 0,
+					"color": "#d9c7a7"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						9,
+						-13
+					],
+					"rot": 0,
+					"color": "#c0504d"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						13,
+						-13
+					],
+					"rot": 0,
+					"color": "#d9c7a7"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-12,
+						-10.3
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-6,
+						-10.3
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "fountain",
+					"pos": [
+						0,
+						-1
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-4.5,
+						-1
+					],
+					"rot": 90,
+					"color": ""
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						4.5,
+						-1
+					],
+					"rot": -90,
+					"color": ""
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-3,
+						-8
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						3,
+						-8
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-6.5,
+						5
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						6.5,
+						5
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-16,
+						-5
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-16,
+						6
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						16,
+						-6
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						16,
+						9
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						15
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						15.5
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-6,
+						16
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						6,
+						16
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-16.5,
+						-16.5
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						16.5,
+						-16.5
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						17,
+						-3
+					],
+					"rot": 90,
+					"color": ""
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						17,
+						5
+					],
+					"rot": 90,
+					"color": ""
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						12,
+						-9.5
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-12,
+						10
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						3,
+						14.5
+					],
+					"rot": 0,
+					"color": ""
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-9,
+						-10.4
+					],
+					"rot": 0,
+					"to": "laden",
+					"label": "Laden „Sonnenschein“"
+				},
+				{
+					"pos": [
+						17,
+						1
+					],
+					"rot": -90,
+					"to": "park",
+					"label": "Park"
+				}
+			]
+		},
+		{
+			"id": "laden",
+			"name": "Obchod s dárky (der Laden „Sonnenschein“)",
+			"indoor": true,
+			"size": 16,
+			"ground": "",
+			"sky": "",
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-5,
+						-7.2
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						5,
+						-7.2
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-2.6,
+						-5.6
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "table",
+					"pos": [
+						2.6,
+						-5.6
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.2,
+						-2.5
+					],
+					"rot": 90,
+					"color": ""
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.2,
+						2
+					],
+					"rot": 90,
+					"color": ""
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.2,
+						-2.5
+					],
+					"rot": -90,
+					"color": ""
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.2,
+						2
+					],
+					"rot": -90,
+					"color": ""
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-3.5,
+						2
+					],
+					"rot": 90,
+					"color": "#d9a66b"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3.5,
+						2
+					],
+					"rot": 90,
+					"color": "#d9a66b"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.6,
+						5.6
+					],
+					"rot": 0,
+					"color": "#4f81bd"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.6,
+						6.7
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-6.6,
+						-6.4
+					],
+					"rot": 0,
+					"color": "#c0504d"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-2.2,
+						7
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						2.2,
+						7
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						5.5
+					],
+					"rot": 0,
+					"color": ""
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "marktplatz",
+					"label": "Marktplatz"
+				}
+			]
+		},
+		{
+			"id": "park",
+			"name": "Park (der Park)",
+			"indoor": false,
+			"size": 34,
+			"ground": "",
+			"sky": "",
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "pond",
+					"pos": [
+						9,
+						-9
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "duck",
+					"pos": [
+						6.5,
+						-6.5
+					],
+					"rot": 30,
+					"color": ""
+				},
+				{
+					"kind": "duck",
+					"pos": [
+						12,
+						-6
+					],
+					"rot": -60,
+					"color": ""
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-1,
+						-7
+					],
+					"rot": 0,
+					"color": "#f2c14e"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-1,
+						-7.9
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-1,
+						-6.1
+					],
+					"rot": 180,
+					"color": ""
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3,
+						-7
+					],
+					"rot": 0,
+					"color": "#f2c14e"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						3,
+						-7.9
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						3,
+						-6.1
+					],
+					"rot": 180,
+					"color": ""
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						10,
+						5
+					],
+					"rot": -90,
+					"color": ""
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-4,
+						6
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						4,
+						6
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-14,
+						-14
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-8,
+						-15
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						2,
+						-15
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						-2
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						9
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-14,
+						10
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-8,
+						15
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						8,
+						15
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15,
+						-15
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-15,
+						-6
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15,
+						15
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "rabbit",
+					"pos": [
+						-11,
+						-10
+					],
+					"rot": 45,
+					"color": ""
+				},
+				{
+					"kind": "rabbit",
+					"pos": [
+						11,
+						12
+					],
+					"rot": -120,
+					"color": ""
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						13,
+						3
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-12,
+						3
+					],
+					"rot": 0,
+					"color": ""
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						6,
+						-2
+					],
+					"rot": 0,
+					"color": ""
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-16.4,
+						0
+					],
+					"rot": 90,
+					"to": "marktplatz",
+					"label": "Marktplatz"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "max",
+			"name": "Max",
+			"place": "marktplatz",
+			"pos": [
+				-3,
+				6
+			],
+			"rot": 0,
+			"look": "person",
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Du hast die Kette! Super! Geh schon in den Park. Ich kaufe noch Luftballons und komme gleich. (Dojdi už do parku. Já ještě koupím balonky a hned přijdu.)",
+					"opens": true,
+					"requires": "kette",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Okay, bis gleich, Max! (Zatím ahoj!)",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Der Laden „Sonnenschein“ ist dort, das gelbe Haus links. Ich kaufe hier Luftballons. Wir sehen uns im Park!",
+					"opens": true,
+					"requires": "plan_gift",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Okay, bis später!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hey, hallo! Siehst du mich? Hier bin ich! (Vidíš mě? Tady jsem!) Heute hat Lena Geburtstag. Hast du schon ein Geschenk für sie? (Máš už pro ni dárek?)",
+					"opens": true,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Nein, noch nicht. (Ne, ještě ne.)",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Ich auch nicht! Wir brauchen ein Geschenk. Wohin gehen wir? (Kam půjdeme?)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "In die Laden!",
+							"next": 4,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "In den Laden!",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ins Kino!",
+							"next": 6,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Fast! (Skoro!) Je to der Laden, takže: in den Laden. (die Stadt → in die Stadt, das Kino → ins Kino)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Ja, in den Laden „Sonnenschein“! Lena mag Blau und Sterne. Was kaufen wir für sie? (Co jí koupíme?)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Einen Fußball!",
+							"next": 7,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Eine blaue Kette mit Sternen!",
+							"next": 9,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ein Eis!",
+							"next": 8,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Ins Kino? Da gibt es Filme, aber keine Geschenke! (V kině jsou filmy, ale ne dárky!)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Einen Fußball? Der ist für mich, haha! Aber Lena mag Blau und Sterne.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Ein Eis? Eis gibt es auf der Party schon! (Zmrzlina bude na oslavě!) Lena mag Blau und Sterne.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Super Idee! Hier sind fünf Euro von mir. Geh du in den Laden – ich kaufe hier Luftballons für die Party. Wir sehen uns im Park!",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Okay! Bis später, Max!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "plan_gift",
+							"ending": ""
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "sommer",
+			"name": "Frau Sommer",
+			"place": "laden",
+			"pos": [
+				0,
+				-4.6
+			],
+			"rot": 0,
+			"look": "person",
+			"color": "#4bacc6",
+			"lines": [
+				{
+					"text": "Viel Spaß auf der Party! Tschüss! (Užij si oslavu!)",
+					"opens": true,
+					"requires": "bought_all",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Tschüss, Frau Sommer!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Guten Tag! Was möchtest du kaufen?",
+					"opens": true,
+					"requires": "plan_gift",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Den großen Fußball, bitte.",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Die blaue Kette mit Sternen, bitte.",
+							"next": 4,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Guten Tag! Willkommen im Laden „Sonnenschein“! Schau dich ruhig um. (Klidně se rozhlédni.)",
+					"opens": true,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Danke schön!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Der Fußball kostet dreißig Euro. Das ist teuer! (To je drahé!) Und ist er für Lena? Sie mag doch Sterne.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Die Kette kostet acht Euro. Sie ist nicht teuer. Für wen ist sie? (Pro koho je?)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Für meinen Freundin Lena.",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Für mein Freundin Lena.",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Für meine Freundin Lena.",
+							"next": 6,
+							"requires": "",
+							"unless": "",
+							"gives": "kette",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hm, nicht ganz. Je to die Freundin, takže: für meine Freundin. (der Bruder → für meinen Bruder, das Kind → für mein Kind)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Wie schön! Ich packe sie ein. (Zabalím ji.) Hat Lena Geschwister? (Má Lena sourozence?)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Ja, einen Bruder. Er heißt Paul und ist sechs.",
+							"next": 7,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Kleine Brüder fragen auf Partys immer: „Und für mich?“ Die Seifenblasen hier sind billig, nur ein Euro. Kaufst du sie für ihn?",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Ja, ich kaufe sie für er!",
+							"next": 8,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ja, ich kaufe sie für dich!",
+							"next": 9,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ja, ich kaufe sie für ihn!",
+							"next": 10,
+							"requires": "",
+							"unless": "",
+							"gives": "seifenblasen",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Fast! Po „für“ je 4. pád: er → ihn. Takže: für ihn.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 7,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Für mich? Haha, danke, aber ich bin kein Kind mehr! Die Seifenblasen sind für Paul – Paul ist „er“.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 7,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Prima! Zusammen neun Euro, bitte. (Dohromady devět eur.)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Hier, bitte: fünf Euro von Max und vier Euro von mir.",
+							"next": 11,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Danke! Viel Spaß auf der Party! Und alles Gute für Lena!",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Danke! Auf Wiedersehen!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "bought_all",
+							"ending": ""
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "paul",
+			"name": "Paul",
+			"place": "park",
+			"pos": [
+				-9,
+				5
+			],
+			"rot": 0,
+			"look": "person",
+			"color": "#f2a33a",
+			"lines": [
+				{
+					"text": "Schau! So viele Seifenblasen! Fang sie! (Chytej je!)",
+					"opens": true,
+					"requires": "paul_happy",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Haha, super, Paul!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hallo! Ich bin Paul. Ist das Geschenk für Lena? Und… hast du auch etwas für mich? (Máš taky něco pro mě?)",
+					"opens": true,
+					"requires": "seifenblasen",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Ja! Die Seifenblasen sind für dich, Paul.",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "seifenblasen",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hallo! Ich bin Paul. Meine Schwester Lena hat heute Geburtstag! Hast du ein Geschenk für sie?",
+					"opens": true,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch nicht. (Ještě ne.)",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Für mich? Juhu! Danke! Ich mag dich! Magst du mich auch? (Máš mě taky rád/a?)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Ja, ich mag mich auch!",
+							"next": 4,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ja, ich mag ihn auch!",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ja, ich mag dich auch!",
+							"next": 6,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Haha! Du magst dich? Ich frage: Magst du MICH? (mich = mě, dich = tebe)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Ihn? Wen? Ich bin doch hier! (Koho? Vždyť jsem tady!) Mně řekni: dich.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Juhu! Komm, Mama ist dort. Sie wartet auf dich! (Čeká na tebe!)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Okay, Paul!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "paul_happy",
+							"ending": ""
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "hoffmann",
+			"name": "Frau Hoffmann",
+			"place": "park",
+			"pos": [
+				-5,
+				-3
+			],
+			"rot": 0,
+			"look": "person",
+			"color": "#8064a2",
+			"lines": [
+				{
+					"text": "Lena wartet auf dich! Sie ist dort am Tisch. (U stolu.)",
+					"opens": true,
+					"requires": "schulz_done",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Danke, Frau Hoffmann!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Herr Schulz sitzt dort auf der Bank. Geh und sag Hallo! (Jdi ho pozdravit!)",
+					"opens": true,
+					"requires": "met_hoffmann",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Ja, gern!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hallo! Schön, dass du da bist! (Jsem ráda, že jsi tady!) Siehst du den Mann dort auf der Bank? Kennst du ihn?",
+					"opens": true,
+					"requires": "paul_happy",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Ja, ich kenne sie. Das ist Herr Schulz!",
+							"next": 4,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ja, ich kenne ihn. Das ist Herr Schulz!",
+							"next": 6,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ja, ich kenne er.",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hallo, willkommen im Park! Ich bin Frau Hoffmann, Lenas Mama. Paul wartet schon auf dich. Er ist dort bei den Bäumen.",
+					"opens": true,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Danke! Ich gehe zu Paul.",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "„sie“? Nein, Herr Schulz ist ein Mann: er → ihn. Ich kenne ihn.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Fast! Po „kennen“ je 4. pád: er → ihn. Ich kenne ihn.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Ja, genau! Er ist unser Nachbar und kommt auch auf die Party. Geh und sag Hallo! (Jdi ho pozdravit!)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Gute Idee!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "met_hoffmann",
+							"ending": ""
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "schulz",
+			"name": "Herr Schulz",
+			"place": "park",
+			"pos": [
+				7.5,
+				5
+			],
+			"rot": 0,
+			"look": "person",
+			"color": "#6b8e5a",
+			"lines": [
+				{
+					"text": "Viel Spaß auf der Party! Und bis übermorgen im Deutschkurs!",
+					"opens": true,
+					"requires": "schulz_done",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Bis übermorgen, Herr Schulz!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hallo! Kennst du mich noch? (Znáš mě ještě? = Pamatuješ si mě?)",
+					"opens": true,
+					"requires": "met_hoffmann",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Ja, ich kenne ihn!",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ja, natürlich kenne ich Sie, Herr Schulz!",
+							"next": 4,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Ja, ich kenne mich!",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Oh, hallo! Ich lese noch ein bisschen. (Ještě si trochu čtu.) Die Party beginnt bald.",
+					"opens": true,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Okay, bis später!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hm, nicht ganz. Mluvíš přímo se mnou a mně vykáš: „Sie“. Takže: Ich kenne Sie.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Sehr gut! Heute ist Samstag. Am Montag ist unsere nächste Stunde im Deutschkurs. Wann ist das? (Kdy to je?)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Morgen.",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Heute.",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Übermorgen.",
+							"next": 6,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Nein. Heute ist Samstag, morgen ist Sonntag. heute = dnes, morgen = zítra, übermorgen = pozítří.",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Richtig, übermorgen! Weißt du was? Du verstehst jetzt so viel Deutsch! Ich bin stolz auf dich. (Jsem na tebe pyšný.) Jetzt geh zu Lena!",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Danke, Herr Schulz! Bis übermorgen!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "schulz_done",
+							"ending": ""
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "park",
+			"pos": [
+				-1,
+				-3.6
+			],
+			"rot": 0,
+			"look": "person",
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Da bist du ja! Ich freue mich so! (Mám takovou radost!)",
+					"opens": true,
+					"requires": "schulz_done",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Alles Gute zum Geburtstag, Lena! Das Geschenk ist für mich.",
+							"next": 3,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Alles Gute zum Geburtstag, Lena! Das Geschenk ist für dich.",
+							"next": 5,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						},
+						{
+							"text": "Alles Gute zum Geburtstag, Lena! Das Geschenk ist für ihn.",
+							"next": 4,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hallo! Du bist da, toll! Einen Moment, bitte – ich helfe Mama mit dem Kuchen. (Chvilku, pomáhám mamince s dortem.)",
+					"opens": true,
+					"requires": "kette",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Okay, Lena!",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Hallo! Du bist schon hier? Die Party beginnt bald. Wo ist Max? Kommt er auch?",
+					"opens": true,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Ja, er kommt bald! (Ano, brzy přijde!)",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Für dich? Haha! Ich habe heute Geburtstag, nicht du! (Narozeniny mám dnes já, ne ty!)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Für ihn? Für wen? Ich bin doch hier! (Pro koho? Vždyť jsem tady!)",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "",
+							"sets": "",
+							"ending": ""
+						}
+					]
+				},
+				{
+					"text": "Für mich? Danke! Oh, eine blaue Kette mit Sternen! Sie ist wunderschön! Von dir und von Max? Ich mag euch!",
+					"opens": false,
+					"requires": "",
+					"unless": "",
+					"choices": [
+						{
+							"text": "Gern geschehen, Lena! (Rádo se stalo!)",
+							"next": -1,
+							"requires": "",
+							"unless": "",
+							"gives": "",
+							"takes": "kette",
+							"sets": "",
+							"ending": "Lena si řetízek hned připne. Vtom přiběhne Max s modrými balonky: „Wartet auf mich! Alles Gute, Lena!“ Paní Hoffmannová přinese veganský čokoládový dort a jahodový sorbet, Paul fouká bubliny a všichni zpívají „Zum Geburtstag viel Glück!“. Lena se usměje: „Ich mag euch!“ (Mám vás ráda!) Když jsi přijel/a do Lindenbergu, nerozuměl/a jsi skoro nic. Dnes rozumíš skoro všemu a odpovídáš německy. Dnes jsi procvičil/a: mich, dich, ihn, sie, uns, euch, Sie; für + 4. pád (für dich, für ihn, für meine Freundin); kam jdeme: in den Laden, in den Park, ins Kino; a heute, morgen, übermorgen. Herzlichen Glückwunsch!"
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "wortliste",
+			"name": "Slovníček: Lekce 10",
+			"place": "marktplatz",
+			"pos": [
+				3,
+				9
+			],
+			"color": "#f2c14e",
+			"description": "ZÁJMENA VE 4. PÁDĚ (koho? co?): ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, Sie → Sie\nSiehst du mich? = Vidíš mě?   Ich kenne ihn. = Znám ho.   Ich besuche euch. = Navštívím vás.   Kennen Sie mich? = Znáte mě?\nFÜR + 4. PÁD (pro koho?): für mich = pro mě, für dich = pro tebe, für Lena = pro Lenu\nder Bruder → für meinen Bruder, die Mutter → für meine Mutter, das Kind → für mein Kind\nWOHIN? (kam?) IN + 4. PÁD: der Park → in den Park, der Laden → in den Laden, die Stadt → in die Stadt, das Kino → ins Kino (ins = in das)\nKDY: heute = dnes, morgen = zítra, übermorgen = pozítří\nSLOVESA: kommen = přijít, gehen = jít, bringen = přinést, kaufen = koupit, besuchen = navštívit, kennen = znát, schenken = darovat\nSLOVÍČKA: das Geschenk = dárek, der Geburtstag = narozeniny, die Kette = řetízek, das Eis = zmrzlina, der Park = park, das Kino = kino, der Laden = obchod, billig = levný, teuer = drahý\nAlles Gute zum Geburtstag! = Všechno nejlepší k narozeninám!   Ich freue mich! = Mám radost!"
+		},
+		{
+			"id": "kette",
+			"name": "Modrý řetízek s hvězdičkami (die Kette)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#4f81bd",
+			"description": "Tenký řetízek s malými modrými hvězdičkami, zabalený v dárkovém papíře. Stál acht Euro (osm eur). Das Geschenk ist für Lena!"
+		},
+		{
+			"id": "seifenblasen",
+			"name": "Bublifuk (die Seifenblasen)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#9bbb59",
+			"description": "Malý bublifuk za jedno euro. Billig! (Levné!) Die Seifenblasen sind für Paul – für ihn."
+		}
+	]
+}

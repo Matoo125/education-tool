@@ -1,0 +1,1136 @@
+{
+	"title": "Kurs 4: Im Kaufhaus",
+	"intro": "Příští týden jede tvoje třída na školní výlet do hor a ty nemáš nepromokavou bundu, rukavice ani pořádné boty. Paní Hoffmannová, maminka tvé spolužačky Leny, tě vzala do města do obchodního domu. Prodavači tam mluví jenom německy!",
+	"goal": "Kup si podle seznamu všechno na hory, vejdi se do rozpočtu a zaplať u pokladny.",
+	"start_place": "stadt",
+	"start_pos": [
+		0,
+		11
+	],
+	"places": [
+		{
+			"id": "stadt",
+			"name": "Hlavní ulice v Lindenbergu (die Hauptstraße)",
+			"size": 34,
+			"weather": "cloudy",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-4,
+						-13
+					],
+					"color": "#d9b38c"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						0,
+						-13
+					],
+					"color": "#d9b38c"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						4,
+						-13
+					],
+					"color": "#d9b38c"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-11,
+						-13
+					],
+					"color": "#9cc3e0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						11,
+						-13
+					],
+					"color": "#e8b4a8"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-2,
+						-10.2
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						2,
+						-10.2
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-6,
+						-8
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						6,
+						-8
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-4,
+						8
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						4,
+						8
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-7.5,
+						2
+					],
+					"rot": 90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						10.5,
+						3
+					],
+					"rot": -90
+				},
+				{
+					"kind": "fountain",
+					"pos": [
+						6,
+						3
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						-5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						-5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						8
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-13,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						13,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-6,
+						15.5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						6,
+						15.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-15.5,
+						-14
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15.5,
+						-14
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-9.5,
+						0.5
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						12.5,
+						10.5
+					]
+				},
+				{
+					"kind": "cat",
+					"pos": [
+						12,
+						-7
+					],
+					"rot": 200,
+					"color": "#f4f1ea"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						-10.4
+					],
+					"rot": 0,
+					"to": "kleidung",
+					"label": "Kaufhaus"
+				}
+			]
+		},
+		{
+			"id": "kleidung",
+			"name": "Oddělení oblečení (die Kleidung)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-5,
+						-7.2
+					],
+					"color": "#c9a27a"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						0,
+						-7.2
+					],
+					"color": "#c9a27a"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						5,
+						-7.2
+					],
+					"color": "#c9a27a"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.3,
+						-1
+					],
+					"rot": 90,
+					"color": "#c9a27a"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.3,
+						3.5
+					],
+					"rot": 90,
+					"color": "#c9a27a"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						0,
+						-3
+					],
+					"color": "#4f81bd"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3.5,
+						3.5
+					],
+					"color": "#9bbb59"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.6,
+						-6.4
+					],
+					"color": "#d9c7a3"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						5.4,
+						-5.4
+					],
+					"color": "#d9c7a3"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-3.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-6.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						7,
+						3.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-3.5,
+						7
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1.5,
+						6.6
+					],
+					"rot": 180
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "stadt",
+					"label": "Hauptstraße"
+				},
+				{
+					"pos": [
+						7.6,
+						0
+					],
+					"rot": -90,
+					"to": "schuhe",
+					"label": "Schuhe und Kasse"
+				}
+			]
+		},
+		{
+			"id": "schuhe",
+			"name": "Boty a pokladna (Schuhe und Kasse)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-4,
+						-7.2
+					],
+					"color": "#8a6a4a"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						0,
+						-7.2
+					],
+					"color": "#8a6a4a"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.3,
+						-2
+					],
+					"rot": -90,
+					"color": "#8a6a4a"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.3,
+						2.5
+					],
+					"rot": -90,
+					"color": "#8a6a4a"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						4,
+						-6.3
+					],
+					"color": "#555555"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-1,
+						2
+					],
+					"rot": 0
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						2.5,
+						2
+					],
+					"rot": 0
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						0.75,
+						5.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.6,
+						-6.6
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.6,
+						6.4
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						5.4,
+						6.6
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						3,
+						7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						-3.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						3.5
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-7.6,
+						0
+					],
+					"rot": 90,
+					"to": "kleidung",
+					"label": "Kleidung"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "hoffmann",
+			"name": "Frau Hoffmann",
+			"place": "stadt",
+			"pos": [
+				-5,
+				1.5
+			],
+			"color": "#c0504d",
+			"lines": [
+				{
+					"text": "Da bist du ja! Hast du alles für die Berge? (Máš všechno na hory?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja! Eine Regenjacke und Handschuhe. Die Schuhe kommen am Freitag.",
+							"next": -1,
+							"ending": "Paní Hoffmannová si přečte účtenku: „Zweiundsiebzig Euro neunzig, und sieben Euro zehn zurück. Perfekt!“ Paul hrdě hláskuje: „Be – E – Er – Ge – E!“ V pátek ti pošťák přinese nové boty a příští týden vyrazíš s třídou na hory. Dnes ses naučil/a říct, co potřebuješ (Ich brauche eine Jacke, ein Hemd, Schuhe), zeptat se „Was kostet …?“, číst ceny s čárkou, rozumět německým číslům a hláskovat slovo s Ü a ß. Gute Reise in die Berge!"
+						}
+					],
+					"requires": "paid"
+				},
+				{
+					"text": "Lena wartet im Kaufhaus, bei der Kleidung. Paul und ich bleiben hier auf der Bank. (Lena čeká v obchodním domě u oblečení. My s Paulem zůstaneme tady na lavičce.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay, bis gleich! (Zatím!)",
+							"next": -1
+						}
+					],
+					"requires": "packliste"
+				},
+				{
+					"text": "Hallo! Nächste Woche fahrt ihr in die Berge. Dort ist es kalt und nass. (Příští týden jedete na hory. Tam je zima a mokro.) In der Stadt gibt es ein Kaufhaus. Dort kaufen wir alles!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Was brauche ich? (Co potřebuju?)",
+							"next": 3
+						},
+						{
+							"text": "Super! Gehen wir! (Super! Jdeme!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Hier sind deine Packliste und das Geld von deiner Mama: achtzig Euro. (Tady je tvůj seznam a peníze od maminky: osmdesát eur.) Lies die Liste genau! Und die Wortliste dort, neben dem Brunnen, nimm sie mit! (Vezmi si i slovníček u kašny!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Frau Hoffmann!",
+							"next": -1,
+							"gives": "packliste"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "paul",
+			"name": "Paul",
+			"place": "stadt",
+			"pos": [
+				-4,
+				4.5
+			],
+			"color": "#f2c14e",
+			"lines": [
+				{
+					"text": "Eszett und U-Umlaut! Das kann ich! (To umím!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Toll, Paul!",
+							"next": -1
+						}
+					],
+					"requires": "paul_abc"
+				},
+				{
+					"text": "Hallo! Ich bin Paul. Ich bin sechs. Ich kann schon das ABC! Pe – A – U – El: Paul! (Už umím abecedu! P–A–U–L: Paul!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Toll, Paul! (Super, Paule!)",
+							"next": 2
+						},
+						{
+							"text": "Tschüss, Paul!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Weißt du was? „ß“ heißt Eszett, wie in „Straße“. Das ist kein Be! Und „ü“ heißt U-Umlaut, wie in „Mühle“. (Víš co? „ß“ se jmenuje Eszett, to není B! A „ü“ je U-Umlaut.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Paul! Eszett und U-Umlaut.",
+							"next": -1,
+							"sets": "paul_abc"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "kleidung",
+			"pos": [
+				-4.5,
+				-1
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Schöne Jacke! Jetzt zur Kasse. Sie ist bei den Schuhen, dort rechts. (Pokladna je u bot, tamhle vpravo.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Lena!",
+							"next": -1
+						}
+					],
+					"requires": "tasche"
+				},
+				{
+					"text": "Frau Lorenz hilft dir. Sag einfach: „Ich brauche …“ (Paní Lorenzová ti pomůže. Řekni prostě: „Potřebuju…“)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay!",
+							"next": -1
+						}
+					],
+					"requires": "lena_price"
+				},
+				{
+					"text": "Hallo! Wo ist deine Packliste? Mama hat sie. Sie wartet draußen mit Paul. (Kde máš seznam? Má ho máma. Čeká venku s Paulem.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich gehe zu ihr. (Jdu za ní.)",
+							"next": -1
+						}
+					],
+					"unless": "packliste"
+				},
+				{
+					"text": "Da bist du ja! Schau, die Mütze ist aus Baumwolle und schön warm. Auf dem Schild steht: 12,50 €. Was kostet die Mütze? (Na cenovce je… Kolik čepice stojí?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Sie kostet hundertfünfundzwanzig Euro.",
+							"next": 4
+						},
+						{
+							"text": "Sie kostet zwölf Euro fünfzig.",
+							"next": 5
+						},
+						{
+							"text": "Sie kostet einundzwanzig Euro fünfzig.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Hm, nein. Čárka odděluje eura a centy: 12,50 € je 12 eur a 50 centů. 12 = zwölf, 50 = fünfzig. Řekne se: „zwölf Euro fünfzig“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Genau, zwölf Euro fünfzig! Ich habe fünfzehn Euro, ich kaufe sie. (Mám patnáct eur, koupím si ji.) Und jetzt du: Frau Lorenz, die Verkäuferin, hilft dir.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Super, danke!",
+							"next": -1,
+							"sets": "lena_price"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "max",
+			"name": "Max",
+			"place": "kleidung",
+			"pos": [
+				-4,
+				4.5
+			],
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Mit der Mütze bin ich ein Profi in den Bergen! Haha! (S čepicí jsem na horách profík!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Haha, bis Montag, Max!",
+							"next": -1
+						}
+					],
+					"requires": "max_helped"
+				},
+				{
+					"text": "Hey! Schau mal, mein Hut! Super für die Berge, oder? (Koukej, můj klobouk! Super na hory, ne?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja! Der Hut ist super warm.",
+							"next": 2
+						},
+						{
+							"text": "Nein, Max. Du brauchst eine Mütze. Sie ist warm.",
+							"next": 4
+						},
+						{
+							"text": "Nein, Max. Du brauchst eine Tasche.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Wirklich? In den Bergen ist es kalt und windig. (Opravdu? Na horách je zima a fouká.) Der Hut je klobouk, uši ti nezahřeje. Na hlavu do zimy patří čepice: die Mütze.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Eine Tasche auf dem Kopf? Haha! Die Tasche je taška. Co si dát do zimy na hlavu?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Stimmt! Eine Mütze aus Baumwolle. Sie kostet nur neun Euro. Danke! (Máš pravdu! Stojí jen devět eur. Díky!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen! (Není zač!)",
+							"next": -1,
+							"sets": "max_helped"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "lorenz",
+			"name": "Frau Lorenz",
+			"place": "kleidung",
+			"pos": [
+				2.5,
+				-5
+			],
+			"color": "#8064a2",
+			"lines": [
+				{
+					"text": "Die Kasse ist bei den Schuhen. Viel Spaß in den Bergen! (Pokladna je u bot. Ať se ti na horách líbí!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Frau Lorenz!",
+							"next": -1
+						}
+					],
+					"requires": "tasche"
+				},
+				{
+					"text": "Guten Tag! Einen Moment, bitte. Ich glaube, Lena sucht dich. Sie ist dort, bei den Mützen. (Myslím, že tě hledá Lena. Je tamhle u čepic.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke!",
+							"next": -1
+						}
+					],
+					"unless": "lena_price"
+				},
+				{
+					"text": "Guten Tag! Ich bin Frau Lorenz. Hier gibt es Hosen, Hemden, Blusen, Kleider und Jacken. Was brauchst du? (Co potřebuješ?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich brauche ein Regenjacke und ein Handschuhe.",
+							"next": 3
+						},
+						{
+							"text": "Ich brauche eine Regenjacke und Handschuhe.",
+							"next": 4
+						},
+						{
+							"text": "Ich brauche eine Regenjacke und eine Handschuhe.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Fast! (Skoro!) Die Jacke je ženského rodu, takže „eine Jacke“. Handschuhe jsou množné číslo a tam se „ein/eine“ nedává: „Ich brauche Handschuhe.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Gut! Alle Regenjacken hier sind wasserdicht. (Všechny jsou nepromokavé.) Die rote kostet neunundfünfzig Euro neunzig, die grüne vierundvierzig Euro und die blaue vierunddreißig Euro fünfzig. Welche nimmst du? (Kterou si vezmeš?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Die rote, bitte.",
+							"next": 5
+						},
+						{
+							"text": "Die grüne, bitte.",
+							"next": 6
+						},
+						{
+							"text": "Was kostet die blaue Jacke, bitte?",
+							"next": 8
+						},
+						{
+							"text": "Die blaue, bitte.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Die rote Jacke kostet 59,90 €. Podívej se do svého seznamu: na bundu máš nejvýš 40 eur.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Pozor: vierundvierzig je 44 (4 a 40), ne 40! To je víc, než můžeš za bundu dát.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Gute Wahl! Sie kostet nur 34,50 €. Und hier gibt es Handschuhe aus Fleece, warm und vegan. Ein Paar kostet acht Euro fünfzig. (Pár stojí 8,50 €.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Super! Ein Paar, bitte.",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "Die blaue Jacke kostet vierunddreißig Euro fünfzig. (34,50 €)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke! (Díky!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Bitte schön! Ich packe alles in eine Stofftasche. Bezahlen kannst du an der Kasse, bei den Schuhen. (Zabalím ti všechno do látkové tašky. Zaplatit můžeš u pokladny u bot.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Vielen Dank, Frau Lorenz!",
+							"next": -1,
+							"gives": "tasche"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "aydin",
+			"name": "Herr Aydin",
+			"place": "schuhe",
+			"pos": [
+				4,
+				-4
+			],
+			"color": "#4bacc6",
+			"lines": [
+				{
+					"text": "Danke für deinen Einkauf! Die Schuhe kommen am Freitag. Tschüss! (Díky za nákup! Boty přijdou v pátek.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Tschüss, Herr Aydin!",
+							"next": -1
+						}
+					],
+					"requires": "paid"
+				},
+				{
+					"text": "Hallo! Hier gibt es Schuhe, und hier ist die Kasse. Brauchst du auch eine Jacke? Die Jacken sind nebenan, bei Frau Lorenz. (Bundy jsou vedle u paní Lorenzové.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, ich gehe zuerst zu Frau Lorenz. (Půjdu nejdřív za paní Lorenzovou.)",
+							"next": -1
+						}
+					],
+					"unless": "tasche"
+				},
+				{
+					"text": "Hallo! Ich bin Herr Aydin. Hier gibt es Schuhe, und hier ist auch die Kasse. Was brauchst du noch? (Co ještě potřebuješ?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich brauche eine Schuhe, bitte.",
+							"next": 3
+						},
+						{
+							"text": "Ich brauche Wanderschuhe, bitte. Größe sechsunddreißig.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Eine Schuhe? Boty jsou množné číslo, tam „eine“ nepatří. Řekni: „Ich brauche Schuhe.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Wir haben vegane Wanderschuhe aus Stoff, wasserdicht. Das Paar kostet neunundzwanzig Euro neunzig. Aber Größe 36 gibt es heute nicht. (Ale velikost 36 dnes nemáme.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Oh nein! Was jetzt? (Co teď?)",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Kein Problem! Wir schicken die Schuhe am Freitag zu dir nach Hause. (V pátek ti je pošleme domů.) Wie ist deine Adresse?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Mühlenstraße acht, in Lindenberg.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Mühlenstraße? Wie schreibt man das? Buchstabier bitte! (Jak se to píše? Hláskuj, prosím!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Em – U – Ha – El – E – En – Es – Te – Er – A – Eszett – E",
+							"next": 7
+						},
+						{
+							"text": "Em – U-Umlaut – Ha – El – E – En – Es – Te – Er – A – Be – E",
+							"next": 8
+						},
+						{
+							"text": "Em – U-Umlaut – Ha – El – E – En – Es – Te – Er – A – Eszett – E",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "Hm, da fehlt etwas. (Něco tam chybí.) V „Mühlenstraße“ je „ü“, ne „u“. Hláskuje se „U-Umlaut“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Ein Be? Nein! Písmeno „ß“ vypadá trochu jako B, ale jmenuje se „Eszett“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Perfekt, danke! Jetzt bezahlst du alles: die Jacke, die Handschuhe und die Schuhe. Mein Drucker ist kaputt. Ich sage den Preis, und du schreibst ihn für Frau Hoffmann auf. (Tiskárna je rozbitá. Řeknu cenu a ty ji zapíšeš pro paní Hoffmannovou.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Okay, ich schreibe! (Píšu!)",
+							"next": 10
+						}
+					]
+				},
+				{
+					"text": "Das macht zusammen zweiundsiebzig Euro neunzig. (Dohromady to dělá…) Was schreibst du?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "27,90 €",
+							"next": 11
+						},
+						{
+							"text": "72,19 €",
+							"next": 11
+						},
+						{
+							"text": "72,90 €",
+							"next": 12
+						}
+					]
+				},
+				{
+					"text": "Pozor! V němčině se jednotky říkají před desítkami: zweiundsiebzig = 2 a 70, tedy 72. A neunzig = 90, ale neunzehn = 19.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 10
+						}
+					]
+				},
+				{
+					"text": "Richtig, 72,90 €! Du gibst mir achtzig Euro, also bekommst du sieben Euro zehn zurück. Hier ist der Kassenbon. (Dáš mi 80 eur, dostaneš 7,10 € zpátky. Tady je účtenka.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke schön, Herr Aydin! Auf Wiedersehen!",
+							"next": -1,
+							"gives": "kassenbon",
+							"sets": "paid"
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "wortliste",
+			"name": "Slovníček: Im Kaufhaus",
+			"place": "stadt",
+			"pos": [
+				3,
+				6.5
+			],
+			"color": "#f2c14e",
+			"description": "OBLEČENÍ (die Kleidung): die Hose = kalhoty, das Hemd = košile, die Bluse = halenka, das Kleid = šaty, die Jacke = bunda, die Regenjacke = nepromokavá bunda, der Mantel = kabát, die Mütze = čepice, der Hut = klobouk, der Schal = šála, die Handschuhe = rukavice, die Schuhe = boty, die Wanderschuhe = turistické boty, das Paar = pár, die Tasche = taška\nZ ČEHO: aus Baumwolle = z bavlny, aus Stoff = z látky, aus Fleece = z flísu, wasserdicht = nepromokavý\nNAKUPOVÁNÍ: die Stadt = město, das Kaufhaus = obchodní dům, kaufen = kupovat, brauchen = potřebovat, kosten = stát (o ceně), es gibt = je, jsou, existuje, die Kasse = pokladna, die Verkäuferin = prodavačka\nWas kostet die Mütze? = Kolik stojí čepice?  Sie kostet 12,50 € (zwölf Euro fünfzig).\nWas kosten die Schuhe? = Kolik stojí boty?  Sie kosten 29,90 € (neunundzwanzig Euro neunzig).\nCENY: Čárka odděluje eura a centy. Jednotky se říkají před desítkami: 21 = einundzwanzig (1 a 20), 34 = vierunddreißig, 72 = zweiundsiebzig.\nČÍSLA: 13 dreizehn, 19 neunzehn, 20 zwanzig, 30 dreißig, 40 vierzig, 50 fünfzig, 60 sechzig, 70 siebzig, 80 achtzig, 90 neunzig, 100 hundert\nGRAMATIKA: Ich brauche / Ich kaufe … die → eine: eine Hose, eine Jacke. das → ein: ein Hemd, ein Kleid. Množné číslo bez členu: Ich brauche Schuhe. Ich brauche Handschuhe.\nABECEDA: A á, B bé, C cé, D dé, E é, F ef, G gé, H há, I í, J jot, K ká, L el, M em, N en, O ó, P pé, Q kú, R er, S es, T té, U ú, V fau, W vé, X iks, Y ypsilon, Z cet. Ä = A-Umlaut, Ö = O-Umlaut, Ü = U-Umlaut, ß = Eszett (ostré s, zní jako ss).\nWie schreibt man das? = Jak se to píše?  Buchstabier bitte! / Buchstabieren Sie bitte! = Hláskuj, prosím! / Hláskujte, prosím!"
+		},
+		{
+			"id": "packliste",
+			"name": "Packliste (seznam na výlet na hory)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#9bbb59",
+			"description": "KLASSENFAHRT IN DIE BERGE (školní výlet na hory)\ndie Mütze: máš z domova\nder Schal: máš z domova\ndie Regenjacke (wasserdicht): KOUPIT, nejvýš 40 €\ndie Handschuhe (ein Paar): KOUPIT\ndie Wanderschuhe (ein Paar, Größe 36): KOUPIT\n\nPeníze: 80 € od maminky.\nAdresa: Mühlenstraße 8, Lindenberg"
+		},
+		{
+			"id": "tasche",
+			"name": "Stofftasche (látková taška)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#4f81bd",
+			"description": "V tašce je modrá nepromokavá bunda (die Regenjacke, 34,50 €) a jeden pár rukavic z flísu (ein Paar Handschuhe, 8,50 €). Ještě nezaplaceno: pokladna je u bot!"
+		},
+		{
+			"id": "kassenbon",
+			"name": "Kassenbon (účtenka)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#f4f1ea",
+			"description": "Regenjacke, blau: 34,50 €\nHandschuhe, Fleece (1 Paar): 8,50 €\nWanderschuhe, vegan (1 Paar), Lieferung am Freitag: 29,90 €\nZUSAMMEN (celkem): 72,90 €\nGEGEBEN (dáno): 80,00 €\nZURÜCK (vráceno): 7,10 €\nLieferadresse (adresa doručení): Mühlenstraße 8, Lindenberg"
+		}
+	]
+}

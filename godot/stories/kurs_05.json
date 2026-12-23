@@ -1,0 +1,1490 @@
+{
+	"title": "Kurs 5: Das Fundbüro",
+	"intro": "Je sobota a v knihovně v Lindenbergu bylo celý den plno. Lidé tu zapomněli spoustu věcí a teď je hledají ve ztrátách a nálezech (im Fundbüro). Knihovnice paní Brandtová ale venku nosí bedny s knihami a nestíhá.",
+	"goal": "Pomoz paní Brandtové ve ztrátách a nálezech: vrať klíč, hrnek a kalkulačku jejich majitelům.",
+	"start_place": "draussen",
+	"start_pos": [
+		0,
+		9
+	],
+	"places": [
+		{
+			"id": "draussen",
+			"name": "Před knihovnou (vor der Bibliothek)",
+			"size": 34,
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-6,
+						-13
+					],
+					"color": "#d9c7a7"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-2,
+						-13
+					],
+					"color": "#d9c7a7"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						2,
+						-13
+					],
+					"color": "#d9c7a7"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						6,
+						-13
+					],
+					"color": "#d9c7a7"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-2,
+						-10.2
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						2,
+						-10.2
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-4,
+						-9
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						4,
+						-9
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						8.5,
+						-5
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						9.6,
+						-4.2
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						9,
+						-3.1
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-6,
+						3
+					],
+					"rot": 90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						6,
+						4
+					],
+					"rot": -90
+				},
+				{
+					"kind": "fountain",
+					"pos": [
+						-9,
+						-4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-14,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						14,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-7,
+						15.5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						7,
+						15.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-15.5,
+						-14
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15.5,
+						-14
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-3,
+						6
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						3,
+						6
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-12,
+						9
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						12.5,
+						10
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-3,
+						14.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						3,
+						14.5
+					]
+				},
+				{
+					"kind": "cat",
+					"pos": [
+						-11,
+						7
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						-10.4
+					],
+					"rot": 0,
+					"to": "eingang",
+					"label": "Bibliothek"
+				}
+			]
+		},
+		{
+			"id": "eingang",
+			"name": "Vstupní hala (die Eingangshalle)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "table",
+					"pos": [
+						0,
+						-6
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0,
+						-6.9
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-1.7,
+						-6.8
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						1.7,
+						-6.8
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-4,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						4,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						-4.5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						-4.5
+					],
+					"rot": -90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-6.9,
+						4.5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						6.9,
+						4.5
+					],
+					"rot": -90
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						2.8
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						7,
+						2.8
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "draussen",
+					"label": "Ausgang"
+				},
+				{
+					"pos": [
+						-7.6,
+						0
+					],
+					"rot": 90,
+					"to": "lesesaal",
+					"label": "Lesesaal"
+				},
+				{
+					"pos": [
+						7.6,
+						0
+					],
+					"rot": -90,
+					"to": "kinderecke",
+					"label": "Kinderecke"
+				}
+			]
+		},
+		{
+			"id": "lesesaal",
+			"name": "Čítárna (der Lesesaal)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-2.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						0,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						2.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						-4
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						0
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						4
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-4.5,
+						7.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-2,
+						7.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						2.5,
+						7.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-3,
+						-2.5
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3,
+						-3.35
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3,
+						-1.65
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-3,
+						2.5
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3,
+						1.65
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3,
+						3.35
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						1.5,
+						-2.5
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1.5,
+						-3.35
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						6.9,
+						-3.2
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						6.9,
+						3.2
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						7.6,
+						0
+					],
+					"rot": -90,
+					"to": "eingang",
+					"label": "Eingangshalle"
+				}
+			]
+		},
+		{
+			"id": "kinderecke",
+			"name": "Dětský koutek (die Kinderecke)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "blackboard",
+					"pos": [
+						2,
+						-7.7
+					]
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						0.5,
+						-4
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0.5,
+						-3.4
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						3.5,
+						-4
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3.5,
+						-3.4
+					],
+					"rot": 180
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-3.5,
+						-7.5
+					],
+					"color": "#e8a33d"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-6,
+						-7.5
+					],
+					"color": "#5fa36a"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						-3
+					],
+					"rot": -90,
+					"color": "#4f81bd"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						3
+					],
+					"rot": -90,
+					"color": "#e8a33d"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-3,
+						3.2
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3,
+						2.35
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3,
+						4.05
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3,
+						4
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3,
+						3.15
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3,
+						4.85
+					],
+					"rot": 180
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-6.9,
+						-3.5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-6.9,
+						3.5
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-7.6,
+						0
+					],
+					"rot": 90,
+					"to": "eingang",
+					"label": "Eingangshalle"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "brandt",
+			"name": "Frau Brandt",
+			"place": "draussen",
+			"pos": [
+				5.5,
+				-3.5
+			],
+			"color": "#8064a2",
+			"lines": [
+				{
+					"text": "Na, wie läuft es im Fundbüro? (Tak co, jak to jde ve ztrátách a nálezech?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Herr Schulz hat jetzt seinen Schlüssel. (Pan Schulz už má svůj klíč.)",
+							"next": 1,
+							"requires": "key_done"
+						},
+						{
+							"text": "Noch nicht alles. (Ještě ne všechno.)",
+							"next": 6
+						}
+					],
+					"requires": "helping"
+				},
+				{
+					"text": "Super! Und Frau Winter? Hat sie ihre Tasse? (Má svůj hrnek?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, sie hat ihre Tasse.",
+							"next": 2,
+							"requires": "winter_done"
+						},
+						{
+							"text": "Nein, noch nicht. (Ještě ne.)",
+							"next": 6,
+							"unless": "winter_done"
+						}
+					]
+				},
+				{
+					"text": "Toll! Und Max? Hat er seinen Taschenrechner? (Má svou kalkulačku?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, Max hat seinen Taschenrechner.",
+							"next": 3,
+							"requires": "max_done"
+						},
+						{
+							"text": "Nein, noch nicht. (Ještě ne.)",
+							"next": 6,
+							"unless": "max_done"
+						}
+					]
+				},
+				{
+					"text": "Wunderbar, danke! Schau, in der Kiste liegt noch ein Brief. Wir ___ ihn jetzt zusammen. (Teď ho spolu otevřeme.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Wir öffnet ihn.",
+							"next": 4
+						},
+						{
+							"text": "Wir öffnen ihn.",
+							"next": 5
+						},
+						{
+							"text": "Wir öffne ihn.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Fast! (Skoro!) U „wir“ má sloveso koncovku -en: wir lernen, wir spielen, wir öffn…",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Richtig, wir öffnen den Brief. Oh, der Brief ist für dich! Das ist dein Bibliotheksausweis. (Dopis je pro tebe! Je to tvoje čtenářská průkazka.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Frau Brandt! Das ist toll!",
+							"next": -1,
+							"ending": "Paní Brandtová ti podá průkazku s tvým jménem. „Willkommen in der Bibliothek Lindenberg!“ Ve ztrátách a nálezech ses osvědčil/a: pan Schulz má svůj klíč, paní Winterová svůj hrnek a Max svou kalkulačku. Naučil/a ses ptát „Ist das Ihr …? / Ist das dein …?“, rozlišit nicht a kein, dieser a welcher, liegt a steht, tázací slova wer, wo, wie, wann, woher a koncovky sloves: ich lerne, du lernst, er lernt, wir lernen, Sie lernen."
+						}
+					]
+				},
+				{
+					"text": "Kein Problem! Herr Schulz und Max warten in der Eingangshalle. Frau Winter ist im Lesesaal. (Pan Schulz a Max čekají ve vstupní hale, paní Winterová je v čítárně.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Okay, ich gehe! (Jdu na to!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Hallo! Schön, dich zu sehen! Ich mache heute neue Bibliotheksausweise. (Dnes dělám nové čtenářské průkazky.) Eine Frage für deinen Ausweis: Woher kommst du? (Odkud jsi?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich wohne aus Tschechien.",
+							"next": 8
+						},
+						{
+							"text": "Ich komme aus Tschechien.",
+							"next": 9
+						},
+						{
+							"text": "Ich kommst aus Tschechien.",
+							"next": 8
+						}
+					]
+				},
+				{
+					"text": "Hm, nicht ganz. Na otázku „Woher?“ (odkud) odpovíš slovesem kommen: „Ich komme aus …“. A u „ich“ má sloveso koncovku -e.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Aus Tschechien, schön! Und wo wohnst du jetzt? (A kde bydlíš teď?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich komme jetzt in Lindenberg.",
+							"next": 10
+						},
+						{
+							"text": "Wann wohnst du in Lindenberg?",
+							"next": 10
+						},
+						{
+							"text": "Ich wohne jetzt in Lindenberg.",
+							"next": 11
+						}
+					]
+				},
+				{
+					"text": "Fast! „Wo?“ znamená „kde?“. Odpovíš slovesem wohnen: „Ich wohne in …“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "Super! Hör mal: Ich arbeite heute allein und trage diese Kisten. Drinnen am Fundbüro warten Leute. Hilfst du mir? (Dnes pracuju sama a nosím tyhle bedny. Uvnitř u ztrát a nálezů čekají lidé. Pomůžeš mi?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, gern! Ich helfe Ihnen. (Ano, rád/a vám pomůžu.)",
+							"next": 12
+						}
+					]
+				},
+				{
+					"text": "Danke! Hier ist die Fundkiste. (Tady je krabice s nalezenými věcmi.) Und bei der Bank dort liegt eine Wortkarte. Lies sie zuerst! (A u lavičky tamhle leží kartička se slovíčky. Nejdřív si ji přečti!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Okay! Bis später, Frau Brandt!",
+							"next": -1,
+							"gives": "fundkiste",
+							"sets": "helping"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "schulz",
+			"name": "Herr Schulz",
+			"place": "eingang",
+			"pos": [
+				-2.2,
+				-3.6
+			],
+			"color": "#6b8e5a",
+			"lines": [
+				{
+					"text": "Danke noch einmal! Der Deutschkurs ist am Montag um vier Uhr. Kommst du? (Kurz je v pondělí ve čtyři. Přijdeš?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ich komme! Bis Montag, Herr Schulz!",
+							"next": -1
+						}
+					],
+					"requires": "key_done"
+				},
+				{
+					"text": "Ah, die Fundkiste! Ist mein Schlüssel da? (Je tam můj klíč?) *Vytáhneš z krabice zelený klíč a zeptáš se:*",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ist das dein Schlüssel?",
+							"next": 2
+						},
+						{
+							"text": "Ist das Ihr Schlüssel?",
+							"next": 3
+						},
+						{
+							"text": "Ist das Ihre Schlüssel?",
+							"next": 2
+						}
+					],
+					"requires": "fundkiste"
+				},
+				{
+					"text": "Hm, fast. Panu učiteli vykáš (Sie), tak řekni „Ihr“, ne „dein“. A je to der Schlüssel, takže „Ihr Schlüssel“ bez -e.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Nein, das ist nicht mein Schlüssel. Dieser Schlüssel ist grün, mein Schlüssel ist rot. *Vytáhneš druhý klíč.* Welcher Schlüssel ist rot? (Který klíč je červený?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Diese Schlüssel ist rot.",
+							"next": 4
+						},
+						{
+							"text": "Dieses Schlüssel ist rot.",
+							"next": 4
+						},
+						{
+							"text": "Dieser Schlüssel ist rot.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Fast! der Schlüssel → dieser Schlüssel. (die Tasse → diese Tasse, das Heft → dieses Heft.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Ja! Das ist mein Schlüssel! Vielen Dank! (Moc děkuju!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bitte schön, Herr Schulz!",
+							"next": -1,
+							"sets": "key_done"
+						}
+					]
+				},
+				{
+					"text": "Hallo! Schön, dich zu sehen! Ich warte auf Frau Brandt. Mein Schlüssel ist weg! (Čekám na paní Brandtovou. Můj klíč je pryč!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Frau Brandt ist draußen. (Paní Brandtová je venku.)",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "max",
+			"name": "Max",
+			"place": "eingang",
+			"pos": [
+				3,
+				-2.4
+			],
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Danke! Morgen lerne ich Mathe. Na ja… vielleicht. Heute spiele ich Fußball! (Zítra se učím matiku. No… možná. Dneska hraju fotbal!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Viel Spaß, Max! (Bav se!)",
+							"next": -1
+						}
+					],
+					"requires": "max_done"
+				},
+				{
+					"text": "Hey! Was hast du da? (Co to máš?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ist das Ihr Taschenrechner, Max?",
+							"next": 2
+						},
+						{
+							"text": "Ist das dein Taschenrechner, Max?",
+							"next": 3
+						},
+						{
+							"text": "Ist das mein Taschenrechner, Max?",
+							"next": 2
+						}
+					],
+					"requires": "taschenrechner"
+				},
+				{
+					"text": "Haha, nein! Kamarádovi tykáš: du → dein. „Ihr“ říkáš dospělým a „mein“ znamená „můj“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Ja! Das ist mein Taschenrechner! Paul hat ihn? Typisch Paul! Danke! (Paul ji měl? To je celý Paul!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bitte, Max!",
+							"next": -1,
+							"takes": "taschenrechner",
+							"sets": "max_done"
+						}
+					]
+				},
+				{
+					"text": "Mein Taschenrechner ist schwarz. Ist er vielleicht in der Kinderecke? Paul spielt oft dort. (Paul si tam často hraje.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich schaue mal! (Mrknu se!)",
+							"next": -1
+						}
+					],
+					"requires": "max_asked"
+				},
+				{
+					"text": "Hallo! Du hilfst im Fundbüro? Super! Schau mal: Ist das mein Taschenrechner? *Max se šibalsky směje a ukazuje ti sešit.*",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Nein, das ist nicht Taschenrechner.",
+							"next": 6
+						},
+						{
+							"text": "Nein, das ist kein Taschenrechner. Das ist ein Heft.",
+							"next": 7
+						},
+						{
+							"text": "Nein, das ist kein Heft. Das ist ein Taschenrechner.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Haha, nein! Tohle je sešit (ein Heft). Když něco vůbec není kalkulačka, řekneš „kein Taschenrechner“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Haha, genau! Aber im Ernst: Mein Taschenrechner ist weg. Er ist schwarz. (Ale vážně: moje kalkulačka je pryč. Je černá.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich suche ihn! (Budu ji hledat!)",
+							"next": -1,
+							"sets": "max_asked"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "kinderecke",
+			"pos": [
+				-1.5,
+				1
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Max hat seinen Taschenrechner? Super! Ich lese jetzt weiter. (Čtu dál.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Viel Spaß beim Lesen, Lena!",
+							"next": -1
+						}
+					],
+					"requires": "max_done"
+				},
+				{
+					"text": "Bring den Taschenrechner zu Max! Er wartet in der Eingangshalle. (Odnes kalkulačku Maxovi! Čeká ve vstupní hale.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Mache ich! (Jasně!)",
+							"next": -1
+						}
+					],
+					"requires": "lena_done"
+				},
+				{
+					"text": "Schau mal: Paul spielt Schule – mit einem Taschenrechner! Der Taschenrechner ist schwarz. Wer sucht einen Taschenrechner? (Kdo hledá kalkulačku?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Max! Sein Taschenrechner ist weg. (Jeho kalkulačka je pryč.)",
+							"next": 3,
+							"requires": "max_asked"
+						},
+						{
+							"text": "Ich weiß es nicht. (Nevím.)",
+							"next": 4,
+							"unless": "max_asked"
+						}
+					],
+					"requires": "lena_quiz"
+				},
+				{
+					"text": "Paul, das ist nicht dein Taschenrechner! Gib ihn bitte her. (Pauli, to není tvoje kalkulačka! Dej ji sem, prosím.) Hier, bitte – für Max.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Lena! Danke, Paul!",
+							"next": -1,
+							"gives": "taschenrechner",
+							"sets": "lena_done"
+						}
+					]
+				},
+				{
+					"text": "Frag doch im Fundbüro in der Eingangshalle. Vielleicht sucht jemand einen Taschenrechner. (Zeptej se ve vstupní hale. Možná někdo kalkulačku hledá.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gute Idee! (Dobrý nápad!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Hallo! Ich bin mit Paul hier. Ich lese ein Buch über Sterne. (Čtu knihu o hvězdách.) Und Paul? Paul ___ kein Buch, er spielt!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Paul lese kein Buch.",
+							"next": 6
+						},
+						{
+							"text": "Paul liest kein Buch.",
+							"next": 2,
+							"sets": "lena_quiz"
+						},
+						{
+							"text": "Paul lesen kein Buch.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Hm, nicht ganz. Sloveso lesen se mění: ich lese, du liest, er/sie liest. Paul = er.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "paul",
+			"name": "Paul",
+			"place": "kinderecke",
+			"pos": [
+				2,
+				-6
+			],
+			"color": "#f2994a",
+			"lines": [
+				{
+					"text": "Der Taschenrechner ist von Max? Okay… Jetzt schreibe ich an die Tafel! (Tak teď píšu na tabuli!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Super, Paul!",
+							"next": -1
+						}
+					],
+					"requires": "lena_done"
+				},
+				{
+					"text": "Hallo! Ich bin Paul. Ich bin sechs. Ich spiele Schule und ich bin der Lehrer! Ich frage, du antwortest. (Já se ptám, ty odpovídáš.) Wo ist die Tafel?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Die Tafel ist morgen.",
+							"next": 2
+						},
+						{
+							"text": "Die Tafel ist dort.",
+							"next": 3
+						},
+						{
+							"text": "Die Tafel ist grün.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Falsch! (Špatně!) „Wo?“ znamená „kde?“. Odpověz, KDE ta tabule je!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Richtig! Eine Eins für dich! (Jednička pro tebe! V Německu je 1 nejlepší známka.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Herr Lehrer Paul! (Děkuju, pane učiteli Pauli!)",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "winter",
+			"name": "Frau Winter",
+			"place": "lesesaal",
+			"pos": [
+				1.5,
+				-1
+			],
+			"color": "#9e7bb5",
+			"lines": [
+				{
+					"text": "Die Tasse steht auf dem Tisch, das Buch liegt auf dem Tisch. Alles ist gut! Danke! (Všechno je v pořádku!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Auf Wiedersehen, Frau Winter!",
+							"next": -1
+						}
+					],
+					"requires": "winter_done"
+				},
+				{
+					"text": "Oh, hallo! Was hast du da? (Co to máš?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ist das Ihr Tasse?",
+							"next": 2
+						},
+						{
+							"text": "Ist das Ihre Tasse?",
+							"next": 3
+						},
+						{
+							"text": "Ist das deine Tasse?",
+							"next": 2
+						}
+					],
+					"requires": "tasse"
+				},
+				{
+					"text": "Fast! Je to die Tasse, takže „Ihre Tasse“ (stejně jako „meine Tasse“). A mně vykáš: Ihre, ne deine.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Ja, das ist meine Tasse! Danke! Jetzt steht die Tasse auf dem Tisch. Und mein Buch? Das Buch ___ auch auf dem Tisch. (Hrnek stojí na stole. A kniha?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Das Buch steht auf dem Tisch.",
+							"next": 4
+						},
+						{
+							"text": "Das Buch liegst auf dem Tisch.",
+							"next": 4
+						},
+						{
+							"text": "Das Buch liegt auf dem Tisch.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Hm, nicht ganz. Hrnek stojí – steht, kniha na stole leží naplocho – liegt. A u „das Buch“ (= es) má sloveso koncovku -t.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Sehr gut! Du sprichst schon gut Deutsch! (Už mluvíš dobře německy!) Jetzt lese ich weiter. (Teď si budu dál číst.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Frau Winter!",
+							"next": -1,
+							"sets": "winter_done"
+						}
+					]
+				},
+				{
+					"text": "Guten Tag! Schön, dich zu sehen. Ach, wo ist meine Tasse? Sie ist blau. Ich sehe nicht so gut… (Kde je můj hrnek? Je modrý. Nevidím moc dobře…)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich suche sie, Frau Winter! (Budu ho hledat!)",
+							"next": -1
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "wortkarte",
+			"name": "Kartička se slovíčky: Lektion 5 + 6",
+			"place": "draussen",
+			"pos": [
+				-4.5,
+				3.2
+			],
+			"color": "#f2c14e",
+			"description": "SLOVESA: lernen = učit se, spielen = hrát (si), arbeiten = pracovat, lesen = číst, schreiben = psát, wohnen = bydlet, kommen = přijít / být odněkud, antworten = odpovídat, warten = čekat, öffnen = otevřít, sprechen = mluvit, essen = jíst\nKONCOVKY: ich lerne, du lernst, er/sie lernt, wir lernen, Sie lernen\nPozor: du arbeitest, er arbeitet; du liest, er liest; du sprichst, er spricht; du isst, er isst\nVĚCI: der Schlüssel = klíč, der Taschenrechner = kalkulačka, der Block = blok, der Brief = dopis, das Heft = sešit, das Buch = kniha, das Wörterbuch = slovník, die Tasse = hrnek, der Tisch = stůl, das Regal = police\nLIEGT × STEHT: Das Buch liegt auf dem Tisch. (leží naplocho) Die Tasse steht auf dem Regal. (stojí)\nMŮJ / VÁŠ: mein Schlüssel, mein Heft, meine Tasse = můj, moje. Ihr Schlüssel, Ihr Heft, Ihre Tasse = Váš, Vaše (dospělým, když vykáš). Kamarádovi: dein, deine.\nIst das Ihr Schlüssel? – Ja, das ist mein Schlüssel. / Nein, das ist nicht mein Schlüssel.\nNICHT × KEIN: Das ist nicht mein Buch. (není moje) Das ist kein Buch, das ist ein Heft. (vůbec to není kniha)\nTENHLE / KTERÝ: der → dieser, welcher; die → diese, welche; das → dieses, welches. Welcher Schlüssel ist das? Dieser Schlüssel ist rot.\nOTÁZKY: Wer? = Kdo? Wo? = Kde? Wie? = Jak? Wann? = Kdy? Woher? = Odkud?\nBARVY: rot = červená, grün = zelená, blau = modrá, schwarz = černá"
+		},
+		{
+			"id": "fundkiste",
+			"name": "Krabice ztrát a nálezů (die Fundkiste)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#ba8b50",
+			"description": "Co lidé v sobotu v knihovně zapomněli:\n– Schlüssel 1: Dieser Schlüssel ist grün.\n– Schlüssel 2: Dieser Schlüssel ist rot.\n– ein Block (blok)\n– ein Wörterbuch (slovník)\n– ein Brief (dopis) – na obálce stojí: „Bibliothek Lindenberg“"
+		},
+		{
+			"id": "tasse",
+			"name": "Modrý hrnek (die Tasse)",
+			"place": "lesesaal",
+			"pos": [
+				-5,
+				-6.2
+			],
+			"color": "#4f81bd",
+			"description": "Modrý hrnek se sovičkou. Stál na polici v čítárně: Die Tasse steht auf dem Regal. Uvnitř je ještě trochu mátového čaje. Komu asi patří?"
+		},
+		{
+			"id": "taschenrechner",
+			"name": "Černá kalkulačka (der Taschenrechner)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#333333",
+			"description": "Černá kalkulačka. Na zadní straně je nálepka s fotbalovým míčem a nápis „MAX K.“."
+		}
+	]
+}
