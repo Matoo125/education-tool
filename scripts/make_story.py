@@ -36,6 +36,7 @@ ANIMALS = ["dog", "cat", "chicken", "duck", "sheep", "cow", "rabbit", "fox", "ow
 PROP_KINDS = [
     "house", "tree", "pine", "rock", "fence", "lamp",
     "bench", "well", "crate", "table", "shelf", "plant",
+    "desk", "chair", "blackboard", "locker",
     "pond", "river", "bridge", "fountain",
 ] + ANIMALS
 WEATHERS = ["clear", "cloudy", "rain"]
@@ -459,9 +460,10 @@ right and +z is towards the camera. "size" is the length of the place's sides, s
 plus or minus half of it.
 
 - Outdoor places: size 30 to 40. Indoor places ("indoor": true): size 14 to 18; they get walls automatically.
-- Prop kinds: house, tree, pine, rock, fence, lamp, bench, well, crate, table, shelf, plant, pond, river, \
-bridge, fountain, and animals that wander: dog, cat, chicken, duck, sheep, cow, rabbit, fox, owl. There are \
-no other kinds, so set the scene with these: a "lab" is an indoor place with tables, shelves and plants.
+- Prop kinds: house, tree, pine, rock, fence, lamp, bench, well, crate, table, shelf, plant, desk, chair, \
+blackboard, locker, pond, river, bridge, fountain, and animals that wander: dog, cat, chicken, duck, sheep, \
+cow, rabbit, fox, owl. There are no other kinds, so set the scene with these: a "lab" is an indoor place with \
+tables, shelves and plants; a classroom has desks with chairs facing a blackboard.
 - Dress each place with 12 to 30 props so it doesn't look empty: trees and rocks around the edges of outdoor \
 places, furniture along the walls indoors. Leave the middle open for walking.
 - Students can't walk through houses, wells, ponds, fountains or rivers. Keep characters, items, the start \
