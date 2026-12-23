@@ -1,0 +1,1411 @@
+{
+	"title": "Wo wohnst du?",
+	"intro": "Na louce u lesa se dnes uklízí. Lidé tu po sobě nechali odpadky a ty jsou pro zvířata nebezpečné. Kde přesně leží, vědí nejlíp zvířata sama: jsou tu přece doma. Mluví ale jenom německy...",
+	"goal": "Zeptej se zvířat, kde bydlí, a odnes odpadky, které jim leží v jejich domově.",
+	"start_place": "meadow",
+	"start_pos": [
+		0,
+		16
+	],
+	"places": [
+		{
+			"id": "meadow",
+			"name": "Louka u lesa",
+			"size": 40,
+			"ground": "#8fc46a",
+			"props": [
+				{
+					"kind": "pond",
+					"pos": [
+						12,
+						6
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-4,
+						13
+					],
+					"rot": 180
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						5,
+						15
+					],
+					"color": "#4f81bd"
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-14,
+						18
+					],
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-11,
+						18
+					],
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						11,
+						18
+					],
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						14,
+						18
+					],
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-18,
+						-18
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-10,
+						-18.5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						10,
+						-18.5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						18,
+						-18
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-18,
+						-8
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						18,
+						-7
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-18,
+						5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						18,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-17,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						5,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-6,
+						-9
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-4,
+						-18.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						4,
+						-18.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-14,
+						-15
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						14,
+						-15
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						15.5,
+						7.5
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						9.5,
+						3
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-12,
+						-2
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						3,
+						3
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-8,
+						6
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-13,
+						4
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-3,
+						-2
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						12
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						8,
+						-12
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-9,
+						-12
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						15,
+						0
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-15,
+						10
+					]
+				},
+				{
+					"kind": "duck",
+					"pos": [
+						15,
+						3
+					],
+					"rot": -100,
+					"color": "#f2efe6"
+				},
+				{
+					"kind": "rabbit",
+					"pos": [
+						-13,
+						0
+					],
+					"rot": 60,
+					"color": "#f1efe8"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						-19
+					],
+					"to": "forest",
+					"label": "Les (der Wald)"
+				}
+			]
+		},
+		{
+			"id": "forest",
+			"name": "Les",
+			"size": 36,
+			"ground": "#5f9a52",
+			"weather": "cloudy",
+			"props": [
+				{
+					"kind": "pine",
+					"pos": [
+						-16,
+						-16
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-8,
+						-16.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						0,
+						-16
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						8,
+						-16.5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						16,
+						-16
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						16.5,
+						-6
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-16.5,
+						-6
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						16.5,
+						5
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-16.5,
+						6
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-15,
+						15
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15,
+						15
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-7,
+						16
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						7,
+						16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-10,
+						4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						4,
+						2
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-3,
+						-9
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						11,
+						8
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-11,
+						-11
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						5,
+						-11
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						11,
+						-4
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						13.5,
+						-8
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-5,
+						9
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-14,
+						0
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						2,
+						8
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-6,
+						-3
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						8,
+						-1
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-12,
+						11
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						13,
+						1
+					]
+				},
+				{
+					"kind": "rabbit",
+					"pos": [
+						6,
+						10
+					],
+					"rot": -30,
+					"color": "#c9b8a6"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						17
+					],
+					"rot": 180,
+					"to": "meadow",
+					"label": "Louka (die Wiese)"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "jule",
+			"name": "Jule",
+			"place": "meadow",
+			"pos": [
+				2,
+				12.5
+			],
+			"color": "#e08a3c",
+			"lines": [
+				{
+					"text": "Ahoj, já jsem Jule! Dnes uklízíme louku a les. Lidé tu nechali odpadky, německy „Müll“, a zvířatům můžou ublížit. Zvířata vědí nejlíp, kde co leží, jsou tu přece doma. Vezmi si můj plakát, leží tady vedle mě, a zeptej se jich!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Vezmu si ho!",
+							"next": -1
+						}
+					],
+					"unless": "poster"
+				},
+				{
+					"text": "Na louce bydlí kachna Wilma a králík Momo, v lese sova Greta a lišák Rufus. Do lesa se jde cestou na druhém konci louky. Co najdeš, hoď mi sem do pytle. Tak co, ist der Teich sauber?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja! Hier ist die Flasche.",
+							"next": 2,
+							"requires": "clean_wilma",
+							"takes": "bottle"
+						},
+						{
+							"text": "Ještě ne, jdu hledat.",
+							"next": -1
+						}
+					],
+					"requires": "poster"
+				},
+				{
+					"text": "Super, šup s ní do pytle! Und die Wiese?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja! Hier ist die Dose.",
+							"next": 3,
+							"requires": "clean_momo",
+							"takes": "can"
+						},
+						{
+							"text": "Ještě ne, jdu hledat.",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Sehr gut! Und der Baum von Greta?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja! Hier ist die Tüte.",
+							"next": 4,
+							"requires": "clean_greta",
+							"takes": "bag"
+						},
+						{
+							"text": "Ještě ne, jdu hledat.",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Toll! Und der Wald?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja! Hier ist der Becher.",
+							"next": 5,
+							"requires": "clean_rufus",
+							"takes": "cup"
+						},
+						{
+							"text": "Ještě ne, jdu hledat.",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Všechno je „sauber“, čisté! Ještě mi pověz: Wilma řekla „Ich wohne am Teich.“ Co to znamená?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Plavu v rybníce.",
+							"next": 6
+						},
+						{
+							"text": "Bydlím u rybníka.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Skoro. „Wohnen“ znamená bydlet. Rybník je pro Wilmu domov, německy „Zuhause“. Tak co řekla?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Ano. Louka, les i rybník jsou něčí domov. A proč jsou tam odpadky „gefährlich“?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Protože nejsou hezké na pohled.",
+							"next": 8
+						},
+						{
+							"text": "Protože se o ně zvířata zraní, uvíznou v nich nebo je spolknou.",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "To taky, ale je tu něco horšího. „Gefährlich“ znamená nebezpečný. Co se může stát zvířeti s plechovkou nebo se sáčkem?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Přesně tak. Děkuju za pomoc. A zvířata ti děkují taky: Danke!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen, Jule!",
+							"next": -1,
+							"ending": "Louka, rybník i les jsou zase sauber a zvířata jsou doma v bezpečí. Umíš teď německy říct, kde kdo bydlí (Ich wohne am Teich, auf der Wiese, im Baum, im Wald), a znáš slova die Flasche, die Dose, die Tüte, der Becher, gefährlich a sauber. A víš, že příroda je domov zvířat a my jsme v ní na návštěvě: co si přineseme, to si zase odneseme."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "wilma",
+			"name": "Ente Wilma",
+			"place": "meadow",
+			"pos": [
+				8,
+				9.5
+			],
+			"color": "#f2efe6",
+			"look": "duck",
+			"lines": [
+				{
+					"text": "Quak! Hallo!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Julin plakát.)",
+							"next": -1
+						}
+					],
+					"unless": "poster"
+				},
+				{
+					"text": "Quak! Danke! Mein Zuhause ist sauber!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Das ist schön!",
+							"next": -1
+						}
+					],
+					"requires": "clean_wilma"
+				},
+				{
+					"text": "Quak! Ich wohne am Teich. Aber am Teich liegt eine Flasche! Hilfst du mir?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Die Flasche ist weg!",
+							"next": 9,
+							"requires": "bottle",
+							"sets": "clean_wilma"
+						},
+						{
+							"text": "Die Dose ist weg!",
+							"next": 8,
+							"requires": "can"
+						},
+						{
+							"text": "Die Tüte ist weg!",
+							"next": 8,
+							"requires": "bag"
+						},
+						{
+							"text": "Der Becher ist weg!",
+							"next": 8,
+							"requires": "cup"
+						},
+						{
+							"text": "Ich suche die Flasche! (Jdu to hledat!)",
+							"next": -1
+						}
+					],
+					"requires": "asked_wilma"
+				},
+				{
+					"text": "Quak! Hallo!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wie alt bist du?",
+							"next": 4
+						},
+						{
+							"text": "Hallo! Wo wohnst du?",
+							"next": 5
+						}
+					],
+					"requires": "poster"
+				},
+				{
+					"text": "Ente Wilma se diví: to byla otázka na věk. Na plakátě najdi, jak se zeptat, kde kdo bydlí.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Ich wohne am Teich. Aber am Teich liegt eine Flasche! Das ist gefährlich!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bydlíš v lese a leží tam sáček?",
+							"next": 6
+						},
+						{
+							"text": "Bydlíš u rybníka a leží tam láhev?",
+							"next": 7,
+							"sets": "asked_wilma"
+						},
+						{
+							"text": "Bydlíš na louce a leží tam plechovka?",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Ente Wilma vrtí hlavou a opakuje: „Ich wohne am Teich. Aber am Teich liegt eine Flasche!“ Najdi ta slova na plakátě.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Ja! Hilfst du mir?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Die Flasche ist weg!",
+							"next": 9,
+							"requires": "bottle",
+							"sets": "clean_wilma"
+						},
+						{
+							"text": "Die Dose ist weg!",
+							"next": 8,
+							"requires": "can"
+						},
+						{
+							"text": "Die Tüte ist weg!",
+							"next": 8,
+							"requires": "bag"
+						},
+						{
+							"text": "Der Becher ist weg!",
+							"next": 8,
+							"requires": "cup"
+						},
+						{
+							"text": "Ich suche die Flasche! (Jdu to hledat!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Ente Wilma vrtí hlavou: „Nein! Die Flasche!“ Podívej se na plakát, co to slovo znamená.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Danke! Jetzt ist mein Zuhause sauber!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "momo",
+			"name": "Kaninchen Momo",
+			"place": "meadow",
+			"pos": [
+				-10,
+				2
+			],
+			"color": "#c9b8a6",
+			"look": "rabbit",
+			"lines": [
+				{
+					"text": "Hopp, hopp! Hallo!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Julin plakát.)",
+							"next": -1
+						}
+					],
+					"unless": "poster"
+				},
+				{
+					"text": "Hopp, hopp! Danke! Mein Zuhause ist sauber!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Das ist schön!",
+							"next": -1
+						}
+					],
+					"requires": "clean_momo"
+				},
+				{
+					"text": "Hopp, hopp! Ich wohne auf der Wiese. Aber auf der Wiese liegt eine Dose! Hilfst du mir?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Die Dose ist weg!",
+							"next": 9,
+							"requires": "can",
+							"sets": "clean_momo"
+						},
+						{
+							"text": "Die Flasche ist weg!",
+							"next": 8,
+							"requires": "bottle"
+						},
+						{
+							"text": "Die Tüte ist weg!",
+							"next": 8,
+							"requires": "bag"
+						},
+						{
+							"text": "Der Becher ist weg!",
+							"next": 8,
+							"requires": "cup"
+						},
+						{
+							"text": "Ich suche die Dose! (Jdu to hledat!)",
+							"next": -1
+						}
+					],
+					"requires": "asked_momo"
+				},
+				{
+					"text": "Hopp, hopp! Hallo!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wie alt bist du?",
+							"next": 4
+						},
+						{
+							"text": "Hallo! Wo wohnst du?",
+							"next": 5
+						}
+					],
+					"requires": "poster"
+				},
+				{
+					"text": "Kaninchen Momo se diví: to byla otázka na věk. Na plakátě najdi, jak se zeptat, kde kdo bydlí.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Ich wohne auf der Wiese. Aber auf der Wiese liegt eine Dose! Das ist gefährlich!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bydlíš u rybníka a leží tam plechovka?",
+							"next": 6
+						},
+						{
+							"text": "Bydlíš na louce a leží tam plechovka?",
+							"next": 7,
+							"sets": "asked_momo"
+						},
+						{
+							"text": "Bydlíš na louce a leží tam láhev?",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Kaninchen Momo vrtí hlavou a opakuje: „Ich wohne auf der Wiese. Aber auf der Wiese liegt eine Dose!“ Najdi ta slova na plakátě.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Ja! Hilfst du mir?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Die Dose ist weg!",
+							"next": 9,
+							"requires": "can",
+							"sets": "clean_momo"
+						},
+						{
+							"text": "Die Flasche ist weg!",
+							"next": 8,
+							"requires": "bottle"
+						},
+						{
+							"text": "Die Tüte ist weg!",
+							"next": 8,
+							"requires": "bag"
+						},
+						{
+							"text": "Der Becher ist weg!",
+							"next": 8,
+							"requires": "cup"
+						},
+						{
+							"text": "Ich suche die Dose! (Jdu to hledat!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Kaninchen Momo vrtí hlavou: „Nein! Die Dose!“ Podívej se na plakát, co to slovo znamená.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Danke! Jetzt ist mein Zuhause sauber!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "greta",
+			"name": "Eule Greta",
+			"place": "forest",
+			"pos": [
+				-8,
+				5
+			],
+			"color": "#8a6a4a",
+			"look": "owl",
+			"lines": [
+				{
+					"text": "Schuhu! Hallo!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Julin plakát.)",
+							"next": -1
+						}
+					],
+					"unless": "poster"
+				},
+				{
+					"text": "Schuhu! Danke! Mein Zuhause ist sauber!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Das ist schön!",
+							"next": -1
+						}
+					],
+					"requires": "clean_greta"
+				},
+				{
+					"text": "Schuhu! Ich wohne im Baum. Aber unter dem Baum liegt eine Tüte! Hilfst du mir?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Die Tüte ist weg!",
+							"next": 9,
+							"requires": "bag",
+							"sets": "clean_greta"
+						},
+						{
+							"text": "Die Flasche ist weg!",
+							"next": 8,
+							"requires": "bottle"
+						},
+						{
+							"text": "Die Dose ist weg!",
+							"next": 8,
+							"requires": "can"
+						},
+						{
+							"text": "Der Becher ist weg!",
+							"next": 8,
+							"requires": "cup"
+						},
+						{
+							"text": "Ich suche die Tüte! (Jdu to hledat!)",
+							"next": -1
+						}
+					],
+					"requires": "asked_greta"
+				},
+				{
+					"text": "Schuhu! Hallo!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wie alt bist du?",
+							"next": 4
+						},
+						{
+							"text": "Hallo! Wo wohnst du?",
+							"next": 5
+						}
+					],
+					"requires": "poster"
+				},
+				{
+					"text": "Eule Greta se diví: to byla otázka na věk. Na plakátě najdi, jak se zeptat, kde kdo bydlí.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Ich wohne im Baum. Aber unter dem Baum liegt eine Tüte! Das ist gefährlich!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bydlíš pod stromem a leží tam kelímek?",
+							"next": 6
+						},
+						{
+							"text": "Bydlíš ve stromě a pod stromem leží sáček?",
+							"next": 7,
+							"sets": "asked_greta"
+						},
+						{
+							"text": "Bydlíš u rybníka a leží tam láhev?",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Eule Greta vrtí hlavou a opakuje: „Ich wohne im Baum. Aber unter dem Baum liegt eine Tüte!“ Najdi ta slova na plakátě.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Ja! Hilfst du mir?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Die Tüte ist weg!",
+							"next": 9,
+							"requires": "bag",
+							"sets": "clean_greta"
+						},
+						{
+							"text": "Die Flasche ist weg!",
+							"next": 8,
+							"requires": "bottle"
+						},
+						{
+							"text": "Die Dose ist weg!",
+							"next": 8,
+							"requires": "can"
+						},
+						{
+							"text": "Der Becher ist weg!",
+							"next": 8,
+							"requires": "cup"
+						},
+						{
+							"text": "Ich suche die Tüte! (Jdu to hledat!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Eule Greta vrtí hlavou: „Nein! Die Tüte!“ Podívej se na plakát, co to slovo znamená.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Danke! Jetzt ist mein Zuhause sauber!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "rufus",
+			"name": "Fuchs Rufus",
+			"place": "forest",
+			"pos": [
+				9,
+				-6
+			],
+			"color": "#d9772e",
+			"look": "fox",
+			"lines": [
+				{
+					"text": "Hallo, hallo! Hallo!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "(Nerozumíš. Nejdřív si vezmi Julin plakát.)",
+							"next": -1
+						}
+					],
+					"unless": "poster"
+				},
+				{
+					"text": "Hallo, hallo! Danke! Mein Zuhause ist sauber!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Das ist schön!",
+							"next": -1
+						}
+					],
+					"requires": "clean_rufus"
+				},
+				{
+					"text": "Hallo, hallo! Ich wohne im Wald. Aber im Wald liegt ein Becher! Hilfst du mir?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Der Becher ist weg!",
+							"next": 9,
+							"requires": "cup",
+							"sets": "clean_rufus"
+						},
+						{
+							"text": "Die Flasche ist weg!",
+							"next": 8,
+							"requires": "bottle"
+						},
+						{
+							"text": "Die Dose ist weg!",
+							"next": 8,
+							"requires": "can"
+						},
+						{
+							"text": "Die Tüte ist weg!",
+							"next": 8,
+							"requires": "bag"
+						},
+						{
+							"text": "Ich suche den Becher! (Jdu to hledat!)",
+							"next": -1
+						}
+					],
+					"requires": "asked_rufus"
+				},
+				{
+					"text": "Hallo, hallo! Hallo!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wie alt bist du?",
+							"next": 4
+						},
+						{
+							"text": "Hallo! Wo wohnst du?",
+							"next": 5
+						}
+					],
+					"requires": "poster"
+				},
+				{
+					"text": "Fuchs Rufus se diví: to byla otázka na věk. Na plakátě najdi, jak se zeptat, kde kdo bydlí.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Ich wohne im Wald. Aber im Wald liegt ein Becher! Das ist gefährlich!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bydlíš na louce a leží tam kelímek?",
+							"next": 6
+						},
+						{
+							"text": "Bydlíš v lese a leží tam kelímek?",
+							"next": 7,
+							"sets": "asked_rufus"
+						},
+						{
+							"text": "Bydlíš v lese a leží tam sáček?",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Fuchs Rufus vrtí hlavou a opakuje: „Ich wohne im Wald. Aber im Wald liegt ein Becher!“ Najdi ta slova na plakátě.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Ja! Hilfst du mir?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Der Becher ist weg!",
+							"next": 9,
+							"requires": "cup",
+							"sets": "clean_rufus"
+						},
+						{
+							"text": "Die Flasche ist weg!",
+							"next": 8,
+							"requires": "bottle"
+						},
+						{
+							"text": "Die Dose ist weg!",
+							"next": 8,
+							"requires": "can"
+						},
+						{
+							"text": "Die Tüte ist weg!",
+							"next": 8,
+							"requires": "bag"
+						},
+						{
+							"text": "Ich suche den Becher! (Jdu to hledat!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Fuchs Rufus vrtí hlavou: „Nein! Der Becher!“ Podívej se na plakát, co to slovo znamená.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zkusím to znovu.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Danke! Jetzt ist mein Zuhause sauber!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Gern geschehen!",
+							"next": -1
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "poster",
+			"name": "Julin plakát",
+			"place": "meadow",
+			"pos": [
+				4,
+				13.5
+			],
+			"color": "#f2c14e",
+			"description": "Wo wohnst du? = Kde bydlíš?   Ich wohne ... = Bydlím ...   Wie alt bist du? = Kolik ti je?\nam Teich = u rybníka   auf der Wiese = na louce   im Wald = v lese\nim Baum = ve stromě   unter dem Baum = pod stromem\ndas Zuhause = domov   der Müll = odpadky   Hier liegt ... = Tady leží ...\ndie Flasche = láhev   die Dose = plechovka   die Tüte = sáček   der Becher = kelímek\ngefährlich = nebezpečný   sauber = čistý   weg = pryč   Ich suche ... = Hledám ...\nDie Flasche ist weg! = Láhev je pryč!\nPamatuj: louka, les i rybník jsou domovem zvířat. Odpadky si vždycky odnes s sebou."
+		},
+		{
+			"id": "bottle",
+			"name": "Flasche (láhev)",
+			"place": "meadow",
+			"pos": [
+				14.5,
+				10.5
+			],
+			"color": "#6aa84f",
+			"description": "Skleněná láhev. Die Flasche = láhev. O střepy se zvířata pořežou a malá zvířata do láhve vlezou a už se nedostanou ven."
+		},
+		{
+			"id": "can",
+			"name": "Dose (plechovka)",
+			"place": "meadow",
+			"pos": [
+				-14,
+				-6
+			],
+			"color": "#c0504d",
+			"description": "Plechovka od limonády. Die Dose = plechovka. Má ostré okraje a zvířeti v ní může uvíznout hlava."
+		},
+		{
+			"id": "bag",
+			"name": "Tüte (sáček)",
+			"place": "forest",
+			"pos": [
+				-11.5,
+				7
+			],
+			"color": "#e9e9f2",
+			"description": "Igelitový sáček. Die Tüte = sáček. Zvířata se do sáčků zamotají nebo je spolknou místo jídla."
+		},
+		{
+			"id": "cup",
+			"name": "Becher (kelímek)",
+			"place": "forest",
+			"pos": [
+				12.5,
+				-11.5
+			],
+			"color": "#4bacc6",
+			"description": "Plastový kelímek. Der Becher = kelímek. Zvíře do něj strčí čumák za zbytkem sladkého pití a nemůže ho sundat."
+		}
+	]
+}
