@@ -13,8 +13,10 @@ const DialogueBox = preload("res://scripts/dialogue_box.gd")
 const TouchStick = preload("res://scripts/touch_stick.gd")
 const JumpButton = preload("res://scripts/jump_button.gd")
 const Vocabulary = preload("res://scripts/vocabulary.gd")
+const WordLists = preload("res://scripts/word_lists.gd")
 const QuizPanel = preload("res://scripts/quiz_panel.gd")
 const NotebookPanel = preload("res://scripts/notebook_panel.gd")
+const TextFiles = preload("res://scripts/text_files.gd")
 ## Questions in a word quiz.
 const QUIZ_LENGTH := 6
 ## Prop kinds students can't stand in; a jump into them puts the student back.
@@ -52,7 +54,9 @@ var fade: ColorRect
 ## Where the word notebook is kept; tests point it somewhere else.
 static var notebook_path: String = Vocabulary.Notebook.PATH
 var notebook
-## Indices of the story's vocabulary met so far, in the order they were met.
+## The story's words: its word lists' and its own.
+var words: Array = []
+## Indices of `words` met so far, in the order they were met.
 var met: Array[int] = []
 var words_button: Button
 ## Covers the game while the notebook or a quiz is open.
@@ -62,10 +66,13 @@ var quiz_panel
 ## The word list the open quiz asks about.
 var _quiz_vocabulary: Array = []
 var _rng := RandomNumberGenerator.new()
+## Saves and opens notebook files.
+var notebook_files
 
 
 func setup(s: Dictionary, exit_button_text := "Exit") -> void:
 	story = StoryData.normalized(s)
+	words = WordLists.words_for(story)
 	exit_text = exit_button_text
 
 
@@ -332,8 +339,9 @@ func _show_ending() -> void:
 	busy = true
 	player.frozen = true
 	var buttons := [["Play again", _restart], [exit_text, func(): exited.emit()]]
-	if _quiz_ready(story["vocabulary"]):
-		buttons.push_front(["Word quiz", func(): _start_quiz(story["vocabulary"])])
+	if _quiz_ready(words):
+		# Words met in this story come first; a shared list may hold more.
+		buttons.push_front(["Word quiz", func(): _start_quiz(words, [], "Word quiz", met)])
 	_show_card("The end", state.ending, buttons)
 
 
@@ -346,7 +354,7 @@ func _restart() -> void:
 
 ## Notes the story's words that appear in `text`, which the student just read.
 func _meet(text: String) -> void:
-	var vocabulary: Array = story["vocabulary"]
+	var vocabulary: Array = words
 	var new_words: Array[String] = []
 	for i in Vocabulary.found_in(text, vocabulary):
 		if met.has(i):
@@ -367,14 +375,14 @@ func _meet(text: String) -> void:
 func _update_words_button() -> void:
 	if words_button == null:
 		return
-	words_button.visible = not story["vocabulary"].is_empty() or not notebook.entries.is_empty()
+	words_button.visible = not words.is_empty() or not notebook.entries.is_empty()
 	words_button.text = "Words  %d" % met.size()
 
 
 func _open_notebook() -> void:
 	var here := []
 	for i in met:
-		var entry: Dictionary = story["vocabulary"][i]
+		var entry: Dictionary = words[i]
 		var kept: int = notebook.find(entry["word"], story["title"])
 		here.append(notebook.entries[kept] if kept >= 0 else entry)
 	var others := []
@@ -382,7 +390,23 @@ func _open_notebook() -> void:
 		if title != story["title"]:
 			others.append({"story": title, "words": notebook.in_story(title)})
 	notebook_panel.show_words(here, others, _quiz_ready(notebook.as_vocabulary()))
+	notebook_panel.show_status("")
 	_open_sheet(notebook_panel)
+
+
+func _export_notebook() -> void:
+	notebook_files.ask_save(notebook.to_text(), "my_words.json")
+
+
+## Adds the words of an exported notebook, then shows the notebook again.
+func _import_notebook(text: String) -> void:
+	var added: int = notebook.merge(text)
+	if added < 0:
+		notebook_panel.show_status("That file isn't a word notebook. Pick a file you exported with Export.", false)
+		return
+	notebook.save()
+	_open_notebook()
+	notebook_panel.show_status("Added %d new word%s." % [added, "" if added == 1 else "s"] if added > 0 else "No new words: you already had all of them.")
 
 
 ## Whether a list has enough words for a quiz (a question needs a wrong answer).
@@ -390,9 +414,10 @@ func _quiz_ready(vocabulary: Array) -> bool:
 	return vocabulary.filter(func(e): return e["word"] != "" and e["meaning"] != "").size() >= 2
 
 
-## A quiz over `vocabulary`; with `only`, over those entries (indices).
-func _start_quiz(vocabulary: Array, only: Array = [], title := "Word quiz") -> void:
-	var questions := Vocabulary.make_quiz(vocabulary, QUIZ_LENGTH, _rng, only)
+## A quiz over `vocabulary`; with `only`, over those entries (indices); the
+## `prefer` entries are asked first.
+func _start_quiz(vocabulary: Array, only: Array = [], title := "Word quiz", prefer: Array = []) -> void:
+	var questions := Vocabulary.make_quiz(vocabulary, QUIZ_LENGTH, _rng, only, prefer)
 	if questions.is_empty():
 		return
 	_quiz_vocabulary = vocabulary
@@ -566,6 +591,14 @@ func _build_hud() -> void:
 	sheet.add_child(sheet_center)
 	notebook_panel = NotebookPanel.new()
 	notebook_panel.closed.connect(_close_sheet)
+	notebook_panel.export_requested.connect(_export_notebook)
+	notebook_panel.import_requested.connect(func(): notebook_files.ask_open())
+	notebook_files = TextFiles.new()
+	notebook_files.filter = "*.json ; Word notebooks"
+	notebook_files.opened.connect(func(_name, text): _import_notebook(text))
+	notebook_files.saved.connect(func(file_name): notebook_panel.show_status("Saved your words as %s. Import it on another device to keep collecting." % file_name))
+	notebook_files.failed.connect(func(message): notebook_panel.show_status(message, false))
+	add_child(notebook_files)
 	notebook_panel.practise.connect(func(): _start_quiz(notebook.as_vocabulary(), [], "Practise your words"))
 	sheet_center.add_child(notebook_panel)
 	quiz_panel = QuizPanel.new()

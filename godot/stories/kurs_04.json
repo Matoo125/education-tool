@@ -1133,62 +1133,7 @@
 			"description": "Regenjacke, blau: 34,50 €\nHandschuhe, Fleece (1 Paar): 8,50 €\nWanderschuhe, vegan (1 Paar), Lieferung am Freitag: 29,90 €\nZUSAMMEN (celkem): 72,90 €\nGEGEBEN (dáno): 80,00 €\nZURÜCK (vráceno): 7,10 €\nLieferadresse (adresa doručení): Mühlenstraße 8, Lindenberg"
 		}
 	],
-	"vocabulary": [
-		{
-			"word": "die Jacke",
-			"meaning": "bunda"
-		},
-		{
-			"word": "die Regenjacke",
-			"meaning": "nepromokavá bunda"
-		},
-		{
-			"word": "die Mütze",
-			"meaning": "čepice"
-		},
-		{
-			"word": "der Hut",
-			"meaning": "klobouk"
-		},
-		{
-			"word": "der Schal",
-			"meaning": "šála"
-		},
-		{
-			"word": "die Handschuhe",
-			"meaning": "rukavice"
-		},
-		{
-			"word": "die Schuhe",
-			"meaning": "boty"
-		},
-		{
-			"word": "das Paar",
-			"meaning": "pár"
-		},
-		{
-			"word": "die Tasche",
-			"meaning": "taška"
-		},
-		{
-			"word": "wasserdicht",
-			"meaning": "nepromokavý"
-		},
-		{
-			"word": "das Kaufhaus",
-			"meaning": "obchodní dům"
-		},
-		{
-			"word": "die Kasse",
-			"meaning": "pokladna"
-		},
-		{
-			"word": "die Verkäuferin",
-			"meaning": "prodavačka"
-		},
-		{
-			"word": "Wie schreibt man das?",
-			"meaning": "Jak se to píše?"
-		}
+	"wordlists": [
+		"deutsch_kurs_04"
 	]
 }

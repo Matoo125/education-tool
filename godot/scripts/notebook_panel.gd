@@ -6,6 +6,10 @@ extends PanelContainer
 signal closed
 ## The student wants a quiz over every word in the notebook.
 signal practise
+## The student wants to save the notebook as a file, to take it elsewhere.
+signal export_requested
+## The student wants to add the words from a saved notebook.
+signal import_requested
 
 ## Set by play mode on touch screens: bigger buttons.
 var touch := false
@@ -13,6 +17,10 @@ var list: VBoxContainer
 var scroll: ScrollContainer
 var practise_button: Button
 var close_button: Button
+var export_button: Button
+var import_button: Button
+## A line under the list saying how an export or import went.
+var status: Label
 
 
 func _init() -> void:
@@ -34,10 +42,24 @@ func _init() -> void:
 	list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	list.add_theme_constant_override("separation", 4)
 	scroll.add_child(list)
+	status = Label.new()
+	status.theme_type_variation = "MutedLabel"
+	status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	status.custom_minimum_size.x = 600
+	status.visible = false
+	box.add_child(status)
 	var row := HBoxContainer.new()
-	row.alignment = BoxContainer.ALIGNMENT_END
 	row.add_theme_constant_override("separation", 10)
 	box.add_child(row)
+	export_button = _button("Export", func(): export_requested.emit())
+	export_button.tooltip_text = "Save your words as a file, to keep them or take them to another device."
+	row.add_child(export_button)
+	import_button = _button("Import", func(): import_requested.emit())
+	import_button.tooltip_text = "Add the words from a notebook you exported."
+	row.add_child(import_button)
+	var gap := Control.new()
+	gap.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(gap)
 	practise_button = Button.new()
 	practise_button.text = "Practise all words"
 	practise_button.focus_mode = Control.FOCUS_NONE
@@ -67,7 +89,8 @@ func show_words(met: Array, others: Array, can_practise: bool) -> void:
 		for entry in group["words"]:
 			_word(entry)
 	practise_button.visible = can_practise
-	for button in [practise_button, close_button]:
+	export_button.disabled = met.is_empty() and others.is_empty()
+	for button in [practise_button, close_button, export_button, import_button]:
 		button.custom_minimum_size = Vector2(150, 64) if touch else Vector2.ZERO
 	scroll.scroll_vertical = 0
 
@@ -116,3 +139,18 @@ func _word(entry: Dictionary) -> void:
 		mark.mouse_filter = Control.MOUSE_FILTER_PASS
 		row.add_child(mark)
 	list.add_child(row)
+
+
+## Says how an export or import went, in green or red.
+func show_status(text: String, good := true) -> void:
+	status.text = text
+	status.theme_type_variation = "GoodLabel" if good else "WarningLabel"
+	status.visible = text != ""
+
+
+func _button(text: String, on_press: Callable) -> Button:
+	var button := Button.new()
+	button.text = text
+	button.focus_mode = Control.FOCUS_NONE
+	button.pressed.connect(on_press)
+	return button

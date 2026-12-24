@@ -1,0 +1,61 @@
+{
+	"title": "Deutsch Kurs 1: Im Kursraum",
+	"words": [
+		{
+			"word": "der Tisch",
+			"meaning": "stůl"
+		},
+		{
+			"word": "der Lehrer",
+			"meaning": "učitel"
+		},
+		{
+			"word": "die Tafel",
+			"meaning": "tabule"
+		},
+		{
+			"word": "die Lampe",
+			"meaning": "lampa"
+		},
+		{
+			"word": "die Karte",
+			"meaning": "mapa"
+		},
+		{
+			"word": "die Frage",
+			"meaning": "otázka"
+		},
+		{
+			"word": "die Antwort",
+			"meaning": "odpověď"
+		},
+		{
+			"word": "das Heft",
+			"meaning": "sešit"
+		},
+		{
+			"word": "das Vokabelheft",
+			"meaning": "sešit na slovíčka"
+		},
+		{
+			"word": "das Wörterbuch",
+			"meaning": "slovník"
+		},
+		{
+			"word": "haben",
+			"meaning": "mít"
+		},
+		{
+			"word": "lernen",
+			"meaning": "učit se"
+		},
+		{
+			"word": "Was ist das?",
+			"meaning": "Co je to?"
+		},
+		{
+			"word": "Ich heiße …",
+			"meaning": "Jmenuji se …"
+		}
+	]
+}

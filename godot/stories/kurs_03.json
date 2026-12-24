@@ -1439,62 +1439,7 @@
 			"description": "Plechová pokladna na peníze (das Geld). Uvnitř je fünfzig Euro: fünf Scheine zu zehn Euro (pět bankovek po deseti eurech). Z nich budeš vracet peníze."
 		}
 	],
-	"vocabulary": [
-		{
-			"word": "das Geld",
-			"meaning": "peníze"
-		},
-		{
-			"word": "die Seite",
-			"meaning": "strana"
-		},
-		{
-			"word": "der Bus",
-			"meaning": "autobus"
-		},
-		{
-			"word": "die Frau",
-			"meaning": "žena, paní"
-		},
-		{
-			"word": "der Mann",
-			"meaning": "muž"
-		},
-		{
-			"word": "das Mädchen",
-			"meaning": "dívka"
-		},
-		{
-			"word": "nehmen",
-			"meaning": "vzít"
-		},
-		{
-			"word": "öffnen",
-			"meaning": "otevřít"
-		},
-		{
-			"word": "zwölf",
-			"meaning": "dvanáct"
-		},
-		{
-			"word": "fünfzehn",
-			"meaning": "patnáct"
-		},
-		{
-			"word": "zwanzig",
-			"meaning": "dvacet"
-		},
-		{
-			"word": "dreißig",
-			"meaning": "třicet"
-		},
-		{
-			"word": "fünfzig",
-			"meaning": "padesát"
-		},
-		{
-			"word": "vierzehn",
-			"meaning": "čtrnáct"
-		}
+	"wordlists": [
+		"deutsch_kurs_03"
 	]
 }

@@ -11,6 +11,7 @@ signal failed(message: String)
 
 const StoryData = preload("res://scripts/story.gd")
 const UITheme = preload("res://scripts/ui_theme.gd")
+const WordLists = preload("res://scripts/word_lists.gd")
 
 const DRAFT := "user://draft.json"
 const LINK_KEY := "story="
@@ -129,7 +130,8 @@ static func link_for(story: Dictionary) -> String:
 	if not on_web():
 		return ""
 	var page := str(JavaScriptBridge.eval("window.location.origin + window.location.pathname"))
-	return page + "#" + LINK_KEY + StoryData.to_code(story)
+	# A link carries its word lists' words, so it works on any device.
+	return page + "#" + LINK_KEY + StoryData.to_code(WordLists.with_words_inside(story))
 
 
 ## The story in this page's link: {} if there is none, else {"story": ...}

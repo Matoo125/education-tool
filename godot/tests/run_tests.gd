@@ -12,10 +12,13 @@ const Controls = preload("res://scripts/controls.gd")
 const PlayMode = preload("res://scripts/play_mode.gd")
 const StoryEditor = preload("res://scripts/editor_mode.gd")
 const Vocabulary = preload("res://scripts/vocabulary.gd")
+const WordLists = preload("res://scripts/word_lists.gd")
 
 const SAMPLE := "res://stories/water_cycle.json"
 ## Play mode keeps its word notebook here during tests, not in the real one.
 const TEST_NOTEBOOK := "user://test_notebook.json"
+## Word lists "made on this device" go here during tests.
+const TEST_LISTS := "user://test_wordlists"
 
 var checks := 0
 var failures := 0
@@ -26,6 +29,8 @@ func _initialize() -> void:
 	Controls.ensure_actions()
 	PlayMode.notebook_path = TEST_NOTEBOOK
 	DirAccess.remove_absolute(TEST_NOTEBOOK)
+	WordLists.folders = [WordLists.BUILT_IN, TEST_LISTS]
+	_clear_test_lists()
 	_run.call_deferred()
 
 
@@ -51,6 +56,8 @@ func _run() -> void:
 		"test_words_are_found_in_text",
 		"test_quiz_questions",
 		"test_notebook_keeps_words",
+		"test_shared_word_lists",
+		"test_notebook_export_and_import",
 	]:
 		current = test
 		call(test)
@@ -72,11 +79,16 @@ func _run() -> void:
 	await test_play_mode_words_and_quiz()
 	current = "test_editor_vocabulary_table"
 	await test_editor_vocabulary_table()
+	current = "test_play_mode_with_a_shared_list"
+	await test_play_mode_with_a_shared_list()
+	current = "test_editor_shared_word_lists"
+	await test_editor_shared_word_lists()
 	current = "test_editor_places_moves_and_deletes"
 	await test_editor_places_moves_and_deletes()
 	current = "test_editor_undo_and_redo"
 	await test_editor_undo_and_redo()
 	DirAccess.remove_absolute(TEST_NOTEBOOK)
+	_clear_test_lists()
 	print("%d checks, %d failed" % [checks, failures])
 	quit(1 if failures > 0 else 0)
 
@@ -1010,3 +1022,146 @@ func _find_button(container: Node, text: String) -> Button:
 		if button.text == text:
 			return button
 	return null
+
+
+func _clear_test_lists() -> void:
+	if not DirAccess.dir_exists_absolute(TEST_LISTS):
+		return
+	for file in DirAccess.get_files_at(TEST_LISTS):
+		DirAccess.remove_absolute(TEST_LISTS.path_join(file))
+
+
+func test_shared_word_lists() -> void:
+	_clear_test_lists()
+	var lists := WordLists.available()
+	var kurs: Array = lists.filter(func(l): return l["id"] == "deutsch_kurs_01")
+	check(kurs.size() == 1 and kurs[0]["built_in"] and kurs[0]["words"].size() >= 10, "built-in lists are found")
+	check(WordLists.load_list("nowhere").is_empty(), "a list that doesn't exist is {}")
+	for entry in StoryData.library():
+		var story := StoryData.normalized(StoryData.load_file(entry["path"])["story"])
+		check(WordLists.missing(story).is_empty(), "%s's word lists all exist" % entry["title"])
+
+	check(WordLists.save_list("farben", "Farben", [{"word": "rot", "meaning": "červená"}, {"word": " blau ", "meaning": "modrá"}, {"word": ""}]) == "",
+			"a teacher's list is saved on the device")
+	var farben := WordLists.load_list("farben")
+	check(farben["title"] == "Farben" and not farben["built_in"] and farben["words"].size() == 2, "and loads back, cleaned up")
+	check(WordLists.available().any(func(l): return l["id"] == "farben"), "it's listed with the built-in ones")
+	check(WordLists.new_id("Farben") == "farben_2", "a new list never takes an id in use")
+
+	var story := StoryData.normalized({"wordlists": ["farben", "farben", "", "nowhere"],
+			"vocabulary": [{"word": "Blau", "meaning": "x"}, {"word": "grün", "meaning": "zelená"}]})
+	check(story["wordlists"] == ["farben", "nowhere"], "list ids are kept once, empty ones dropped")
+	check(WordLists.words_for(story).map(func(e): return e["word"]) == ["rot", "blau", "grün"],
+			"a story's words are its lists' words then its own, each once")
+	check(WordLists.missing(story) == ["nowhere"], "lists that aren't on the device are reported")
+	var inside := WordLists.with_words_inside(story)
+	check(inside["vocabulary"].size() == 3 and inside["wordlists"] == ["nowhere"], "a link copy carries the list words itself")
+	var code := StoryData.to_code(inside)
+	check(WordLists.words_for(StoryData.normalized(StoryData.from_code(code)["story"])).size() == 3,
+			"so the words survive a link without the list")
+	_clear_test_lists()
+
+
+func test_notebook_export_and_import() -> void:
+	var a_path := "user://test_notebook_a.json"
+	var b_path := "user://test_notebook_b.json"
+	for path in [a_path, b_path]:
+		DirAccess.remove_absolute(path)
+	var home = Vocabulary.Notebook.new(a_path)
+	home.add("die Tafel", "tabule", "Kurs 1")
+	home.add("lesen", "číst", "Kurs 3")
+	home.record("lesen", "Kurs 3", false)
+	var school = Vocabulary.Notebook.new(b_path)
+	school.add("lesen", "číst", "Kurs 3")
+	school.record("lesen", "Kurs 3", true)
+	school.record("lesen", "Kurs 3", true)
+	school.add("der Stuhl", "židle", "Schultag")
+	check(school.merge(home.to_text()) == 1, "importing adds only the new words")
+	var lesen: Dictionary = school.entries[school.find("lesen", "Kurs 3")]
+	check(lesen["right"] == 2 and lesen["wrong"] == 1, "words already there keep the higher counts")
+	check(school.entries.size() == 3, "nothing is lost or doubled")
+	check(school.merge(home.to_text()) == 0, "importing the same file again adds nothing")
+	check(school.merge("{\"story\": 1}") == -1 and school.merge("nonsense") == -1, "a file that isn't a notebook is refused")
+	for path in [a_path, b_path]:
+		DirAccess.remove_absolute(path)
+
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
+	var play = PlayMode.new()
+	play.setup(sample())
+	root.add_child(play)
+	await process_frame
+	play._close_card()
+	play._import_notebook(home.to_text())
+	check(play.notebook.entries.size() == 2 and play.notebook_panel.visible, "play mode imports a notebook and shows it")
+	check(play.notebook_panel.status.text.begins_with("Added 2"), "and says how many words came in")
+	check(Vocabulary.Notebook.new(TEST_NOTEBOOK).entries.size() == 2, "the imported words are saved")
+	play._import_notebook("not a notebook")
+	check(play.notebook_panel.status.theme_type_variation == "WarningLabel", "a wrong file gets a warning")
+	check(not play.notebook_panel.export_button.disabled, "with words, the notebook can be exported")
+	play.queue_free()
+	await process_frame
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
+
+
+func test_play_mode_with_a_shared_list() -> void:
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
+	WordLists.save_list("schule_test", "Schule", [{"word": "die Tafel", "meaning": "tabule"},
+			{"word": "der Stuhl", "meaning": "židle"}, {"word": "das Heft", "meaning": "sešit"}])
+	var story := StoryData.normalized({"title": "Liste", "places": [{"id": "a"}], "start_place": "a",
+			"wordlists": ["schule_test"], "vocabulary": [{"word": "lesen", "meaning": "číst"}]})
+	var play = PlayMode.new()
+	play.setup(story)
+	root.add_child(play)
+	await process_frame
+	play._close_card()
+	check(play.words.size() == 4, "play mode uses the list's words and the story's own")
+	play._meet("Hier ist ein Heft zum Lesen.")
+	check(play.met.size() == 2, "words from a shared list are collected like the story's own")
+	var questions := Vocabulary.make_quiz(play.words, 2, RandomNumberGenerator.new(), [], play.met)
+	check(questions.all(func(q): return q["entry"] in play.met), "the quiz asks the words met in the story first")
+	play.queue_free()
+	await process_frame
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
+	_clear_test_lists()
+
+
+func test_editor_shared_word_lists() -> void:
+	_clear_test_lists()
+	var editor = StoryEditor.new()
+	root.add_child(editor)
+	editor.load_story(StoryData.load_file("res://stories/kurs_01.json")["story"], "res://stories/kurs_01.json")
+	editor._select("story", "")
+	await _frames(2)
+	var boxes: Array = editor.inspector.find_children("*", "CheckBox", true, false)
+	var kurs1: Array = boxes.filter(func(b): return b.text.begins_with("Deutsch Kurs 1"))
+	check(kurs1.size() == 1 and kurs1[0].button_pressed, "the story's list is ticked")
+	var kurs2: CheckBox = boxes.filter(func(b): return b.text.begins_with("Deutsch Kurs 2"))[0]
+	check(not kurs2.button_pressed, "other lists aren't")
+	kurs2.button_pressed = true
+	check(editor.story["wordlists"] == ["deutsch_kurs_01", "deutsch_kurs_02"], "ticking a list adds it to the story")
+	editor.undo()
+	check(editor.story["wordlists"] == ["deutsch_kurs_01"], "undo takes it out again")
+	await _frames(2)
+
+	_find_button(editor.inspector, "+ Add word").pressed.emit()
+	await _frames(2)
+	var word: LineEdit = editor.inspector.find_children("*", "LineEdit", true, false).filter(func(e): return e.placeholder_text == "die Tafel")[0]
+	word.text_changed.emit("die Lampe")
+	await _frames(2)
+	var name_field: LineEdit = editor.inspector.find_children("*", "LineEdit", true, false).filter(func(e): return e.placeholder_text == "Name for a shared list")[0]
+	name_field.text = "Licht"
+	_find_button(editor.inspector, "Save as shared list").pressed.emit()
+	await _frames(2)
+	check(editor.story["wordlists"] == ["deutsch_kurs_01", "licht"] and editor.story["vocabulary"].is_empty(),
+			"Save as shared list moves the story's words into a new list it uses")
+	check(WordLists.load_list("licht")["words"] == [{"word": "die Lampe", "meaning": ""}], "the new list is saved on the device")
+
+	_find_button(editor.inspector, "Edit").pressed.emit()
+	await _frames(2)
+	var meaning: LineEdit = editor.inspector.find_children("*", "LineEdit", true, false).filter(func(e): return e.text == "" and e.placeholder_text == "tabule")[0]
+	meaning.text_changed.emit("lampa")
+	check(WordLists.load_list("licht")["words"][0]["meaning"] == "lampa", "editing a list saves it for every story")
+	check(_find_button(editor.inspector, "Done") != null, "the list being edited can be closed")
+	editor.queue_free()
+	await _frames(1)
+	_clear_test_lists()

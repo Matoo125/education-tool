@@ -78,6 +78,12 @@ static func normalized(story: Dictionary) -> Dictionary:
 	for item in s["items"]:
 		fill_item(item)
 	s["vocabulary"] = vocabulary(s.get("vocabulary"))
+	var lists = s.get("wordlists")
+	s["wordlists"] = []
+	for id in lists if lists is Array else []:
+		var name := str(id).strip_edges()
+		if name != "" and not s["wordlists"].has(name):
+			s["wordlists"].append(name)
 	_text(s, "start_place")
 	if find(s, "places", s["start_place"]).is_empty() and not s["places"].is_empty():
 		s["start_place"] = s["places"][0]["id"]

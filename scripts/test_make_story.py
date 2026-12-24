@@ -172,6 +172,40 @@ class WordList(unittest.TestCase):
         found, _ = make_story.check(story)
         self.assertEqual(found, [], "notes on the word list don't stop a story from playing")
 
+    def test_shared_lists_give_their_words(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            (folder / "farben.json").write_text(json.dumps({"title": "Farben", "words": [
+                {"word": "rot", "meaning": "červená"}, {"word": "blau", "meaning": "modrá"}]}), encoding="utf-8")
+            story = make_story.normalized({"wordlists": ["farben", "farben", "nowhere", ""],
+                                           "vocabulary": [{"word": "Blau", "meaning": "x"}, {"word": "grün", "meaning": "zelená"}]})
+            self.assertEqual(story["wordlists"], ["farben", "nowhere"])
+            self.assertEqual([e["word"] for e in make_story.words_for(story, folder)], ["rot", "blau", "grün"])
+            inside = make_story.with_words_inside(story, folder)
+            self.assertEqual(inside["wordlists"], ["nowhere"])
+            self.assertEqual(len(inside["vocabulary"]), 3)
+            notes = make_story.word_notes(story, folder)
+            self.assertTrue(any('no shared list "nowhere"' in n for n in notes))
+            self.assertFalse(any('"rot"' in n for n in notes), "list words a story doesn't use are fine")
+
+    def test_every_built_in_list_is_valid_and_used(self):
+        used = set()
+        for path in (make_story.REPO / "godot" / "stories").glob("*.json"):
+            used.update(make_story.normalized(json.loads(path.read_text(encoding="utf-8")))["wordlists"])
+        for path in make_story.WORDLISTS.glob("*.json"):
+            words = make_story.load_list(path.stem)["words"]
+            self.assertGreaterEqual(len(words), 2, path.name)
+            self.assertTrue(all(e["meaning"] for e in words), path.name)
+            self.assertIn(path.stem, used, f"{path.name} isn't used by any story")
+
+    def test_a_link_carries_the_list_words(self):
+        story = make_story.normalized(json.loads((make_story.REPO / "godot/stories/kurs_01.json").read_text(encoding="utf-8")))
+        code = make_story.link_for(make_story.tidy(story)).split("#story=")[1]
+        linked = make_story.normalized(make_story.from_code(code))
+        self.assertEqual(linked["wordlists"], [])
+        self.assertEqual(linked["vocabulary"], make_story.load_list("deutsch_kurs_01")["words"])
+
     def test_the_prompt_and_schema_ask_for_a_word_list(self):
         self.assertIn("vocabulary", make_story.STORY_SCHEMA["properties"])
         self.assertIn('"vocabulary"', make_story.system_prompt())

@@ -7,6 +7,7 @@ signal play_requested(story: Dictionary)
 signal exit_requested
 
 const StoryData = preload("res://scripts/story.gd")
+const WordLists = preload("res://scripts/word_lists.gd")
 const Builder = preload("res://scripts/world_builder.gd")
 const CameraRig = preload("res://scripts/camera_rig.gd")
 const StoryFiles = preload("res://scripts/story_files.gd")
@@ -47,6 +48,8 @@ var _ring: Node3D
 var _drag_moved := false
 var _outline_pending := false
 var _inspector_pending := false
+## The id of the shared word list being edited on the Story page, or "".
+var _editing_list := ""
 var _draft_pending := false
 var _draft_timer := 0.0
 var undo_button: Button
@@ -832,12 +835,71 @@ func _inspect_story() -> void:
 	_inspect_vocabulary()
 
 
-## The story's word list. Students collect these words in their notebook as
-## they meet them, and the quiz at the end asks about them.
+## The story's words: shared word lists it uses, and words of its own.
+## Students collect them in their notebook as they read them, and the quiz at
+## the end asks about them.
 func _inspect_vocabulary() -> void:
-	_header("Word list")
-	inspector.add_child(_note("Words students collect in their notebook when they read them, and get quizzed on at the end. Write nouns with der, die or das to get article questions.", "MutedLabel"))
-	var words: Array = story["vocabulary"]
+	_header("Words")
+	inspector.add_child(_note("Students collect these words in their notebook when they read them, and get quizzed on them at the end. Write nouns with der, die or das to get article questions.", "MutedLabel"))
+	_section(inspector, "SHARED WORD LISTS")
+	var used: Array = story["wordlists"]
+	var lists := WordLists.available()
+	if lists.is_empty():
+		inspector.add_child(_note("No word lists yet. Save this story's own words as one below.", "MutedLabel"))
+	for list in lists:
+		var id: String = list["id"]
+		var row := HBoxContainer.new()
+		inspector.add_child(row)
+		var check := _check("%s  (%d)" % [list["title"], list["words"].size()], used.has(id), func(on: bool):
+			if on and not used.has(id):
+				used.append(id)
+			elif not on:
+				used.erase(id)
+			_changed(false, false, true, [story, "wordlists"])
+		)
+		check.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		check.tooltip_text = "Built in" if list["built_in"] else "Made on this device"
+		row.add_child(check)
+		if not list["built_in"]:
+			row.add_child(_small_button("Done" if _editing_list == id else "Edit", func():
+				_editing_list = "" if _editing_list == id else id
+				_inspector_pending = true
+			))
+		if _editing_list == id:
+			var words: Array = list["words"]
+			var save := func(rebuild: bool):
+				var error := WordLists.save_list(id, list["title"], words)
+				if error != "":
+					_status(error)
+				if rebuild:
+					_inspector_pending = true
+			_word_table(words, func(_entry, _key): save.call(false), func(): save.call(true))
+	for id in WordLists.missing(story):
+		var row := HBoxContainer.new()
+		inspector.add_child(row)
+		var gone := _note("„%s“ isn't on this device, so its words are left out." % id, "WarningLabel")
+		gone.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		row.add_child(gone)
+		row.add_child(_small_button("x", func():
+			used.erase(id)
+			_changed(false, false, true, [story, "wordlists"])
+		))
+
+	_section(inspector, "THIS STORY'S OWN WORDS")
+	var own: Array = story["vocabulary"]
+	_word_table(own, func(entry, key): _changed(false, false, false, [entry, key]), func(): _changed(false, false, true))
+	if not own.is_empty():
+		var row := HBoxContainer.new()
+		inspector.add_child(row)
+		var title := _line_edit("", func(_v): pass, "Name for a shared list")
+		title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		row.add_child(title)
+		row.add_child(_small_button("Save as shared list", func(): _share_words(title.text)))
+
+
+## A table of [{word, meaning}] to edit in place. `edited` is called with the
+## entry and key after typing; `rows_changed` after a row is added or removed.
+func _word_table(words: Array, edited: Callable, rows_changed: Callable) -> void:
 	if not words.is_empty():
 		var grid := GridContainer.new()
 		grid.columns = 3
@@ -850,22 +912,39 @@ func _inspect_vocabulary() -> void:
 			grid.add_child(head)
 		for i in words.size():
 			var entry: Dictionary = words[i]
-			var word := _line_edit(entry["word"], _setter(entry, "word"), "die Tafel")
-			word.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-			grid.add_child(word)
-			var meaning := _line_edit(entry["meaning"], _setter(entry, "meaning"), "tabule")
-			meaning.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-			grid.add_child(meaning)
+			for key in ["word", "meaning"]:
+				var field := _line_edit(entry[key], func(v):
+					entry[key] = v
+					edited.call(entry, key)
+				, "die Tafel" if key == "word" else "tabule")
+				field.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+				grid.add_child(field)
 			grid.add_child(_small_button("x", func():
 				words.remove_at(i)
-				_changed(false, false, true)
+				rows_changed.call()
 			))
 	var add := _small_button("+ Add word", func():
 		words.append({"word": "", "meaning": ""})
-		_changed(false, false, true)
+		rows_changed.call()
 	)
 	add.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
 	inspector.add_child(add)
+
+
+## Moves the story's own words into a new shared list that the story then uses.
+func _share_words(title: String) -> void:
+	title = title.strip_edges()
+	if title == "":
+		title = "%s: words" % story["title"]
+	var id := WordLists.new_id(title)
+	var error := WordLists.save_list(id, title, story["vocabulary"])
+	if error != "":
+		_status(error)
+		return
+	story["vocabulary"] = []
+	story["wordlists"].append(id)
+	_changed(false, false, true)
+	_status("Saved the words as the shared list „%s“. Other stories can use it now." % title)
 
 
 func _inspect_place() -> void:

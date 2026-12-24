@@ -54,11 +54,16 @@ static func _keys(word: String) -> Array[String]:
 ## Up to `count` questions about the vocabulary, as [{prompt, word, options,
 ## answer, entry}] where `answer` is the index of the right option. With
 ## `only`, it asks about those entries (indices); the wrong options still come
-## from the whole list. Each entry is asked about once.
-static func make_quiz(vocabulary: Array, count: int, rng: RandomNumberGenerator, only: Array = []) -> Array:
-	var pool: Array = only.duplicate() if not only.is_empty() else range(vocabulary.size())
-	pool = pool.filter(func(i): return i >= 0 and i < vocabulary.size() and _usable(vocabulary[i]))
-	_shuffle(pool, rng)
+## from the whole list. Each entry is asked about once. Entries in `prefer`
+## (indices) are asked before the others.
+static func make_quiz(vocabulary: Array, count: int, rng: RandomNumberGenerator, only: Array = [], prefer: Array = []) -> Array:
+	var all: Array = only.duplicate() if not only.is_empty() else range(vocabulary.size())
+	all = all.filter(func(i): return i >= 0 and i < vocabulary.size() and _usable(vocabulary[i]))
+	var first := all.filter(func(i): return prefer.has(i))
+	var rest := all.filter(func(i): return not prefer.has(i))
+	_shuffle(first, rng)
+	_shuffle(rest, rng)
+	var pool := first + rest
 	var questions := []
 	for i in pool:
 		if questions.size() >= count:
@@ -152,25 +157,52 @@ class Notebook:
 
 	func load_file() -> void:
 		entries = []
-		if not FileAccess.file_exists(path):
-			return
+		if FileAccess.file_exists(path):
+			entries = Notebook.parse(FileAccess.get_file_as_string(path))
+
+	## The words in notebook text, or [] when it isn't a notebook.
+	static func parse(text: String) -> Array:
+		var out := []
 		var json := JSON.new()
-		if json.parse(FileAccess.get_file_as_string(path)) != OK:
-			return
-		var data = json.data
-		if data is Dictionary and data.get("words") is Array:
-			for entry in data["words"]:
-				if entry is Dictionary and str(entry.get("word", "")) != "":
-					entries.append({
-						"word": str(entry["word"]), "meaning": str(entry.get("meaning", "")),
-						"story": str(entry.get("story", "")),
-						"right": int(entry.get("right", 0)), "wrong": int(entry.get("wrong", 0)),
-					})
+		if json.parse(text) != OK or not json.data is Dictionary or not json.data.get("words") is Array:
+			return out
+		for entry in json.data["words"]:
+			if entry is Dictionary and entry.get("word") != null and str(entry["word"]).strip_edges() != "":
+				out.append({
+					"word": str(entry["word"]).strip_edges(), "meaning": str(entry.get("meaning", "")),
+					"story": str(entry.get("story", "")),
+					"right": maxi(0, int(entry.get("right", 0))), "wrong": maxi(0, int(entry.get("wrong", 0))),
+				})
+		return out
+
+	## The notebook as text to keep or take to another device.
+	func to_text() -> String:
+		return JSON.stringify({"notebook": "Educore Stories", "words": entries}, "\t") + "\n"
+
+	## Adds the words of an exported notebook to this one. Words already here
+	## keep the higher quiz counts. Returns how many words were new, or -1 if
+	## the text isn't a notebook.
+	func merge(text: String) -> int:
+		var json := JSON.new()
+		if json.parse(text) != OK or not json.data is Dictionary or not json.data.get("words") is Array:
+			return -1
+		var added := 0
+		for entry in Notebook.parse(text):
+			var i := find(entry["word"], entry["story"])
+			if i < 0:
+				entries.append(entry)
+				added += 1
+			else:
+				entries[i]["right"] = maxi(entries[i]["right"], entry["right"])
+				entries[i]["wrong"] = maxi(entries[i]["wrong"], entry["wrong"])
+				if entries[i]["meaning"] == "":
+					entries[i]["meaning"] = entry["meaning"]
+		return added
 
 	func save() -> void:
 		var file := FileAccess.open(path, FileAccess.WRITE)
 		if file:
-			file.store_string(JSON.stringify({"words": entries}, "\t"))
+			file.store_string(to_text())
 
 	func find(word: String, story: String) -> int:
 		for i in entries.size():
