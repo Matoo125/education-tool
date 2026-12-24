@@ -829,6 +829,43 @@ func _inspect_story() -> void:
 	_row("Goal, shown while playing", _line_edit(story["goal"], _setter(story, "goal")))
 	_row("Starting place", _option(_place_options(), story["start_place"], _setter(story, "start_place", true)))
 	inspector.add_child(_note("Use the Start point tool to choose where students begin.", "MutedLabel"))
+	_inspect_vocabulary()
+
+
+## The story's word list. Students collect these words in their notebook as
+## they meet them, and the quiz at the end asks about them.
+func _inspect_vocabulary() -> void:
+	_header("Word list")
+	inspector.add_child(_note("Words students collect in their notebook when they read them, and get quizzed on at the end. Write nouns with der, die or das to get article questions.", "MutedLabel"))
+	var words: Array = story["vocabulary"]
+	if not words.is_empty():
+		var grid := GridContainer.new()
+		grid.columns = 3
+		grid.add_theme_constant_override("h_separation", 6)
+		inspector.add_child(grid)
+		for label in ["Word", "Meaning", ""]:
+			var head := Label.new()
+			head.text = label
+			head.theme_type_variation = "FieldLabel"
+			grid.add_child(head)
+		for i in words.size():
+			var entry: Dictionary = words[i]
+			var word := _line_edit(entry["word"], _setter(entry, "word"), "die Tafel")
+			word.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			grid.add_child(word)
+			var meaning := _line_edit(entry["meaning"], _setter(entry, "meaning"), "tabule")
+			meaning.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			grid.add_child(meaning)
+			grid.add_child(_small_button("x", func():
+				words.remove_at(i)
+				_changed(false, false, true)
+			))
+	var add := _small_button("+ Add word", func():
+		words.append({"word": "", "meaning": ""})
+		_changed(false, false, true)
+	)
+	add.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	inspector.add_child(add)
 
 
 func _inspect_place() -> void:

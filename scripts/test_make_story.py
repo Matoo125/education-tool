@@ -145,6 +145,38 @@ class Links(unittest.TestCase):
         self.assertEqual(tidied, {"pos": [0.0, 0.0], "opens": False, "lines": [{}]})
 
 
+class WordList(unittest.TestCase):
+    def test_vocabulary_is_normalized(self):
+        story = make_story.normalized({"vocabulary": [
+            {"word": " die Tafel ", "meaning": "tabule"}, {"word": ""}, {"meaning": "x"}, {"word": "lesen"}, "no"]})
+        self.assertEqual(story["vocabulary"], [{"word": "die Tafel", "meaning": "tabule"},
+                                               {"word": "lesen", "meaning": ""}])
+        self.assertEqual(make_story.normalized({})["vocabulary"], [])
+
+    def test_words_are_found_like_play_mode_finds_them(self):
+        words = [{"word": "die Tafel", "meaning": ""}, {"word": "Guten Morgen", "meaning": ""},
+                 {"word": "lesen", "meaning": ""}]
+        self.assertEqual(make_story.found_in("Guten Morgen! Das ist eine Tafel.", words), [0, 1])
+        self.assertEqual(make_story.found_in("Ich lese. „Lesen“!", words), [2])
+        self.assertEqual(make_story.found_in("Tafeln", words), [])
+
+    def test_notes_on_the_word_list(self):
+        story = sample()
+        self.assertEqual(make_story.word_notes(story), [])
+        story["vocabulary"] = [{"word": "Evaporation", "meaning": ""}, {"word": "der Zauberstab", "meaning": "wand"},
+                               {"word": "evaporation", "meaning": "x"}]
+        notes = make_story.word_notes(story)
+        self.assertIn('Word list: "Evaporation" has no meaning.', notes)
+        self.assertTrue(any("Zauberstab" in n and "never collect" in n for n in notes))
+        self.assertTrue(any("listed twice" in n for n in notes))
+        found, _ = make_story.check(story)
+        self.assertEqual(found, [], "notes on the word list don't stop a story from playing")
+
+    def test_the_prompt_and_schema_ask_for_a_word_list(self):
+        self.assertIn("vocabulary", make_story.STORY_SCHEMA["properties"])
+        self.assertIn('"vocabulary"', make_story.system_prompt())
+
+
 class Generating(unittest.TestCase):
     def test_asks_again_with_the_problems_until_the_story_passes(self):
         broken = sample()

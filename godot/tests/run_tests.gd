@@ -11,8 +11,11 @@ const Builder = preload("res://scripts/world_builder.gd")
 const Controls = preload("res://scripts/controls.gd")
 const PlayMode = preload("res://scripts/play_mode.gd")
 const StoryEditor = preload("res://scripts/editor_mode.gd")
+const Vocabulary = preload("res://scripts/vocabulary.gd")
 
 const SAMPLE := "res://stories/water_cycle.json"
+## Play mode keeps its word notebook here during tests, not in the real one.
+const TEST_NOTEBOOK := "user://test_notebook.json"
 
 var checks := 0
 var failures := 0
@@ -21,6 +24,8 @@ var current := ""
 
 func _initialize() -> void:
 	Controls.ensure_actions()
+	PlayMode.notebook_path = TEST_NOTEBOOK
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
 	_run.call_deferred()
 
 
@@ -42,6 +47,10 @@ func _run() -> void:
 		"test_water_and_weather_build",
 		"test_school_props_build",
 		"test_animals_build",
+		"test_vocabulary_is_normalized",
+		"test_words_are_found_in_text",
+		"test_quiz_questions",
+		"test_notebook_keeps_words",
 	]:
 		current = test
 		call(test)
@@ -59,10 +68,15 @@ func _run() -> void:
 	await test_space_still_talks_and_confirms()
 	current = "test_sitting_on_benches"
 	await test_sitting_on_benches()
+	current = "test_play_mode_words_and_quiz"
+	await test_play_mode_words_and_quiz()
+	current = "test_editor_vocabulary_table"
+	await test_editor_vocabulary_table()
 	current = "test_editor_places_moves_and_deletes"
 	await test_editor_places_moves_and_deletes()
 	current = "test_editor_undo_and_redo"
 	await test_editor_undo_and_redo()
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
 	print("%d checks, %d failed" % [checks, failures])
 	quit(1 if failures > 0 else 0)
 
@@ -770,3 +784,229 @@ func test_sitting_on_benches() -> void:
 	check(player.global_position.distance_to(Vector3(0, 0.55, 0.14)) < 0.05, "and that is the one sat on: %s" % player.global_position)
 	play.queue_free()
 	await _frames(2)
+
+
+# Vocabulary ------------------------------------------------------------------
+
+const WORDS := [
+	{"word": "die Tafel", "meaning": "tabule"},
+	{"word": "der Stuhl", "meaning": "židle"},
+	{"word": "das Heft", "meaning": "sešit"},
+	{"word": "Guten Morgen", "meaning": "dobré ráno"},
+	{"word": "lesen", "meaning": "číst"},
+]
+
+
+func test_vocabulary_is_normalized() -> void:
+	var s := StoryData.normalized({"vocabulary": [
+		{"word": " die Tafel ", "meaning": "tabule "},
+		{"word": "", "meaning": "nothing"},
+		{"meaning": "no word"},
+		{"word": "lesen"},
+		"not a dict",
+	]})
+	check(s["vocabulary"] == [{"word": "die Tafel", "meaning": "tabule"}, {"word": "lesen", "meaning": ""}],
+			"entries are trimmed, wordless ones dropped, missing meanings empty")
+	check(StoryData.normalized({})["vocabulary"] == [], "a story without vocabulary gets an empty list")
+	check(StoryData.normalized({"vocabulary": "oops"})["vocabulary"] == [], "a broken vocabulary becomes empty")
+
+
+func test_words_are_found_in_text() -> void:
+	check(Vocabulary.found_in("Das ist eine Tafel.", WORDS) == [0], "a noun is found without its article")
+	check(Vocabulary.found_in("Guten Morgen, Lena! Setz dich auf den Stuhl.", WORDS) == [1, 3],
+			"several words and phrases are found, case and punctuation ignored")
+	check(Vocabulary.found_in("Ich lese gern. Hefte!", WORDS).is_empty(), "only whole words count")
+	check(Vocabulary.found_in("„Lesen“ macht Spaß", WORDS) == [4], "German quotes don't hide a word")
+	check(Vocabulary.found_in("Hallo", []).is_empty(), "an empty list finds nothing")
+
+
+func test_quiz_questions() -> void:
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 7
+	var quiz := Vocabulary.make_quiz(WORDS, 4, rng)
+	check(quiz.size() == 4, "the quiz has as many questions as asked")
+	var asked := {}
+	var all_ok := true
+	for q in quiz:
+		asked[q["entry"]] = true
+		var options: Array = q["options"]
+		all_ok = all_ok and q["answer"] >= 0 and q["answer"] < options.size()
+		all_ok = all_ok and options.size() >= 3 and options.size() <= 4
+		var unique := {}
+		for o in options:
+			unique[o] = true
+		all_ok = all_ok and unique.size() == options.size()
+		var entry: Dictionary = WORDS[q["entry"]]
+		match q["kind"]:
+			"meaning":
+				all_ok = all_ok and options[q["answer"]] == entry["meaning"]
+			"word":
+				all_ok = all_ok and options[q["answer"]] == entry["word"]
+			"article":
+				all_ok = all_ok and options == ["der", "die", "das"] and entry["word"].begins_with(options[q["answer"]] + " ")
+	check(all_ok, "every question has distinct options and points at the right one")
+	check(asked.size() == 4, "no word is asked twice")
+	check(Vocabulary.make_quiz(WORDS, 10, rng).size() == WORDS.size(), "a quiz can't be longer than the list")
+	var again := Vocabulary.make_quiz(WORDS, 10, rng, [2, 4])
+	check(again.size() == 2 and again.all(func(q): return q["entry"] in [2, 4]), "a practice round asks only the missed words")
+	var kinds := {}
+	for i in 30:
+		for q in Vocabulary.make_quiz(WORDS, 10, rng):
+			kinds[q["kind"]] = true
+	check(kinds.has("meaning") and kinds.has("word") and kinds.has("article"), "all three kinds of question come up")
+	check(Vocabulary.make_quiz([WORDS[0]], 5, rng).all(func(q): return q["kind"] == "article"),
+			"with one word, only a der/die/das question is possible")
+	check(Vocabulary.make_quiz([{"word": "lesen", "meaning": "číst"}], 5, rng).is_empty(), "one plain word makes no quiz")
+
+
+func test_notebook_keeps_words() -> void:
+	var path := "user://test_notebook_unit.json"
+	DirAccess.remove_absolute(path)
+	var book = Vocabulary.Notebook.new(path)
+	check(book.entries.is_empty(), "a new notebook is empty")
+	check(book.add("die Tafel", "tabule", "Kurs 1"), "a new word is added")
+	check(not book.add("die Tafel", "tabule", "Kurs 1"), "the same word in the same story isn't added twice")
+	book.add("die Tafel", "tabule", "Schultag")
+	book.add("lesen", "číst", "Kurs 1")
+	book.record("lesen", "Kurs 1", false)
+	book.record("lesen", "Kurs 1", false)
+	book.record("lesen", "Kurs 1", true)
+	book.save()
+	var again = Vocabulary.Notebook.new(path)
+	check(again.entries.size() == 3, "the words are saved and loaded")
+	check(again.stories() == ["Kurs 1", "Schultag"], "stories are listed in the order they were met")
+	var lesen: Dictionary = again.entries[again.find("lesen", "Kurs 1")]
+	check(lesen["right"] == 1 and lesen["wrong"] == 2, "quiz answers are counted")
+	check(again.in_story("Kurs 1").size() == 2, "words can be listed per story")
+	var file := FileAccess.open(path, FileAccess.WRITE)
+	file.store_string("not json")
+	file = null
+	check(Vocabulary.Notebook.new(path).entries.is_empty(), "a broken notebook file starts over instead of failing")
+	DirAccess.remove_absolute(path)
+
+
+func test_play_mode_words_and_quiz() -> void:
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
+	var story := StoryData.normalized({
+		"title": "Wörter",
+		"places": [{"id": "a", "size": 20}],
+		"start_place": "a", "start_pos": [0, 0],
+		"characters": [{"id": "lena", "name": "Lena", "place": "a", "pos": [2, 0], "lines": [
+			{"text": "Guten Morgen! Das ist die Tafel.", "opens": true, "choices": [
+				{"text": "Und das ist ein Stuhl.", "next": -1, "ending": "Fertig!"},
+			]},
+		]}],
+		"items": [{"id": "heft", "name": "Heft", "description": "Ein Heft zum Lesen.", "place": "a", "pos": [-2, 0]}],
+		"vocabulary": WORDS,
+	})
+	var play = PlayMode.new()
+	play.setup(story)
+	root.add_child(play)
+	await _frames(3)
+	play._close_card()
+	check(play.words_button.visible and play.words_button.text.ends_with("0"), "the Words button shows, with no words yet")
+	var heft: Dictionary = play.place_node.get_meta("interactables").filter(func(e): return e["kind"] == "item")[0]
+	play._activate(heft)
+	check(play.met == [2, 4], "reading an item's name and description meets its words")
+	play._close_card()
+	_key(KEY_V)
+	await _frames(1)
+	check(play.sheet.visible and play.notebook_panel.visible and play.busy, "V opens the notebook")
+	_key(KEY_V)
+	await _frames(1)
+	check(not play.sheet.visible and not play.busy, "V closes it again")
+
+	var lena: Dictionary = play.place_node.get_meta("interactables").filter(func(e): return e["kind"] == "character")[0]
+	play._activate(lena)
+	check(play.met.has(0) and play.met.has(3) and play.met.has(1), "a line and its choices meet their words")
+	check(play.words_button.text.ends_with("5"), "the button counts the words met")
+	check(Vocabulary.Notebook.new(TEST_NOTEBOOK).entries.size() == 5, "met words are saved to the notebook right away")
+	play.dialogue.pick(0)
+	play.dialogue.pick(0)
+	await _frames(2)
+	check(play.state.ending != "" and play.overlay.visible, "the story ends")
+	var first: Button = play.card_box.get_child(2).get_child(0)
+	check(first.text == "Word quiz", "the ending offers a word quiz first")
+	first.pressed.emit()
+	check(play.quiz_panel.visible and not play.overlay.visible, "the quiz replaces the ending card")
+	var quiz = play.quiz_panel
+	var total: int = quiz.questions.size()
+	check(total == WORDS.size(), "the quiz asks about the story's words")
+	# Answer the first question wrong and the rest right.
+	for n in total:
+		var q: Dictionary = quiz.questions[quiz.current]
+		quiz.pick((q["answer"] + 1) % q["options"].size() if n == 0 else q["answer"])
+		quiz.next()
+	check(quiz.finished() and quiz.score == total - 1 and quiz.missed.size() == 1, "the score counts right answers")
+	var book = Vocabulary.Notebook.new(TEST_NOTEBOOK)
+	var wrong_word: String = quiz.questions[0]["word"]
+	check(book.entries[book.find(wrong_word, "Wörter")]["wrong"] == 1, "a wrong answer is kept in the notebook")
+	var practise: Button = quiz.buttons.get_child(0)
+	check(practise.text.begins_with("Practise"), "missed words can be practised")
+	practise.pressed.emit()
+	check(quiz.questions.size() == 1 and quiz.questions[0]["word"] == wrong_word, "practice asks only the missed word")
+	quiz.pick(quiz.questions[0]["answer"])
+	quiz.next()
+	var done: Button = quiz.buttons.get_child(0)
+	check(done.text == "Done", "with nothing missed, only Done is left")
+	done.pressed.emit()
+	check(not play.sheet.visible and play.overlay.visible, "after the quiz the ending card comes back")
+	play.queue_free()
+	await _frames(1)
+
+	var plain = PlayMode.new()
+	plain.setup(no_words_story())
+	root.add_child(plain)
+	await _frames(3)
+	check(plain.words_button.visible, "the notebook stays reachable in a story without vocabulary once it has words")
+	plain.queue_free()
+	await _frames(1)
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
+	var empty = PlayMode.new()
+	empty.setup(no_words_story())
+	root.add_child(empty)
+	await _frames(3)
+	check(not empty.words_button.visible, "with no vocabulary and an empty notebook, there's no Words button")
+	empty.queue_free()
+	await _frames(1)
+
+
+func test_editor_vocabulary_table() -> void:
+	var editor = StoryEditor.new()
+	root.add_child(editor)
+	editor.load_story(no_words_story(), SAMPLE)
+	editor._select("story", "")
+	await _frames(2)
+	var add: Button = _find_button(editor.inspector, "+ Add word")
+	check(add != null, "the story inspector has a word list")
+	add.pressed.emit()
+	await _frames(2)
+	check(editor.story["vocabulary"] == [{"word": "", "meaning": ""}], "Add word adds an empty row")
+	var edits: Array = editor.inspector.find_children("*", "LineEdit", true, false).filter(func(e): return e.placeholder_text == "die Tafel")
+	check(edits.size() == 1, "the row has a word field")
+	edits[0].text = "die Tafel"
+	edits[0].text_changed.emit("die Tafel")
+	check(editor.story["vocabulary"][0]["word"] == "die Tafel" and editor.dirty, "typing a word changes the story")
+	editor.undo()
+	check(editor.story["vocabulary"][0]["word"] == "", "undo takes the word back")
+	await _frames(2)
+	var remove: Button = _find_button(editor.inspector, "x")
+	remove.pressed.emit()
+	await _frames(2)
+	check(editor.story["vocabulary"].is_empty(), "x removes the row")
+	check(StoryData.normalized(editor.story.duplicate(true))["vocabulary"].is_empty(), "an empty row isn't saved")
+	editor.queue_free()
+	await _frames(1)
+
+
+func no_words_story() -> Dictionary:
+	var s := sample()
+	s.erase("vocabulary")
+	return s
+
+
+func _find_button(container: Node, text: String) -> Button:
+	for button in container.find_children("*", "Button", true, false):
+		if button.text == text:
+			return button
+	return null

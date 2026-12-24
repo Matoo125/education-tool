@@ -1342,5 +1342,63 @@
 			"color": "#f4f1ea",
 			"description": "Termine – nächste Woche (termíny na příští týden):\nMontag, um acht Uhr am Morgen: Papa – Zahnarzt (zubař)\nDienstag, um drei Uhr am Nachmittag: Paul – Fußball\nMittwoch, um vier Uhr am Nachmittag: Lena – Schwimmen (plavání)\nDonnerstag, um sieben Uhr am Abend: Mama – Yoga\nFreitag, am Abend: Papa – Chor (sbor)\nSamstag, am Vormittag: alle – Markt (trh)\nSonntag, am Mittag: Opa kommt zum Mittagessen! (Děda přijde na oběd!)"
 		}
+	],
+	"vocabulary": [
+		{
+			"word": "der Vater",
+			"meaning": "táta, otec"
+		},
+		{
+			"word": "die Mutter",
+			"meaning": "máma, matka"
+		},
+		{
+			"word": "die Eltern",
+			"meaning": "rodiče"
+		},
+		{
+			"word": "der Bruder",
+			"meaning": "bratr"
+		},
+		{
+			"word": "die Schwester",
+			"meaning": "sestra"
+		},
+		{
+			"word": "die Oma",
+			"meaning": "babička"
+		},
+		{
+			"word": "der Opa",
+			"meaning": "děda"
+		},
+		{
+			"word": "der Nachmittag",
+			"meaning": "odpoledne"
+		},
+		{
+			"word": "der Abend",
+			"meaning": "večer"
+		},
+		{
+			"word": "Dienstag",
+			"meaning": "úterý"
+		},
+		{
+			"word": "Samstag",
+			"meaning": "sobota"
+		},
+		{
+			"word": "Sonntag",
+			"meaning": "neděle"
+		},
+		{
+			"word": "grau",
+			"meaning": "šedá"
+		},
+		{
+			"word": "weiß",
+			"meaning": "bílá"
+		}
 	]
 }

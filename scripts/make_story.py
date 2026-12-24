@@ -132,6 +132,11 @@ def normalized(story):
         _text(item, "description")
         _text(item, "place")
         item["pos"] = _pos(item.get("pos"))
+    s["vocabulary"] = [
+        {"word": str(entry.get("word") or "").strip(), "meaning": str(entry.get("meaning") or "").strip()}
+        for entry in _list(s.get("vocabulary"))
+    ]
+    s["vocabulary"] = [entry for entry in s["vocabulary"] if entry["word"]]
     _text(s, "start_place")
     if s["places"] and s["start_place"] not in [p["id"] for p in s["places"]]:
         s["start_place"] = s["places"][0]["id"]
@@ -231,6 +236,67 @@ def problems(story):
     if not has_ending:
         out.append("No choice ends the story.")
     return out
+
+
+# Word list (vocabulary.gd) -------------------------------------------------
+
+LEADING = {"der", "die", "das", "den", "dem", "des", "ein", "eine", "einen",
+           "the", "a", "an", "to", "le", "la", "les", "un", "une", "el", "los", "las"}
+PUNCTUATION = ".,;:!?¡¿\"'„“”‚‘’«»()[]{}…–—-/*"
+
+
+def _plain(text):
+    text = text.lower()
+    for c in PUNCTUATION:
+        text = text.replace(c, " ")
+    return " ".join(text.split())
+
+
+def _keys(word):
+    plain = _plain(word)
+    if not plain:
+        return []
+    parts = plain.split(" ", 1)
+    return [plain, parts[1]] if len(parts) == 2 and parts[0] in LEADING else [plain]
+
+
+def found_in(text, vocabulary):
+    """Indices of the entries that appear in text as whole words, as play mode finds them."""
+    plain = f" {_plain(text)} "
+    return [i for i, entry in enumerate(vocabulary)
+            if any(f" {key} " in plain for key in _keys(entry["word"]))]
+
+
+def read_text(story):
+    """Everything a student can read while playing: lines, choices and items."""
+    parts = []
+    for character in story["characters"]:
+        for line in character["lines"]:
+            parts.append(line["text"])
+            parts.extend(choice["text"] for choice in line["choices"])
+    for item in story["items"]:
+        parts.extend([item["name"], item["description"]])
+    return "\n".join(parts)
+
+
+def word_notes(story):
+    """Advice about the word list. These don't stop a story from playing."""
+    vocabulary = story["vocabulary"]
+    if not vocabulary:
+        return []
+    notes = []
+    met = set(found_in(read_text(story), vocabulary))
+    for i, entry in enumerate(vocabulary):
+        if not entry["meaning"]:
+            notes.append(f'Word list: "{entry["word"]}" has no meaning.')
+        if i not in met:
+            notes.append(f'Word list: "{entry["word"]}" isn\'t in anything students read, so they never collect it.')
+    words = [entry["word"].lower() for entry in vocabulary]
+    for word in sorted({w for w in words if words.count(w) > 1}):
+        notes.append(f'Word list: "{word}" is listed twice.')
+    if len([e for e in vocabulary if e["meaning"]]) < 2:
+        notes.append("Word list: the end-of-story quiz needs at least two words with meanings.")
+    return notes
 
 
 def layout_problems(story):
@@ -478,6 +544,12 @@ rot 0). Indoors, the door back sits on a wall facing in (for size 16, a door at 
 - A character's "look" is "person" or an animal kind, for a talking animal. Give characters different colours.
 - "weather" is clear, cloudy or rain (outdoor places only). Colours are "#rrggbb"; leave a prop's colour \
 empty for its usual colour, and "ground" and "sky" empty for the usual grass and sky.
+- "vocabulary" is the story's word list: 8 to 15 words or short phrases the lesson teaches, each with its \
+"meaning". Students collect a word in their notebook when it appears in something they read (a line, a choice \
+or an item), and the game ends with a quiz on the list. So every word must appear, written the same way, in \
+the story's text. In a language lesson, "word" is in the language being learnt and "meaning" in the students' \
+own language; write nouns with their article ("die Tafel"), which also gives article questions. In other \
+lessons, "word" is a key term and "meaning" a short definition of it.
 - Use an empty string for any text field you don't need (conditions, effects, an item's place when a \
 character gives it).
 
@@ -560,6 +632,10 @@ STORY_SCHEMA = _object({
         "pos": _POS,
         "color": _STR,
         "description": _STR,
+    })},
+    "vocabulary": {"type": "array", "items": _object({
+        "word": _STR,
+        "meaning": _STR,
     })},
 })
 
@@ -651,6 +727,11 @@ def _ask(client, model, effort, messages):
 # Command line --------------------------------------------------------------
 
 def report(story, found, steps, log=print):
+    notes = word_notes(story)
+    if notes:
+        log(f"{len(notes)} note(s) on the word list:")
+        for note in notes:
+            log(f"  - {note}")
     if found:
         log(f"{len(found)} problem(s):")
         for problem in found:

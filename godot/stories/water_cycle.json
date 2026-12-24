@@ -677,5 +677,39 @@
 			"color": "#f2c14e",
 			"description": "Evaporation: the sun warms water, and it rises into the air as invisible vapour.\nCondensation: high up, the vapour cools into tiny droplets that make clouds.\nPrecipitation: when the droplets get heavy, they fall as rain or snow."
 		}
+	],
+	"vocabulary": [
+		{
+			"word": "water cycle",
+			"meaning": "the journey water takes, again and again, between the ground and the sky"
+		},
+		{
+			"word": "evaporation",
+			"meaning": "the sun warms water and it rises into the air as vapour"
+		},
+		{
+			"word": "vapour",
+			"meaning": "water as an invisible gas in the air"
+		},
+		{
+			"word": "condensation",
+			"meaning": "vapour cools down and turns into tiny droplets"
+		},
+		{
+			"word": "droplets",
+			"meaning": "very small drops of water; many of them make a cloud"
+		},
+		{
+			"word": "clouds",
+			"meaning": "many tiny droplets of water floating high in the sky"
+		},
+		{
+			"word": "precipitation",
+			"meaning": "water falling from the clouds as rain or snow"
+		},
+		{
+			"word": "well",
+			"meaning": "a deep hole in the ground where people get water"
+		}
 	]
 }

@@ -12,6 +12,11 @@ const CameraRig = preload("res://scripts/camera_rig.gd")
 const DialogueBox = preload("res://scripts/dialogue_box.gd")
 const TouchStick = preload("res://scripts/touch_stick.gd")
 const JumpButton = preload("res://scripts/jump_button.gd")
+const Vocabulary = preload("res://scripts/vocabulary.gd")
+const QuizPanel = preload("res://scripts/quiz_panel.gd")
+const NotebookPanel = preload("res://scripts/notebook_panel.gd")
+## Questions in a word quiz.
+const QUIZ_LENGTH := 6
 ## Prop kinds students can't stand in; a jump into them puts the student back.
 const WATER := ["river", "pond", "fountain"]
 
@@ -44,6 +49,19 @@ var dialogue
 var overlay: Control
 var card_box: VBoxContainer
 var fade: ColorRect
+## Where the word notebook is kept; tests point it somewhere else.
+static var notebook_path: String = Vocabulary.Notebook.PATH
+var notebook
+## Indices of the story's vocabulary met so far, in the order they were met.
+var met: Array[int] = []
+var words_button: Button
+## Covers the game while the notebook or a quiz is open.
+var sheet: ColorRect
+var notebook_panel
+var quiz_panel
+## The word list the open quiz asks about.
+var _quiz_vocabulary: Array = []
+var _rng := RandomNumberGenerator.new()
 
 
 func setup(s: Dictionary, exit_button_text := "Exit") -> void:
@@ -52,6 +70,7 @@ func setup(s: Dictionary, exit_button_text := "Exit") -> void:
 
 
 func _ready() -> void:
+	notebook = Vocabulary.Notebook.new(notebook_path)
 	player = Player.new()
 	add_child(player)
 	rig = CameraRig.new()
@@ -69,6 +88,8 @@ func _ready() -> void:
 
 func _start() -> void:
 	state = StoryState.new(story)
+	met = []
+	_update_words_button()
 	_refresh_backpack()
 	_enter_place()
 	var intro: String = story["intro"] if story["intro"] != "" else "Explore, talk to people and see where the story takes you."
@@ -131,6 +152,16 @@ func _input(event: InputEvent) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+	if sheet.visible:
+		# The quiz takes its own keys first; here only closing is left.
+		if event.is_action_pressed("ui_cancel") or (notebook_panel.visible and event.is_action_pressed("notebook")):
+			_close_sheet()
+			get_viewport().set_input_as_handled()
+		return
+	if event.is_action_pressed("notebook") and not busy:
+		get_viewport().set_input_as_handled()
+		_open_notebook()
+		return
 	if event.is_action_pressed("ui_cancel"):
 		if not speaking.is_empty():
 			_end_talk()
@@ -196,6 +227,10 @@ func _say(index: int) -> void:
 	var options: Array = state.choices(speaking, index)
 	if options.is_empty():
 		options = [{"index": -1, "text": "Goodbye."}]
+	var said: String = speaking["lines"][index]["text"]
+	for option in options:
+		said += "\n" + option["text"]
+	_meet(said)
 	dialogue.show_line(speaking["name"], Color(speaking["color"]), speaking["lines"][index]["text"], options)
 
 
@@ -243,6 +278,7 @@ func _pick_up(entry: Dictionary) -> void:
 	focus = {}
 	_update_prompt()
 	var item: Dictionary = state.item(entry["id"])
+	_meet(item["name"] + "\n" + item["description"])
 	if item["description"] != "":
 		_show_card("You found: %s" % item["name"], item["description"], [["OK", _close_card]])
 
@@ -295,12 +331,103 @@ func _report_inventory(before: Array) -> void:
 func _show_ending() -> void:
 	busy = true
 	player.frozen = true
-	_show_card("The end", state.ending, [["Play again", _restart], [exit_text, func(): exited.emit()]])
+	var buttons := [["Play again", _restart], [exit_text, func(): exited.emit()]]
+	if _quiz_ready(story["vocabulary"]):
+		buttons.push_front(["Word quiz", func(): _start_quiz(story["vocabulary"])])
+	_show_card("The end", state.ending, buttons)
 
 
 func _restart() -> void:
 	_close_card()
 	_start()
+
+
+# Words -----------------------------------------------------------------------
+
+## Notes the story's words that appear in `text`, which the student just read.
+func _meet(text: String) -> void:
+	var vocabulary: Array = story["vocabulary"]
+	var new_words: Array[String] = []
+	for i in Vocabulary.found_in(text, vocabulary):
+		if met.has(i):
+			continue
+		met.append(i)
+		notebook.add(vocabulary[i]["word"], vocabulary[i]["meaning"], story["title"])
+		new_words.append(vocabulary[i]["word"])
+	if new_words.is_empty():
+		return
+	notebook.save()
+	_update_words_button()
+	if new_words.size() == 1:
+		_toast("New word in your notebook: %s" % new_words[0])
+	else:
+		_toast("%d new words in your notebook" % new_words.size())
+
+
+func _update_words_button() -> void:
+	if words_button == null:
+		return
+	words_button.visible = not story["vocabulary"].is_empty() or not notebook.entries.is_empty()
+	words_button.text = "Words  %d" % met.size()
+
+
+func _open_notebook() -> void:
+	var here := []
+	for i in met:
+		var entry: Dictionary = story["vocabulary"][i]
+		var kept: int = notebook.find(entry["word"], story["title"])
+		here.append(notebook.entries[kept] if kept >= 0 else entry)
+	var others := []
+	for title in notebook.stories():
+		if title != story["title"]:
+			others.append({"story": title, "words": notebook.in_story(title)})
+	notebook_panel.show_words(here, others, _quiz_ready(notebook.as_vocabulary()))
+	_open_sheet(notebook_panel)
+
+
+## Whether a list has enough words for a quiz (a question needs a wrong answer).
+func _quiz_ready(vocabulary: Array) -> bool:
+	return vocabulary.filter(func(e): return e["word"] != "" and e["meaning"] != "").size() >= 2
+
+
+## A quiz over `vocabulary`; with `only`, over those entries (indices).
+func _start_quiz(vocabulary: Array, only: Array = [], title := "Word quiz") -> void:
+	var questions := Vocabulary.make_quiz(vocabulary, QUIZ_LENGTH, _rng, only)
+	if questions.is_empty():
+		return
+	_quiz_vocabulary = vocabulary
+	overlay.visible = false
+	quiz_panel.start(questions, title)
+	_open_sheet(quiz_panel)
+
+
+func _on_quiz_answer(entry: int, correct: bool) -> void:
+	var word: Dictionary = _quiz_vocabulary[entry]
+	var title: String = word.get("story", story["title"])
+	notebook.add(word["word"], word["meaning"], title)
+	notebook.record(word["word"], title, correct)
+	notebook.save()
+
+
+func _open_sheet(panel: Control) -> void:
+	busy = true
+	player.frozen = true
+	prompt.visible = false
+	notebook_panel.visible = panel == notebook_panel
+	quiz_panel.visible = panel == quiz_panel
+	sheet.visible = true
+
+
+## Closes the notebook or quiz: back to the ending if the story is over.
+func _close_sheet() -> void:
+	sheet.visible = false
+	if state.ending != "":
+		_show_ending()
+		return
+	busy = false
+	player.frozen = false
+	_update_words_button()
+	_update_prompt()
 
 
 # HUD -------------------------------------------------------------------------
@@ -349,6 +476,19 @@ func _build_hud() -> void:
 	goal_box.add_child(backpack)
 
 	top.add_child(_spacer(true, false))
+	words_button = Button.new()
+	words_button.focus_mode = Control.FOCUS_NONE
+	words_button.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
+	words_button.tooltip_text = "Your word notebook (V)"
+	words_button.pressed.connect(func():
+		if not busy:
+			_open_notebook()
+	)
+	top.add_child(words_button)
+	var gap := Control.new()
+	gap.custom_minimum_size.x = 10
+	_ignore(gap)
+	top.add_child(gap)
 	exit_button = Button.new()
 	exit_button.text = exit_text
 	exit_button.focus_mode = Control.FOCUS_NONE
@@ -416,6 +556,24 @@ func _build_hud() -> void:
 	card_box.add_theme_constant_override("separation", 16)
 	card.add_child(card_box)
 
+	sheet = ColorRect.new()
+	sheet.color = Color(0.1, 0.08, 0.05, 0.45)
+	sheet.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	sheet.visible = false
+	layer.add_child(sheet)
+	var sheet_center := CenterContainer.new()
+	sheet_center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	sheet.add_child(sheet_center)
+	notebook_panel = NotebookPanel.new()
+	notebook_panel.closed.connect(_close_sheet)
+	notebook_panel.practise.connect(func(): _start_quiz(notebook.as_vocabulary(), [], "Practise your words"))
+	sheet_center.add_child(notebook_panel)
+	quiz_panel = QuizPanel.new()
+	quiz_panel.answered.connect(_on_quiz_answer)
+	quiz_panel.done.connect(_close_sheet)
+	quiz_panel.practise.connect(func(entries: Array): _start_quiz(_quiz_vocabulary, entries, "Practise again"))
+	sheet_center.add_child(quiz_panel)
+
 	fade = ColorRect.new()
 	fade.color = Color(0, 0, 0, 0)
 	fade.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -480,6 +638,9 @@ func _use_touch() -> void:
 	prompt.add_theme_font_size_override("font_size", 26)
 	exit_button.custom_minimum_size = Vector2(120, 60)
 	dialogue.touch = true
+	notebook_panel.touch = true
+	quiz_panel.touch = true
+	words_button.custom_minimum_size = Vector2(120, 60)
 	stick.visible = not busy
 	jump_button.visible = stick.visible
 	_update_prompt()

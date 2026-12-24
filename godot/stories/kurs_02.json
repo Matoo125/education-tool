@@ -1136,5 +1136,63 @@
 			"color": "#4bacc6",
 			"description": "Nachbarschaftsessen – Mühlenstraße 8\nWohnung 1: Frau Winter – 1 Person\nWohnung 2: ??? (der neue Nachbar) – 1 Person\nNebenan, Haus Nr. 10: Familie Hoffmann – 4 Personen\nWohnung 4: Familie Krüger – 3 Personen\nWohnung 5: deine Familie – 3 Personen\n\ndie Person = osoba, Personen = osoby. Kolik je to dohromady?"
 		}
+	],
+	"vocabulary": [
+		{
+			"word": "der Reis",
+			"meaning": "rýže"
+		},
+		{
+			"word": "das Gemüse",
+			"meaning": "zelenina"
+		},
+		{
+			"word": "das Brötchen",
+			"meaning": "houska"
+		},
+		{
+			"word": "der Tee",
+			"meaning": "čaj"
+		},
+		{
+			"word": "der Saft",
+			"meaning": "džus"
+		},
+		{
+			"word": "das Wasser",
+			"meaning": "voda"
+		},
+		{
+			"word": "die Tasse",
+			"meaning": "šálek"
+		},
+		{
+			"word": "das Glas",
+			"meaning": "sklenice"
+		},
+		{
+			"word": "die Flasche",
+			"meaning": "láhev"
+		},
+		{
+			"word": "trinken",
+			"meaning": "pít"
+		},
+		{
+			"word": "der Vorname",
+			"meaning": "křestní jméno"
+		},
+		{
+			"word": "der Familienname",
+			"meaning": "příjmení"
+		},
+		{
+			"word": "die Wohnung",
+			"meaning": "byt"
+		},
+		{
+			"word": "wie viele?",
+			"meaning": "kolik?"
+		}
 	]
 }

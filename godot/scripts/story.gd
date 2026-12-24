@@ -77,6 +77,7 @@ static func normalized(story: Dictionary) -> Dictionary:
 		fill_character(character)
 	for item in s["items"]:
 		fill_item(item)
+	s["vocabulary"] = vocabulary(s.get("vocabulary"))
 	_text(s, "start_place")
 	if find(s, "places", s["start_place"]).is_empty() and not s["places"].is_empty():
 		s["start_place"] = s["places"][0]["id"]
@@ -345,6 +346,18 @@ static func save_file(story: Dictionary, path: String) -> String:
 static func _text(d: Dictionary, key: String, fallback := "") -> void:
 	var value = d.get(key)
 	d[key] = fallback if value == null else str(value)
+
+
+## The word list as [{word, meaning}], without entries that have no word.
+static func vocabulary(value) -> Array:
+	var out := []
+	for entry in _list(value):
+		var word = entry.get("word")
+		var meaning = entry.get("meaning")
+		word = "" if word == null else str(word).strip_edges()
+		if word != "":
+			out.append({"word": word, "meaning": "" if meaning == null else str(meaning).strip_edges()})
+	return out
 
 
 ## Colours stay as written when they're valid; anything else (missing, empty,
