@@ -212,7 +212,8 @@ def compose(song: dict, with_drums: bool) -> np.ndarray:
     beats = reverb(drums, 0.08, rng)
     mix = (keys + low) * duck[:, None] + beats if with_drums else keys + low
     mix = tape_wobble(np.tanh(1.3 * mix), n / RATE)
-    mix = band(mix, 30, 8500) + 0.12 * crackle(n, rng)
+    # Without drums to cover it, the crackle stands out more, so there's less.
+    mix = band(mix, 30, 8500) + (0.12 if with_drums else 0.04) * crackle(n, rng)
     mix *= 10 ** (-17 / 20) / np.sqrt((mix ** 2).mean())
     peak = np.abs(mix).max()
     return mix * min(1, 0.8 / peak)
