@@ -1,0 +1,1427 @@
+{
+	"title": "Kurs 1: Was ist das?",
+	"intro": "Tvoje rodina se na rok přestěhovala z Česka do Lindenbergu, malého města v Německu. Dnes odpoledne začíná v městské knihovně kurz němčiny pro děti u pana Schulze. Stojíš na náměstí před knihovnou a trochu se těšíš a trochu bojíš.",
+	"goal": "Najdi kurz němčiny v knihovně, představ se a pomoz panu Schulzovi sehnat všechno, co na hodinu potřebuje.",
+	"start_place": "marktplatz",
+	"start_pos": [
+		0,
+		11
+	],
+	"places": [
+		{
+			"id": "marktplatz",
+			"name": "Náměstí (der Marktplatz)",
+			"size": 34,
+			"weather": "cloudy",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-10,
+						-13
+					],
+					"color": "#e7d3b0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-6,
+						-13
+					],
+					"color": "#c9a27e"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-2,
+						-13
+					],
+					"color": "#c9a27e"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						2,
+						-13
+					],
+					"color": "#c9a27e"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						6,
+						-13
+					],
+					"color": "#c9a27e"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						10,
+						-13
+					],
+					"color": "#e7d3b0"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-2,
+						-10.2
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						2,
+						-10.2
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-4,
+						-9
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						4,
+						-9
+					]
+				},
+				{
+					"kind": "fountain",
+					"pos": [
+						0,
+						-1
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						7,
+						2
+					],
+					"rot": -90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-7,
+						2
+					],
+					"rot": 90
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-3,
+						7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						3,
+						7
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-9,
+						2
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						9.5,
+						-1
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-14,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						14,
+						14
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-15.5,
+						-14
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						15.5,
+						-14
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-12,
+						9
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						12.5,
+						10
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-6,
+						15.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						6,
+						15.5
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						-10.4
+					],
+					"rot": 0,
+					"to": "halle",
+					"label": "Bibliothek"
+				}
+			]
+		},
+		{
+			"id": "halle",
+			"name": "Knihovna (die Bibliothek)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-5.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-3,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						3,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						5.5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						-3.5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						3.5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						-4.5
+					],
+					"rot": -90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						4.5
+					],
+					"rot": -90
+				},
+				{
+					"kind": "table",
+					"pos": [
+						0,
+						-5.8
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0,
+						-6.6
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-3.5,
+						2.5
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-4.5,
+						2.5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-2.5,
+						2.5
+					],
+					"rot": -90
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3.2,
+						3.5
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3.2,
+						2.7
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3.2,
+						4.3
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-6.9,
+						0
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						6.9,
+						-2
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						1.5,
+						-6.9
+					],
+					"color": "#ba8b50"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "marktplatz",
+					"label": "Marktplatz"
+				},
+				{
+					"pos": [
+						7.6,
+						0
+					],
+					"rot": -90,
+					"to": "kursraum",
+					"label": "Kursraum"
+				}
+			]
+		},
+		{
+			"id": "kursraum",
+			"name": "Učebna (der Kursraum)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "blackboard",
+					"pos": [
+						0,
+						-7.7
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-4.5,
+						-5.6
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-4.5,
+						-6.45
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-5,
+						-1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-5,
+						-0.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-3.6,
+						-1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.6,
+						-0.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						0.4,
+						-1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0.4,
+						-0.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						1.8,
+						-1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1.8,
+						-0.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-5,
+						1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-5,
+						2.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-3.6,
+						1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.6,
+						2.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						0.4,
+						1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0.4,
+						2.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						1.8,
+						1.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1.8,
+						2.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-5,
+						4.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-5,
+						5.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						-3.6,
+						4.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.6,
+						5.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						0.4,
+						4.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0.4,
+						5.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						1.8,
+						4.5
+					],
+					"rot": 180
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						1.8,
+						5.1
+					],
+					"rot": 180
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						3
+					],
+					"rot": -90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						-1
+					],
+					"rot": -90
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						6.8,
+						7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						6.9,
+						-4.5
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-7.6,
+						4
+					],
+					"rot": 90,
+					"to": "halle",
+					"label": "Bibliothek"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "marktplatz",
+			"pos": [
+				-4,
+				3
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Herr Schulz braucht eine Karte und ein Wörterbuch? Hmm, ich habe keine Karte und kein Wörterbuch. (Nemám mapu ani slovník.) Frag Frau Brandt in der Bibliothek! (Zeptej se paní Brandtové v knihovně!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Lena!",
+							"next": -1
+						}
+					],
+					"requires": "need_things"
+				},
+				{
+					"text": "Der Deutschkurs beginnt gleich! (Kurz němčiny hned začne!) Und vergiss das Vokabelheft nicht! (A nezapomeň na slovníček!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wo ist die Bibliothek? (Kde je knihovna?)",
+							"next": 2
+						},
+						{
+							"text": "Bis später, Lena!",
+							"next": -1
+						}
+					],
+					"requires": "met_lena"
+				},
+				{
+					"text": "Die Bibliothek ist dort, das große Haus! (Knihovna je tamhle, ten velký dům!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Hallo! Ich heiße Lena. Und das ist Paul, mein Bruder. Wie heißt du? (Jak se jmenuješ?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Du heißt Lena.",
+							"next": 4
+						},
+						{
+							"text": "Hallo, Lena! Ich heiße …",
+							"next": 5
+						},
+						{
+							"text": "Ich heiße Paul.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Hihi, nein! Na otázku „Wie heißt du?“ řekni své jméno: „Ich heiße …“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Freut mich! (Těší mě!) Du bist neu in Lindenberg, oder? Heute beginnt der Deutschkurs für Kinder in der Bibliothek, bei Herrn Schulz. (Dnes začíná kurz němčiny pro děti v knihovně, u pana Schulze.) Und schau: Dort bei der Lampe liegt ein Vokabelheft für den Kurs! (Tamhle u lampy leží slovníček pro kurz!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Lena! Ich lerne Deutsch! (Učím se německy!)",
+							"next": -1,
+							"sets": "met_lena"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "paul",
+			"name": "Paul",
+			"place": "marktplatz",
+			"pos": [
+				-1.6,
+				5
+			],
+			"color": "#f29e4c",
+			"lines": [
+				{
+					"text": "Lampe, Lampe! Das ist eine Lampe! Hihi!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, Paul! Tschüss!",
+							"next": -1
+						}
+					],
+					"requires": "paul_done"
+				},
+				{
+					"text": "Hallo! Ich bin Paul. Ich bin sechs! Was ist das? (Co je to?) *Paul ukazuje na pouliční lampu.*",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Das ist ein Lampe.",
+							"next": 2
+						},
+						{
+							"text": "Das ist eine Lampe.",
+							"next": 3
+						},
+						{
+							"text": "Das ist der Lampe.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Nein, nein! Lena sagt: die Lampe. Takže: eine Lampe! (die → eine)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Ja! Eine Lampe! Super! *Paul se směje a tleská.*",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Paul!",
+							"next": -1,
+							"sets": "paul_done"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "winter",
+			"name": "Frau Winter",
+			"place": "marktplatz",
+			"pos": [
+				5,
+				2.5
+			],
+			"color": "#8e7cc3",
+			"lines": [
+				{
+					"text": "Viel Spaß im Deutschkurs! (Ať tě kurz baví!) Und grüß Herrn Schulz von mir! (A pozdravuj ode mě pana Schulze!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Frau Winter! Auf Wiedersehen!",
+							"next": -1
+						}
+					],
+					"requires": "karte"
+				},
+				{
+					"text": "Ah, hallo! Du bist das Kind von nebenan, aus Tschechien! (Ty jsi to dítě od vedle, z Česka!) Brauchst du etwas? (Potřebuješ něco?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Hallo, Frau Winter! Hast du eine Karte?",
+							"next": 2
+						},
+						{
+							"text": "Guten Tag, Frau Winter! Haben Sie ein Karte?",
+							"next": 3
+						},
+						{
+							"text": "Guten Tag, Frau Winter! Haben Sie eine Karte?",
+							"next": 4
+						}
+					],
+					"requires": "asked_brandt"
+				},
+				{
+					"text": "Hihi! „Du“ sage ich zu Kindern. (Já říkám „du“ dětem.) Dospělým se vyká: „Haben Sie …?“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "„Ein Karte“? Hmm, fast! Pozor: die Karte, takže eine Karte. Podívej se do slovníčku.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Ja, ich habe eine Karte! Ich wandere gern. (Ráda chodím na výlety.) Hier, bitte: eine Karte von Deutschland. Lindenberg ist hier, und Tschechien ist dort, rechts. (Lindenberg je tady a Česko je tamhle, vpravo.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Vielen Dank, Frau Winter!",
+							"next": -1,
+							"gives": "karte"
+						}
+					]
+				},
+				{
+					"text": "Guten Tag! Ich bin Frau Winter, eure Nachbarin. (Jsem paní Winterová, vaše sousedka.) Ich sitze gern hier und lese. (Ráda tu sedím a čtu.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Guten Tag, Frau Winter!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "brandt",
+			"name": "Frau Brandt",
+			"place": "halle",
+			"pos": [
+				0,
+				-4
+			],
+			"color": "#6b8e5a",
+			"lines": [
+				{
+					"text": "Du hast eine Karte und ein Wörterbuch. Super! Herr Schulz wartet im Kursraum. (Pan Schulz čeká v učebně.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Frau Brandt!",
+							"next": -1
+						}
+					],
+					"requires": "karte"
+				},
+				{
+					"text": "Frau Winter hat eine Karte. Sie sitzt draußen auf der Bank. (Paní Winterová má mapu. Sedí venku na lavičce.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke schön!",
+							"next": -1
+						}
+					],
+					"requires": "asked_brandt"
+				},
+				{
+					"text": "Hallo! Brauchst du etwas? (Potřebuješ něco?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Hallo! Hast du eine Karte?",
+							"next": 3
+						},
+						{
+							"text": "Guten Tag! Haben Sie eine Karte?",
+							"next": 4
+						}
+					],
+					"requires": "need_things"
+				},
+				{
+					"text": "Oh, „du“? Zu Erwachsenen sagt man „Sie“. (Dospělým se říká „Sie“.) Zeptej se: „Haben Sie …?“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Eine Karte? Nein, ich habe keine Karte. Aber ich habe ein Wörterbuch. Brauchst du ein Wörterbuch?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke für die Karte!",
+							"next": 5
+						},
+						{
+							"text": "Ja, ich brauche ein Wörterbuch. Danke!",
+							"next": 6
+						},
+						{
+							"text": "Ja, ich brauche eine Karte. Danke!",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Hmm, poslouchej pozorně: „keine Karte“ = žádná mapa. Mapu nemám, ale mám slovník (das Wörterbuch). A ten pan Schulz taky potřebuje, ne?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Bitte schön, ein Wörterbuch! (Tady máš slovník.) Und eine Karte hat Frau Winter. Sie sitzt draußen auf der Bank. (A mapu má paní Winterová. Sedí venku na lavičce.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke schön, Frau Brandt!",
+							"next": -1,
+							"gives": "woerterbuch",
+							"sets": "asked_brandt"
+						}
+					]
+				},
+				{
+					"text": "Guten Tag! Ich bin Frau Brandt. Das ist die Bibliothek. (Tohle je knihovna.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wo ist der Deutschkurs, bitte? (Kde je kurz němčiny, prosím?)",
+							"next": 8
+						},
+						{
+							"text": "Guten Tag!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Der Deutschkurs ist dort rechts, im Kursraum. (Kurz němčiny je tamhle vpravo, v učebně.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke schön!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "schulz",
+			"name": "Herr Schulz",
+			"place": "kursraum",
+			"pos": [
+				2.6,
+				-5.2
+			],
+			"color": "#c0504d",
+			"lines": [
+				{
+					"text": "So, wir beginnen! Was ist das? *Pan Schulz ukazuje na tabuli.*",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Das ist ein Tafel.",
+							"next": 1
+						},
+						{
+							"text": "Das ist ein Tisch.",
+							"next": 2
+						},
+						{
+							"text": "Das ist eine Tafel.",
+							"next": 3
+						}
+					],
+					"requires": "lesson_started"
+				},
+				{
+					"text": "Fast! Ale: die Tafel, takže eine Tafel. (die → eine)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0
+						}
+					]
+				},
+				{
+					"text": "Nein, das ist kein Tisch! (To není stůl!) Tohle je velká zelená deska, na kterou se píše křídou.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0
+						}
+					]
+				},
+				{
+					"text": "Richtig! Das ist eine Tafel. Und was ist das? *Ťuká na svůj stůl.*",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Das ist ein Tisch.",
+							"next": 6
+						},
+						{
+							"text": "Das ist eine Tisch.",
+							"next": 4
+						},
+						{
+							"text": "Das ist eine Lampe.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Fast! Ale: der Tisch, takže ein Tisch. (der → ein)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Nein, das ist keine Lampe! (To není lampa!) Na tomhle se píše a sedí se u toho.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Sehr gut! Und jetzt eine Frage für dich: Hast du ein Heft? (Máš sešit?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Nein, ich habe keine Heft.",
+							"next": 7
+						},
+						{
+							"text": "Nein, ich habe kein Heft.",
+							"next": 8
+						},
+						{
+							"text": "Nein, das ist ein Heft.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Nicht ganz. Řekni „ne, nemám“: Nein, ich habe kein … – a das Heft, takže kein Heft. (das → kein, die → keine)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Kein Problem! Hier ist ein Heft für dich. Hör gut zu und schreib: die Frage, die Antwort. (Poslouchej dobře a piš: otázka, odpověď.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Herr Schulz! Ich schreibe! (Píšu!)",
+							"next": -1,
+							"ending": "Pan Schulz pověsí mapu Německa na tabuli a Sofia ukáže, kde je Itálie. Ty ukážeš Česko a Lindenberg. Pak všichni hledají nová slova ve slovníku a píšou je do sešitů. „Das ist eine Frage, das ist eine Antwort!“ směje se Sofia. Dnes umíš říct, jak se jmenuješ a odkud jsi, slušně se zeptat dospělého „Haben Sie …?“, rozumět odpovědi „Nein, ich habe keine …“ a pojmenovat věci ve třídě se správným ein nebo eine. Bis nächste Woche! (Na shledanou příští týden!)"
+						}
+					]
+				},
+				{
+					"text": "Oh, du bist wieder da! (Jsi zpátky!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Brauchen Sie eine Karte, Herr Schulz? Hier, bitte!",
+							"next": 10,
+							"takes": "karte"
+						}
+					],
+					"requires": "karte"
+				},
+				{
+					"text": "Eine Karte von Deutschland! Wunderbar, danke! (Báječné, díky!) Und hast du auch ein Wörterbuch?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, hier ist das Wörterbuch.",
+							"next": 0,
+							"takes": "woerterbuch",
+							"sets": "lesson_started"
+						}
+					]
+				},
+				{
+					"text": "Ich brauche eine Karte und ein Wörterbuch. Frag Frau Brandt in der Bibliothek! (Zeptej se paní Brandtové v knihovně!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wo ist Frau Brandt? (Kde je paní Brandtová?)",
+							"next": 12
+						},
+						{
+							"text": "Okay, ich frage! (Zeptám se!)",
+							"next": -1
+						}
+					],
+					"requires": "need_things"
+				},
+				{
+					"text": "In der Halle, dort! (V hale, tamhle!) Sie ist die Bibliothekarin. (Je to knihovnice.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Guten Tag! Ich bin Herr Schulz, der Lehrer. Du bist neu, oder? Wie heißt du? (Jak se jmenuješ?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Guten Tag, Herr Schulz! Ich heiße …",
+							"next": 14
+						},
+						{
+							"text": "Ich heiße Herr Schulz.",
+							"next": 15
+						}
+					]
+				},
+				{
+					"text": "Freut mich! Und was lernst du hier? (A co se tu učíš?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich lerne Tschechien.",
+							"next": 16
+						},
+						{
+							"text": "Ich lerne Deutsch.",
+							"next": 17
+						},
+						{
+							"text": "Ich heiße Deutsch.",
+							"next": 16
+						}
+					]
+				},
+				{
+					"text": "Nein, nein, Herr Schulz bin ich! (Pan Schulz jsem já!) Řekni své jméno: „Ich heiße …“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 13
+						}
+					]
+				},
+				{
+					"text": "Hm, nicht ganz. „Učím se němčinu“ se řekne: „Ich lerne Deutsch.“",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 14
+						}
+					]
+				},
+				{
+					"text": "Super! Aber oh nein: Für die Stunde brauche ich eine Karte und ein Wörterbuch. Ich habe keine Karte und kein Wörterbuch! (Na hodinu potřebuju mapu a slovník. Nemám mapu ani slovník!) Bitte frag Frau Brandt, die Bibliothekarin. (Zeptej se prosím paní Brandtové, knihovnice.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, ich frage Frau Brandt!",
+							"next": -1,
+							"sets": "need_things"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "sofia",
+			"name": "Sofia",
+			"place": "kursraum",
+			"pos": [
+				-1.6,
+				-3.4
+			],
+			"color": "#4bacc6",
+			"lines": [
+				{
+					"text": "Psst! Herr Schulz fragt dich! (Pan Schulz se tě ptá!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay!",
+							"next": -1
+						}
+					],
+					"requires": "lesson_started"
+				},
+				{
+					"text": "Wir lernen zusammen Deutsch. Das ist super! (Učíme se spolu němčinu. To je super!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja!",
+							"next": -1
+						}
+					],
+					"requires": "sofia_done"
+				},
+				{
+					"text": "Hallo! Ich heiße Sofia. Ich komme aus Italien. (Jsem z Itálie.) Und du? Woher kommst du? (Odkud jsi?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich heiße aus Tschechien.",
+							"next": 3
+						},
+						{
+							"text": "Ich komme aus Tschechien.",
+							"next": 4
+						},
+						{
+							"text": "Ich komme aus Sofia.",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Hm? Odkud jsi, řekneš: „Ich komme aus …“ – a Česko je německy Tschechien.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Aus Tschechien! Cool! Ich bin auch neu hier. (Taky jsem tu nová.) Wir lernen zusammen Deutsch!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja, super!",
+							"next": -1,
+							"sets": "sofia_done"
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "vokabelheft",
+			"name": "Vokabelheft: Lektion 1",
+			"place": "marktplatz",
+			"pos": [
+				-5.5,
+				8.5
+			],
+			"color": "#f2c14e",
+			"description": "VE TŘÍDĚ (im Kursraum):\nder Tisch = stůl, der Lehrer = učitel\ndie Tafel = tabule, die Lampe = lampa, die Karte = mapa, die Frage = otázka, die Antwort = odpověď\ndas Fenster = okno, das Heft = sešit, das Buch = kniha, das Lineal = pravítko, das Vokabelheft = sešit na slovíčka, das Wörterbuch = slovník\nSLOVESA: haben = mít (ich habe, du hast, Sie haben), brauchen = potřebovat, kommen = přijít / pocházet, heißen = jmenovat se, lernen = učit se, schreiben = psát, hören = slyšet, poslouchat\nČLENY: der Tisch → ein Tisch, die Tafel → eine Tafel, das Heft → ein Heft.\nWas ist das? = Co je to?  Das ist ein Buch. / Das ist eine Lampe.\nZÁPOR: kein / keine. Das ist kein Tisch. Ich habe kein Heft. Ich habe keine Karte. (die → keine, der/das → kein)\nVĚTY: Ich heiße … = Jmenuji se …  Ich komme aus Tschechien. = Jsem z Česka.  Wo ist …? = Kde je …?\nHaben Sie eine Karte? = Máte mapu?  Ja, ich habe eine Karte. / Nein, ich habe keine Karte.\nBrauchen Sie ein Wörterbuch? = Potřebujete slovník?\nTIP: Dětem tykáme (du): Hast du …? Dospělým vykáme (Sie): Haben Sie …? A všechna podstatná jména píšeme s velkým písmenem."
+		},
+		{
+			"id": "woerterbuch",
+			"name": "Wörterbuch (slovník)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#4f81bd",
+			"description": "Velký slovník z knihovny: Deutsch – Tschechisch. das Wörterbuch = slovník. Herr Schulz ho potřebuje na hodinu."
+		},
+		{
+			"id": "karte",
+			"name": "Karte von Deutschland (mapa)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#9bbb59",
+			"description": "Mapa Německa od paní Winterové. die Karte = mapa. Je na ní Lindenberg a vpravo (na východě) sousední Česko – Tschechien."
+		}
+	]
+}

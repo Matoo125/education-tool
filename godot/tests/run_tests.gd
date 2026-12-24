@@ -112,6 +112,15 @@ func test_normalized_fills_defaults() -> void:
 			"characters": [{"id": "x", "lines": [{"text": "hi", "choices": [{"text": "bye", "next": 3.0}]}, {}]}]})
 	check(story["start_place"] == "a", "start place defaults to the first place")
 	check(story["places"][0]["props"][0]["kind"] == "crate", "unknown prop kinds become crates")
+	var colours := StoryData.normalized({"places": [{"id": "a", "sky": "", "props": [
+			{"kind": "tree", "color": ""}, {"kind": "tree", "color": "#123456"}, {"kind": "tree", "color": "greenish"}]}],
+			"items": [{"id": "i", "color": ""}]})
+	var props: Array = colours["places"][0]["props"]
+	check(props[0]["color"] == StoryData.PROP_COLORS["tree"], "an empty colour becomes the default")
+	check(props[1]["color"] == "#123456", "a valid colour stays")
+	check(props[2]["color"] == StoryData.PROP_COLORS["tree"], "an invalid colour becomes the default")
+	check(colours["items"][0]["color"] == "#f2c14e", "an item with an empty colour gets the default")
+	check(colours["places"][0]["sky"] == "#8ec5ff", "a missing sky colour gets the default")
 	var lines: Array = story["characters"][0]["lines"]
 	check(lines[0]["opens"] and not lines[1]["opens"], "only the first line opens by default")
 	check(typeof(lines[0]["choices"][0]["next"]) == TYPE_INT, "next becomes an int")

@@ -1,0 +1,1140 @@
+{
+	"title": "Kurs 2: Das Nachbarschaftsessen",
+	"intro": "Bydlíš s rodinou v Lindenbergu, v domě Mühlenstraße 8. Dnes mají všichni sousedé společný oběd na dvoře – das Nachbarschaftsessen! Paní Winterová z bytu číslo 1 vaří a potřebuje pomoc.",
+	"goal": "Pomoz paní Winterové: zjisti, co si sousedé dají k pití, pomoz se jmenovkami a spočítej housky.",
+	"start_place": "hof",
+	"start_pos": [
+		0,
+		12
+	],
+	"places": [
+		{
+			"id": "hof",
+			"name": "Dvůr domu (der Hof)",
+			"indoor": false,
+			"size": 34,
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-8,
+						-13
+					],
+					"color": "#e8d8c0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-4,
+						-13
+					],
+					"color": "#e8d8c0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						0,
+						-13
+					],
+					"color": "#e8d8c0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						4,
+						-13
+					],
+					"color": "#e8d8c0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						8,
+						-13
+					],
+					"color": "#e8d8c0"
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-2,
+						-10.2
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						2,
+						-10.2
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-3.5,
+						-9
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						3.5,
+						-9
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-5,
+						2
+					],
+					"color": "#d9c7a3"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-5,
+						1.1
+					],
+					"rot": 0
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-5,
+						2.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-2.6,
+						2
+					],
+					"color": "#d9c7a3"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-2.6,
+						1.1
+					],
+					"rot": 0
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-2.6,
+						2.9
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						4.5,
+						2
+					],
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.2,
+						2.4
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.3,
+						1.2
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-10,
+						6
+					],
+					"rot": 90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						6.8,
+						9
+					],
+					"rot": -90
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-15,
+						4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						15,
+						4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-14,
+						14
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						14,
+						14
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						12,
+						10
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-12,
+						10
+					]
+				},
+				{
+					"kind": "cat",
+					"pos": [
+						10,
+						-3
+					],
+					"rot": -60,
+					"color": "#8a8a8a"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						-10.4
+					],
+					"rot": 0,
+					"to": "treppenhaus",
+					"label": "Haus Mühlenstraße 8"
+				}
+			]
+		},
+		{
+			"id": "treppenhaus",
+			"name": "Chodba domu (das Treppenhaus)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-4,
+						-7.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						4,
+						-7.2
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-0.6,
+						-6.9
+					],
+					"color": "#ba8b50"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						0.6,
+						-6.8
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						-7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-7
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						-4
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						7,
+						-4
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						6.5,
+						1
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						6.5,
+						2
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						6.5,
+						3
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-6.9,
+						4.5
+					],
+					"rot": 90
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "hof",
+					"label": "Hof"
+				},
+				{
+					"pos": [
+						-7.6,
+						0
+					],
+					"rot": 90,
+					"to": "kueche",
+					"label": "Wohnung 1 (Frau Winter)"
+				}
+			]
+		},
+		{
+			"id": "kueche",
+			"name": "Kuchyně paní Winterové (die Küche)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-5,
+						-7.2
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						0,
+						-7.2
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						4.5,
+						-6.8
+					],
+					"color": "#9bbb59"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						5.6,
+						-6.8
+					],
+					"color": "#c0504d"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						6.6,
+						-6.0
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-6.8,
+						-3.5
+					],
+					"rot": 90,
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-6.8,
+						-0.5
+					],
+					"rot": 90,
+					"color": "#b98a5a"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-2,
+						3.5
+					],
+					"color": "#d9c7a3"
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-2,
+						2.7
+					],
+					"rot": 0
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-2,
+						4.3
+					],
+					"rot": 180
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						-4
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						5
+					]
+				},
+				{
+					"kind": "cat",
+					"pos": [
+						3,
+						5
+					],
+					"rot": -120,
+					"color": "#f4f1ea"
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						7.6,
+						0
+					],
+					"rot": -90,
+					"to": "treppenhaus",
+					"label": "Treppenhaus"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "hof",
+			"pos": [
+				-3,
+				8.5
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Frau Winter wohnt in Wohnung 1. Geh ins Haus, die Tür ist im Treppenhaus links! (Jdi do domu, dveře jsou na chodbě vlevo!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Danke, Lena!",
+							"next": -1
+						}
+					],
+					"requires": "lena_done"
+				},
+				{
+					"text": "Hallo! Heute ist Nachbarschaftsessen! (Dnes je sousedský oběd!) Alle Nachbarn essen zusammen hier im Hof. Du wohnst hier im Haus, oder? Wo wohnst du?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich komme aus Tschechien.",
+							"next": 2
+						},
+						{
+							"text": "Ich wohne in Wohnung 5.",
+							"next": 3
+						},
+						{
+							"text": "Mein Name ist Wohnung 5.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Hm, ich frage: Wo wohnst du? „Wo?“ = Kde? Odpověz: „Ich wohne in …“ („Woher?“ = Odkud?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Super, wir sind Nachbarn! Wir wohnen nebenan, im gelben Haus. (Bydlíme hned vedle, ve žlutém domě.) Frau Winter aus Wohnung 1 kocht heute und braucht Hilfe. (Paní Winterová z bytu 1 dnes vaří a potřebuje pomoc.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich helfe gern! (Rád/a pomůžu!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Toll! Und schau, dort bei der Bank liegt ein Zettel. Ist das deine Wortliste vom Deutschkurs? (Tamhle u lavičky leží papír. Není to tvůj slovníček z kurzu němčiny?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ja! Danke, Lena!",
+							"next": -1,
+							"sets": "lena_done"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "frau_hoffmann",
+			"name": "Frau Hoffmann",
+			"place": "hof",
+			"pos": [
+				-3.8,
+				-1.3
+			],
+			"color": "#9bbb59",
+			"lines": [
+				{
+					"text": "Die Namensschilder sind fertig. Danke! (Jmenovky jsou hotové. Díky!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Was möchten Sie trinken, Frau Hoffmann?",
+							"next": 7,
+							"requires": "winter_task",
+							"unless": "hoffmann_drink"
+						},
+						{
+							"text": "Bis später!",
+							"next": -1
+						}
+					],
+					"requires": "name_sign_done"
+				},
+				{
+					"text": "Und? Wie heißt der neue Nachbar? Was schreibe ich auf das Namensschild? (Co mám napsat na jmenovku?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Vorname: Weber. Familienname: Otto.",
+							"next": 2
+						},
+						{
+							"text": "Vorname: Otto. Familienname: Weber.",
+							"next": 3
+						},
+						{
+							"text": "Vorname: Otto. Familienname: Wohnung 2.",
+							"next": 2
+						}
+					],
+					"requires": "weber_name"
+				},
+				{
+					"text": "Hm, nicht ganz. Er sagt: „Mein Name ist Otto Weber.“ V němčině je křestní jméno (der Vorname) první a příjmení (der Familienname) na konci.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Richtig! Otto Weber. Danke schön! (Díky moc!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Was möchten Sie trinken, Frau Hoffmann?",
+							"next": 7,
+							"requires": "winter_task",
+							"sets": "name_sign_done"
+						},
+						{
+							"text": "Bitte schön! (Rádo se stalo!)",
+							"next": -1,
+							"sets": "name_sign_done"
+						}
+					]
+				},
+				{
+					"text": "Der neue Nachbar sitzt dort auf der Bank. Frag ihn: „Wie ist Ihr Name?“ (Jak se jmenujete?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay!",
+							"next": -1
+						}
+					],
+					"requires": "hoffmann_asked"
+				},
+				{
+					"text": "Hallo! Schön, dass du hilfst! Ich schreibe Namensschilder. (Píšu jmenovky.) Schau: Lena Hoffmann. Der Vorname ist Lena, der Familienname ist Hoffmann.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Hallo, Frau Hoffmann!",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Aber der neue Nachbar dort auf der Bank – wie ist sein Name? Ich weiß es nicht. Frag ihn bitte! (Zeptej se ho, prosím!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ich frage ihn. (Zeptám se ho.)",
+							"next": -1,
+							"sets": "hoffmann_asked"
+						}
+					]
+				},
+				{
+					"text": "Ich möchte ein Glas Wasser, bitte. Und Lena und Paul möchten eine Flasche Saft.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Ein Glas Wasser und eine Flasche Saft. Okay!",
+							"next": -1,
+							"sets": "hoffmann_drink"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "paul",
+			"name": "Paul",
+			"place": "hof",
+			"pos": [
+				4.5,
+				-0.8
+			],
+			"color": "#f2c14e",
+			"lines": [
+				{
+					"text": "Drei Brötchen! Sag es Frau Winter! (Řekni to paní Winterové!)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Mach ich, Paul!",
+							"next": -1
+						}
+					],
+					"requires": "rolls_counted"
+				},
+				{
+					"text": "Eins, zwei, drei … neun! Ich habe neun Brötchen. Aber wie viele Personen kommen? Schau auf die Gästeliste!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Zehn Personen.",
+							"next": 2
+						},
+						{
+							"text": "Elf Personen.",
+							"next": 2
+						},
+						{
+							"text": "Zwölf Personen.",
+							"next": 3
+						}
+					],
+					"requires": "gaesteliste"
+				},
+				{
+					"text": "Hm, zähl noch einmal! (Spočítej to ještě jednou!) Sečti všechny osoby na seznamu: eins und eins und vier …",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Zwölf! Und ich habe neun Brötchen. Wie viele Brötchen brauchen wir noch? (Kolik housek ještě potřebujeme?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Zwei Brötchen.",
+							"next": 4
+						},
+						{
+							"text": "Drei Brötchen.",
+							"next": 5
+						},
+						{
+							"text": "Zwölf Brötchen.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Hmm … Neun plus wie viel ist zwölf? (Devět plus kolik je dvanáct?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 3
+						}
+					]
+				},
+				{
+					"text": "Ja, drei! Du kannst super rechnen! (Umíš skvěle počítat!) Sag es Frau Winter, sie hat noch Brötchen.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Paul!",
+							"next": -1,
+							"sets": "rolls_counted"
+						}
+					]
+				},
+				{
+					"text": "Hallo! Ich bin Paul, ich bin sechs! Ich zähle die Brötchen. Eins, zwei, drei … Hilfst du mir? Frau Winter hat die Gästeliste.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Okay, Paul! Bis gleich!",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "weber",
+			"name": "Der neue Nachbar",
+			"place": "hof",
+			"pos": [
+				-7.8,
+				6.6
+			],
+			"color": "#7f6a9a",
+			"lines": [
+				{
+					"text": "Guten Tag! Ich bin neu hier im Haus. (Jsem v domě nový.)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Wie ist Ihr Name, bitte? (Jak se jmenujete?)",
+							"next": 1,
+							"requires": "hoffmann_asked",
+							"unless": "weber_name"
+						},
+						{
+							"text": "Was möchten Sie trinken? Es gibt Tee, Saft und Wasser.",
+							"next": 2,
+							"requires": "winter_task",
+							"unless": "weber_tea"
+						},
+						{
+							"text": "Auf Wiedersehen!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Mein Name ist Otto Weber. Ich wohne hier, in Wohnung 2. Die Wohnung hat zwei Zimmer.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Herr Weber!",
+							"next": 0,
+							"sets": "weber_name"
+						}
+					]
+				},
+				{
+					"text": "Oh, wie nett! Ich möchte eine Tasse Tee, bitte.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Eine Tasse Tee. Gut!",
+							"next": 0,
+							"sets": "weber_tea"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "max",
+			"name": "Max",
+			"place": "treppenhaus",
+			"pos": [
+				3,
+				-1.5
+			],
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Kartoffelsuppe, Reis und Gemüse! Mmm, ich habe Hunger! (Mám hlad!) Und ich trage noch zwölf Stühle. Uff!",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Viel Glück, Max! (Hodně štěstí!)",
+							"next": -1
+						}
+					],
+					"requires": "max_menu"
+				},
+				{
+					"text": "Hallo! Ich wohne auch hier, in Wohnung 4! Ich trage Stühle in den Hof. Sag mal, was gibt es heute? (Řekni, co je dneska k jídlu?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Heute gibt es Brot und Tee.",
+							"next": 2,
+							"requires": "winter_task"
+						},
+						{
+							"text": "Heute gibt es Kartoffelsuppe, Reis und Gemüse.",
+							"next": 3,
+							"requires": "winter_task"
+						},
+						{
+							"text": "Heute gibt Kartoffelsuppe, Reis und Gemüse.",
+							"next": 2,
+							"requires": "winter_task"
+						},
+						{
+							"text": "Das weiß ich noch nicht. Frau Winter kocht in Wohnung 1.",
+							"next": -1,
+							"unless": "winter_task"
+						}
+					]
+				},
+				{
+					"text": "Wirklich? (Opravdu?) Co říkala paní Winterová? A pozor: „Heute gibt es …“ = Dnes je … (nezapomeň na „es“).",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Kartoffelsuppe! Lecker! (Mňam!) Danke!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bitte!",
+							"next": -1,
+							"sets": "max_menu"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "frau_winter",
+			"name": "Frau Winter",
+			"place": "kueche",
+			"pos": [
+				0,
+				-4.4
+			],
+			"color": "#c0504d",
+			"lines": [
+				{
+					"text": "Na? Was möchten die Nachbarn trinken? (Tak co, co si dají sousedé k pití?) Was möchte Herr Weber?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Herr Weber möchte eine Flasche Wasser.",
+							"next": 1,
+							"requires": "weber_tea"
+						},
+						{
+							"text": "Herr Weber möchte eine Tasse Tee.",
+							"next": 2,
+							"requires": "weber_tea"
+						},
+						{
+							"text": "Herr Weber möchte ein Glas Saft.",
+							"next": 1,
+							"requires": "weber_tea"
+						},
+						{
+							"text": "Das weiß ich noch nicht. Ich frage ihn. (To ještě nevím. Zeptám se ho.)",
+							"next": -1,
+							"unless": "weber_tea"
+						}
+					],
+					"requires": "winter_task"
+				},
+				{
+					"text": "Hm, sicher? Was hat Herr Weber gesagt? (Co říkal pan Weber?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0
+						}
+					]
+				},
+				{
+					"text": "Gut, das mache ich. Und was möchte Frau Hoffmann?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Eine Tasse Wasser und ein Glas Tee für Lena und Paul.",
+							"next": 3,
+							"requires": "hoffmann_drink"
+						},
+						{
+							"text": "Eine Tasse Tee und eine Flasche Wasser für Lena und Paul.",
+							"next": 3,
+							"requires": "hoffmann_drink"
+						},
+						{
+							"text": "Ein Glas Wasser und eine Flasche Saft für Lena und Paul.",
+							"next": 4,
+							"requires": "hoffmann_drink"
+						},
+						{
+							"text": "Das weiß ich noch nicht. Ich frage sie. (To ještě nevím. Zeptám se jí.)",
+							"next": -1,
+							"unless": "hoffmann_drink"
+						}
+					]
+				},
+				{
+					"text": "Hm, nicht ganz. Was hat Frau Hoffmann gesagt? Tee pije pan Weber.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Prima! Und die Brötchen? (A housky?) Wie viele Brötchen brauchen wir noch?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Wir brauchen noch zwölf Brötchen.",
+							"next": 5,
+							"requires": "rolls_counted"
+						},
+						{
+							"text": "Wir brauchen noch neun Brötchen.",
+							"next": 5,
+							"requires": "rolls_counted"
+						},
+						{
+							"text": "Wir brauchen noch drei Brötchen.",
+							"next": 6,
+							"requires": "rolls_counted"
+						},
+						{
+							"text": "Das weiß ich noch nicht. Paul zählt sie. (To ještě nevím. Paul je počítá.)",
+							"next": -1,
+							"unless": "rolls_counted"
+						}
+					]
+				},
+				{
+					"text": "Hm. Paul hat schon neun Brötchen, und wir sind zwölf. Wie viele fehlen? (Kolik jich chybí?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Richtig, drei! Hier sind noch drei Brötchen. Die Suppe ist fertig, alles ist fertig! Komm, wir gehen in den Hof. (Pojď, jdeme na dvůr.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Guten Appetit, Frau Winter!",
+							"next": -1,
+							"ending": "Na dvoře se sejdou všichni sousedé – dvanáct lidí u dlouhého stolu. Pan Weber dostane šálek čaje, paní Hoffmannová sklenici vody, Lena s Paulem láhev džusu a u každého talíře leží houska. „Heute gibt es Kartoffelsuppe, Reis und Gemüse!“ volá paní Winterová. „Guten Appetit!“ Dnes ses naučil/a říct, jak se jmenuješ a kde bydlíš, zeptat se „Was möchten Sie?“, objednat eine Tasse Tee, ein Glas Wasser a eine Flasche Saft a počítat do dvanácti."
+						}
+					]
+				},
+				{
+					"text": "Hallo! Wer bist du? (Kdo jsi?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Mein Name ist Wohnung 5.",
+							"next": 8
+						},
+						{
+							"text": "Ich wohne Lindenberg.",
+							"next": 8
+						},
+						{
+							"text": "Mein Name ist … Ich wohne in Wohnung 5.",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "Wie bitte? Řekni jméno: „Mein Name ist …“ a pak, kde bydlíš: „Ich wohne in …“ (nezapomeň na „in“).",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Ach, die neue Familie aus Tschechien! Willkommen! Ich bin Frau Winter. Heute gibt es Kartoffelsuppe, Reis und Gemüse, und zum Nachtisch Obst. (Dnes je bramborová polévka, rýže a zelenina a jako dezert ovoce.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Mmm! Kann ich helfen? (Můžu pomoct?)",
+							"next": 10
+						}
+					]
+				},
+				{
+					"text": "Ja, bitte! Frag die Nachbarn: „Was möchten Sie trinken?“ Es gibt Tee, Saft und Wasser. Hier ist die Gästeliste. Paul zählt die Brötchen – hilf ihm bitte!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Okay, Frau Winter! Bis gleich! (Zatím!)",
+							"next": -1,
+							"gives": "gaesteliste",
+							"sets": "winter_task"
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "wortliste",
+			"name": "Slovníček: Essen, Trinken, Namen",
+			"place": "hof",
+			"pos": [
+				4.3,
+				9
+			],
+			"color": "#f2c14e",
+			"description": "Slovníček z Deutschkursu pana Schulze – Lektion 2\nJÍDLO: die Suppe = polévka, der Reis = rýže, die Kartoffel = brambora, das Gemüse = zelenina, das Obst = ovoce, das Brot = chléb, das Brötchen = houska\nPITÍ: der Tee = čaj, der Saft = džus, das Wasser = voda\ndie Tasse = šálek, das Glas = sklenice, die Flasche = láhev\neine Tasse Tee = šálek čaje, ein Glas Wasser = sklenice vody, eine Flasche Saft = láhev džusu (žádné „von“!)\nSLOVESA: essen = jíst, trinken = pít, wohnen = bydlet\nIch möchte … = Chtěl/a bych …   Was möchten Sie? = Co si přejete? (vykání)   Was möchtest du? = Co si dáš? (tykání)\nEs gibt … = Je/jsou … (máme)   Heute gibt es Suppe, Reis und Gemüse. = Dnes je polévka, rýže a zelenina.\nJMÉNO: der Name = jméno, der Vorname = křestní jméno, der Familienname = příjmení\nLena Hoffmann → Vorname: Lena, Familienname: Hoffmann (křestní jméno je první)\nMein Name ist … = Jmenuji se …   Wie ist Ihr Name? = Jak se jmenujete?\nIch wohne in … = Bydlím v …   die Wohnung = byt, das Zimmer = pokoj\nČÍSLA: 1 eins, 2 zwei, 3 drei, 4 vier, 5 fünf, 6 sechs, 7 sieben, 8 acht, 9 neun, 10 zehn, 11 elf, 12 zwölf\nOTÁZKY: wer? = kdo?  was? = co?  wo? = kde?  woher? = odkud?  wie viel? / wie viele? = kolik?\nTip: Wie viele Brötchen? = Kolik housek? (u věcí, které se dají spočítat, říkáme „wie viele“)"
+		},
+		{
+			"id": "gaesteliste",
+			"name": "Gästeliste (seznam hostů)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#4bacc6",
+			"description": "Nachbarschaftsessen – Mühlenstraße 8\nWohnung 1: Frau Winter – 1 Person\nWohnung 2: ??? (der neue Nachbar) – 1 Person\nNebenan, Haus Nr. 10: Familie Hoffmann – 4 Personen\nWohnung 4: Familie Krüger – 3 Personen\nWohnung 5: deine Familie – 3 Personen\n\ndie Person = osoba, Personen = osoby. Kolik je to dohromady?"
+		}
+	]
+}

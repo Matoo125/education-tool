@@ -1,0 +1,1442 @@
+{
+	"title": "Kurs 3: Der Bücherflohmarkt",
+	"intro": "Je sobota ráno. Herr Schulz z odpoledního kurzu „Deutschkurs für Kinder“ dnes pořádá na náměstí bleší trh s knihami (der Bücherflohmarkt) a všechny peníze půjdou do útulku pro zvířata (das Tierheim). Slíbil/a jsi, že pomůžeš u pokladny – dnes se bude hodně počítat!",
+	"goal": "Přivez knihy paní Winterové na náměstí, přines pokladnu z knihovny a prodávej knihy – počítej německy!",
+	"start_place": "haltestelle",
+	"start_pos": [
+		-2,
+		7
+	],
+	"places": [
+		{
+			"id": "haltestelle",
+			"name": "Zastávka v Gartenstraße (die Bushaltestelle)",
+			"indoor": false,
+			"size": 30,
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-11,
+						-12
+					],
+					"color": "#e8d5b5"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-5.5,
+						-12
+					],
+					"color": "#c9d9e8"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						0,
+						-12
+					],
+					"color": "#f0c9a8"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						5.5,
+						-12
+					],
+					"color": "#d8e6c4"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						11,
+						-12
+					],
+					"color": "#efe3c2"
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						9,
+						-3
+					],
+					"rot": 0
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						12,
+						-2
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-4,
+						1
+					],
+					"rot": 0
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-7,
+						4
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						4,
+						4
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-13.5,
+						-5
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-13.5,
+						3
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						13.5,
+						9
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-12,
+						11
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						13.5,
+						-8
+					]
+				},
+				{
+					"kind": "pine",
+					"pos": [
+						-14,
+						-13
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-9,
+						13.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						-6,
+						13.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						6,
+						13.5
+					]
+				},
+				{
+					"kind": "fence",
+					"pos": [
+						9,
+						13.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-8.5,
+						-8.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						8.5,
+						-8.5
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						2.8,
+						-8.5
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						-11,
+						7
+					]
+				},
+				{
+					"kind": "rock",
+					"pos": [
+						11.5,
+						12
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						13.4,
+						2
+					],
+					"rot": -90,
+					"to": "marktplatz",
+					"label": "Bus 15 – Marktplatz"
+				}
+			]
+		},
+		{
+			"id": "marktplatz",
+			"name": "Náměstí (der Marktplatz)",
+			"indoor": false,
+			"size": 36,
+			"weather": "clear",
+			"props": [
+				{
+					"kind": "house",
+					"pos": [
+						-14,
+						-14
+					],
+					"color": "#e7c9a9"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-8,
+						-14
+					],
+					"color": "#d3dfe9"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						-2,
+						-14
+					],
+					"color": "#f1e2c0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						8,
+						-14
+					],
+					"color": "#b9d4b0"
+				},
+				{
+					"kind": "house",
+					"pos": [
+						14,
+						-14
+					],
+					"color": "#ead2d2"
+				},
+				{
+					"kind": "fountain",
+					"pos": [
+						0,
+						-5
+					]
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						-3.5,
+						-5
+					],
+					"rot": 90
+				},
+				{
+					"kind": "bench",
+					"pos": [
+						3.5,
+						-5
+					],
+					"rot": -90
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-10,
+						1.5
+					],
+					"color": "#c79a62"
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-8,
+						1.5
+					],
+					"color": "#c79a62"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-11.6,
+						1.5
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						-6.4,
+						1.8
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-9,
+						-0.6
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						7,
+						1.5
+					],
+					"color": "#8fb3d9"
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						8.6,
+						1.4
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						13,
+						1.5
+					],
+					"color": "#c79a62"
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						13,
+						-0.6
+					]
+				},
+				{
+					"kind": "crate",
+					"pos": [
+						14.6,
+						1.6
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-5,
+						-9
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						5,
+						-9
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						0,
+						12
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-16,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						16,
+						-6
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-16,
+						15
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						16,
+						15
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						-9,
+						16
+					]
+				},
+				{
+					"kind": "tree",
+					"pos": [
+						9,
+						16
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						5.6,
+						-11
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						10.4,
+						-11
+					]
+				},
+				{
+					"kind": "cat",
+					"pos": [
+						3,
+						9
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						-17.4,
+						10
+					],
+					"rot": 90,
+					"to": "haltestelle",
+					"label": "Bus 15 – Gartenstraße"
+				},
+				{
+					"pos": [
+						8,
+						-11.4
+					],
+					"rot": 0,
+					"to": "bibliothek",
+					"label": "Stadtbibliothek"
+				}
+			]
+		},
+		{
+			"id": "bibliothek",
+			"name": "Městská knihovna (die Stadtbibliothek)",
+			"indoor": true,
+			"size": 16,
+			"props": [
+				{
+					"kind": "shelf",
+					"pos": [
+						-5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-3,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						3,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						5,
+						-7.5
+					]
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						-4
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						-1
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						-7.4,
+						2
+					],
+					"rot": 90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						-4
+					],
+					"rot": -90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						-1
+					],
+					"rot": -90
+				},
+				{
+					"kind": "shelf",
+					"pos": [
+						7.4,
+						2
+					],
+					"rot": -90
+				},
+				{
+					"kind": "desk",
+					"pos": [
+						0,
+						-4.6
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						0,
+						-5.25
+					]
+				},
+				{
+					"kind": "table",
+					"pos": [
+						-3.5,
+						2.5
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.5,
+						1.7
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						-3.5,
+						3.3
+					],
+					"rot": 180
+				},
+				{
+					"kind": "table",
+					"pos": [
+						3.5,
+						2.5
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3.5,
+						1.7
+					]
+				},
+				{
+					"kind": "chair",
+					"pos": [
+						3.5,
+						3.3
+					],
+					"rot": 180
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						7,
+						7
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						-1.2,
+						-7.2
+					]
+				},
+				{
+					"kind": "plant",
+					"pos": [
+						1.2,
+						-7.2
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						-6.8,
+						5
+					]
+				},
+				{
+					"kind": "lamp",
+					"pos": [
+						6.8,
+						5
+					]
+				}
+			],
+			"doors": [
+				{
+					"pos": [
+						0,
+						7.6
+					],
+					"rot": 180,
+					"to": "marktplatz",
+					"label": "Marktplatz"
+				}
+			]
+		}
+	],
+	"characters": [
+		{
+			"id": "winter",
+			"name": "Frau Winter",
+			"place": "haltestelle",
+			"pos": [
+				7,
+				-1
+			],
+			"color": "#9b7fb8",
+			"lines": [
+				{
+					"text": "Der Bus Nummer fünfzehn steht schon da. Gute Fahrt! (Šťastnou cestu!) Und viele Grüße an Herrn Schulz!",
+					"opens": true,
+					"requires": "winter_done",
+					"choices": [
+						{
+							"text": "Danke, Frau Winter! Tschüss!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Guten Morgen! Heute ist der Bücherflohmarkt, oder? Ich habe eine Tasche mit Büchern für den Flohmarkt. Aber meine Beine sind heute so müde… (Ale nohy mám dnes tak unavené…)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ich nehme die Bücher! (Vezmu ty knihy!)",
+							"next": 2
+						},
+						{
+							"text": "Guten Morgen! Tschüss!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Oh, danke! Zähl bitte: Wie viele Bücher sind in der Tasche? (Kolik knih je v tašce?) *Počítáš: eins, zwei, drei … elf, zwölf. Víc knih tam není.*",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Das sind zwölf Buch.",
+							"next": 3
+						},
+						{
+							"text": "Das sind zwölf Bücher.",
+							"next": 5
+						},
+						{
+							"text": "Das sind zwanzig Bücher.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Fast! (Skoro!) Ale jedna kniha = ein Buch, víc knih = Bücher. Ein Buch, zwei Bücher!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Zwanzig? Nein, nein! Zwanzig je 20. Zwölf je 12 – počítej ještě jednou!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Richtig, zwölf Bücher! Jetzt fahr mit dem Bus zum Marktplatz. Der Bus Nummer fünfzehn fährt zum Marktplatz. Welcher Bus ist das? (Který autobus to je?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Der Bus 50.",
+							"next": 6
+						},
+						{
+							"text": "Der Bus 15.",
+							"next": 8
+						},
+						{
+							"text": "Der Bus 5.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Nein, fünfzig je 50. Ich sage fünfzehn: s -zehn na konci, jako česky -náct!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Fünf je jen 5. Poslouchej dobře: fünf-zehn! (pět-náct)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Genau! (Přesně tak!) Der Bus fünfzehn steht dort. Hier ist die Tasche. Gute Fahrt!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Frau Winter! Auf Wiedersehen!",
+							"next": -1,
+							"gives": "tasche",
+							"sets": "winter_done"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "schulz",
+			"name": "Herr Schulz",
+			"place": "marktplatz",
+			"pos": [
+				5,
+				3.4
+			],
+			"color": "#4f81bd",
+			"lines": [
+				{
+					"text": "Der Flohmarkt ist fast vorbei! (Bleší trh skoro končí!) Frau Hoffmann hat zwanzig Euro bezahlt und Herr Vogel vierzig Euro. Wie viel Geld haben wir für das Tierheim?",
+					"opens": true,
+					"requires": "sold_vogel",
+					"choices": [
+						{
+							"text": "Sechzehn Euro!",
+							"next": 1
+						},
+						{
+							"text": "Sechzig Euro!",
+							"next": 3
+						},
+						{
+							"text": "Zwanzig Euro!",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Sechzehn je 16 – to je moc málo! Pozor: -zehn = -náct, -zig = -cet. Zwanzig und vierzig ist …?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0
+						}
+					]
+				},
+				{
+					"text": "Zwanzig Euro sind nur von Frau Hoffmann. Und Herr Vogel? Zwanzig und vierzig ist …?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 0
+						}
+					]
+				},
+				{
+					"text": "Richtig! Zwanzig und vierzig ist sechzig. Sechzig Euro für das Tierheim! Du rechnest super! (Počítáš skvěle!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Juhu! Sechzig Euro für das Tierheim!",
+							"next": -1,
+							"ending": "Herr Schulz zavře pokladnu a všichni tleskají. Paul už na lavičce čte svou novou obrázkovou knížku (das Bilderbuch) a Lena ti dá „high five“. Pak přiběhne Max: „Habe ich etwas verpasst?“ (Něco jsem zmeškal?) Odpoledne odnesete šedesát eur do útulku v Lindenbergu (das Tierheim). Dnes ses naučil/a čísla 11–20 a desítky do sta (zwölf, fünfzehn, zwanzig, dreißig … hundert), sčítat a odčítat (zwölf und acht ist zwanzig, fünfzig weniger zwanzig ist dreißig), říct „Das macht … Euro“, množné číslo (ein Buch – zwei Bücher, ein Heft – drei Hefte) a zdvořile mluvit s dospělými: „Öffnen Sie das Buch!“ Super gemacht!"
+						}
+					]
+				},
+				{
+					"text": "Super, weiter so! (Jen tak dál!) Die Kunden warten. Lies den Preis, rechne und sag: „Das macht … Euro.“",
+					"opens": true,
+					"requires": "at_till",
+					"choices": [
+						{
+							"text": "Okay, Herr Schulz!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Die Kasse! Danke! Jetzt bist du an der Kasse. (Teď jsi u pokladny ty.) Lies den Preis, rechne und sag: „Das macht … Euro.“ (To dělá … eur.)",
+					"opens": true,
+					"requires": "kasse",
+					"choices": [
+						{
+							"text": "Ich bin bereit! (Jsem připraven/a!)",
+							"next": -1,
+							"takes": "kasse",
+							"sets": "at_till"
+						}
+					]
+				},
+				{
+					"text": "Die Kasse ist noch in der Bibliothek, bei Frau Brandt. Geh bitte schnell hin! (Jdi tam prosím rychle!)",
+					"opens": true,
+					"requires": "kasse_asked",
+					"choices": [
+						{
+							"text": "Ich gehe! (Jdu!)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Ah, die Tasche von Frau Winter! Wie viele Bücher sind das?",
+					"opens": true,
+					"requires": "tasche",
+					"choices": [
+						{
+							"text": "Das sind zwölf Bücher. Hier, bitte!",
+							"next": 8,
+							"takes": "tasche"
+						}
+					]
+				},
+				{
+					"text": "Zwölf Bücher, toll! Unser Flohmarkt ist für das Tierheim Lindenberg. (Náš bleší trh je pro útulek v Lindenbergu.) Oh nein, wo ist die Kasse? (Kde je pokladna?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Die Kasse? Ich verstehe das nicht. (Tomu nerozumím.)",
+							"next": 9
+						}
+					]
+				},
+				{
+					"text": "Die Kasse ist für das Geld. (Pokladna je na peníze.) Sie ist noch in der Bibliothek! Geh bitte in die Bibliothek und frag Frau Brandt.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Okay, ich gehe in die Bibliothek!",
+							"next": -1,
+							"sets": "kasse_asked"
+						}
+					]
+				},
+				{
+					"text": "Hallo! Schön, dass du da bist! (Super, že jsi tu!) Aber wo sind die Bücher von Frau Winter? Sie wartet an der Bushaltestelle in der Gartenstraße.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Oh! Ich fahre zurück. (Pojedu zpátky.)",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "brandt",
+			"name": "Frau Brandt",
+			"place": "bibliothek",
+			"pos": [
+				1.8,
+				-4.2
+			],
+			"color": "#c0504d",
+			"lines": [
+				{
+					"text": "Viel Erfolg beim Flohmarkt! (Hodně úspěchů!) Und komm bald wieder und lies ein Buch bei uns!",
+					"opens": true,
+					"requires": "got_kasse",
+					"choices": [
+						{
+							"text": "Danke, Frau Brandt! Auf Wiedersehen!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Guten Tag! Du kommst von Herrn Schulz, richtig? Hier ist die Kasse.",
+					"opens": true,
+					"requires": "kasse_asked",
+					"choices": [
+						{
+							"text": "Ja, Herr Schulz braucht die Kasse.",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Öffne bitte die Kasse und zähl das Geld! (Otevři pokladnu a spočítej peníze!) *Otevřeš pokladnu: je v ní pět bankovek po deseti eurech.* Wie viel Geld ist das?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Das sind fünfzehn Euro.",
+							"next": 3
+						},
+						{
+							"text": "Das sind zehn Euro.",
+							"next": 4
+						},
+						{
+							"text": "Das sind fünfzig Euro.",
+							"next": 5
+						}
+					]
+				},
+				{
+					"text": "Nein, fünfzehn ist 15. Zähl noch einmal: zehn, zwanzig, dreißig …",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Nur zehn? Aber es sind fünf Scheine! (Ale je to pět bankovek!) Zähl: zehn, zwanzig …",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Richtig, fünfzig Euro! Nimm die Kasse und geh zum Marktplatz! (Vezmi pokladnu a jdi na náměstí!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke schön, Frau Brandt!",
+							"next": -1,
+							"gives": "kasse",
+							"sets": "got_kasse"
+						}
+					]
+				},
+				{
+					"text": "Hallo! Schön, dich zu sehen! (Ráda tě vidím!) Liest du gern? Hier gibt es viele Bücher.",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, ich lese gern! (Ano, čtu rád/a!)",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "lena",
+			"name": "Lena",
+			"place": "marktplatz",
+			"pos": [
+				-9,
+				3.8
+			],
+			"color": "#d9577a",
+			"lines": [
+				{
+					"text": "Und? Hat Herr Vogel den Preis gefunden? (Našel pan Vogel cenu?) Sag es ihm: auf Seite eins!",
+					"opens": true,
+					"requires": "lena_tip",
+					"choices": [
+						{
+							"text": "Ich gehe zu ihm!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Mama und Paul sind so glücklich! (Máma s Paulem jsou šťastní!) Was? Herr Vogel fragt nach dem Preis? Der Preis steht in jedem Buch auf Seite eins. (Cena je v každé knize na straně jedna.)",
+					"opens": true,
+					"requires": "sold_hoffmann",
+					"choices": [
+						{
+							"text": "Danke, Lena!",
+							"next": 2
+						}
+					]
+				},
+				{
+					"text": "Aber Achtung! Herr Vogel ist ein Mann, kein Kind. Zu ihm sagen wir „Sie“, nicht „du“. (Jemu říkáme „Sie“, ne „du“.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Alles klar! (Jasně!)",
+							"next": -1,
+							"sets": "lena_tip"
+						}
+					]
+				},
+				{
+					"text": "Danke für die Hilfe! Jetzt sind alle Bücher sortiert. (Teď jsou všechny knihy roztříděné.)",
+					"opens": true,
+					"requires": "plural_done",
+					"choices": [
+						{
+							"text": "Gern!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Hallo! Du hilfst auch? Super! Ich sortiere die Bücher. Ich frage, du antwortest: ein Buch, zwei …?",
+					"opens": true,
+					"choices": [
+						{
+							"text": "zwei Buchs",
+							"next": 5
+						},
+						{
+							"text": "zwei Buche",
+							"next": 5
+						},
+						{
+							"text": "zwei Bücher",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Hm, nein. V množném čísle se v němčině často mění samohláska: der Mann – zwei Männer. Und das Buch?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Richtig, zwei Bücher! Und hier: ein Heft, drei …?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "drei Heften",
+							"next": 7
+						},
+						{
+							"text": "drei Hefte",
+							"next": 8
+						},
+						{
+							"text": "drei Hefts",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Nicht ganz! (Ne tak úplně!) Hodně slov má v množném čísle koncovku -e: ein Tag – zwei Tage.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Super, drei Hefte! Du lernst schnell. (Učíš se rychle.)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke, Lena!",
+							"next": -1,
+							"sets": "plural_done"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "hoffmann",
+			"name": "Frau Hoffmann",
+			"place": "marktplatz",
+			"pos": [
+				10,
+				5.5
+			],
+			"color": "#f2c14e",
+			"lines": [
+				{
+					"text": "Paul liest schon sein Bilderbuch! (Paul už si čte svou obrázkovou knížku!) Danke, und viel Spaß an der Kasse!",
+					"opens": true,
+					"requires": "sold_hoffmann",
+					"choices": [
+						{
+							"text": "Tschüss, Frau Hoffmann!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "So, die Kasse ist offen! Wir nehmen zwei Bücher: das Gartenbuch für zwölf Euro und das Bilderbuch für Paul für acht Euro. Wie viel macht das? (Kolik to dělá?)",
+					"opens": true,
+					"requires": "at_till",
+					"choices": [
+						{
+							"text": "Das macht achtzehn Euro.",
+							"next": 2
+						},
+						{
+							"text": "Das macht vier Euro.",
+							"next": 3
+						},
+						{
+							"text": "Das macht zwanzig Euro.",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Hm, nein. Počítej dál: zwölf, dreizehn, vierzehn … o osm čísel dál!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Vier? Das ist zwölf weniger acht. Wir rechnen aber plus: zwölf und acht! (Počítáme ale plus!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Zwanzig Euro, gut! Hier sind fünfzig Euro. (Tady je padesát eur.) Wie viel Geld bekomme ich zurück? (Kolik dostanu zpátky?)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Siebzig Euro.",
+							"next": 5
+						},
+						{
+							"text": "Dreißig Euro.",
+							"next": 7
+						},
+						{
+							"text": "Dreizehn Euro.",
+							"next": 6
+						}
+					]
+				},
+				{
+					"text": "Siebzig? Das ist fünfzig und zwanzig! Ich bekomme Geld zurück, also rechnen wir minus: fünfzig weniger zwanzig.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Dreizehn ist 13 – das ist zu wenig! (To je moc málo!) Pozor: -zehn = -náct, -ßig/-zig = -cet.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Richtig: fünfzig weniger zwanzig ist dreißig. Danke schön!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Bitte schön! Nehmen Sie die Bücher! (Vezměte si knihy!)",
+							"next": -1,
+							"sets": "sold_hoffmann"
+						}
+					]
+				},
+				{
+					"text": "Hallo! Du bist doch in Lenas Klasse! Ich bin Frau Hoffmann, Lenas Mutter. Und das ist Paul, er ist sechs. *Paul ti zamává.* Ist die Kasse schon offen? (Je už pokladna otevřená?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Noch nicht. Einen Moment, bitte! (Ještě ne. Moment, prosím!)",
+							"next": -1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "vogel",
+			"name": "Herr Vogel",
+			"place": "marktplatz",
+			"pos": [
+				-4.5,
+				5.5
+			],
+			"color": "#6b8e5a",
+			"lines": [
+				{
+					"text": "Ein schöner Atlas! Jetzt lese ich das ganze Wochenende. (Teď budu číst celý víkend.) Auf Wiedersehen!",
+					"opens": true,
+					"requires": "sold_vogel",
+					"choices": [
+						{
+							"text": "Auf Wiedersehen, Herr Vogel!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Und? Wo steht der Preis? Was soll ich tun? (Co mám udělat?)",
+					"opens": true,
+					"requires": "lena_tip",
+					"choices": [
+						{
+							"text": "Öffne das Buch auf Seite eins!",
+							"next": 2
+						},
+						{
+							"text": "Öffnen Sie den Bus!",
+							"next": 3
+						},
+						{
+							"text": "Öffnen Sie das Buch auf Seite eins!",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Hm! „Öffne“ sagt man zu Freunden und Kindern. Ich bin Herr Vogel und ich bin siebzig Jahre alt! (Je mi sedmdesát!) Bitte mit „Sie“.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Den Bus? Haha! Ich fahre heute nicht Bus. Ich möchte nur den Preis finden! (Chci jen najít cenu!)",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 1
+						}
+					]
+				},
+				{
+					"text": "Seite eins … ah, hier: dreißig Euro. Und das kleine Buch hier kostet zehn Euro. Ich nehme beide. (Vezmu obě.) Wie viel macht das?",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Das macht vierzehn Euro.",
+							"next": 5
+						},
+						{
+							"text": "Das macht zwanzig Euro.",
+							"next": 6
+						},
+						{
+							"text": "Das macht vierzig Euro.",
+							"next": 7
+						}
+					]
+				},
+				{
+					"text": "Vierzehn? Nein, nein: dreißig und zehn – das ist mehr! (To je víc!) Pozor: vierzehn = 14, vierzig = 40.",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Zwanzig? Das ist dreißig weniger zehn. Ich frage aber: dreißig und zehn!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Noch einmal! (Ještě jednou!)",
+							"next": 4
+						}
+					]
+				},
+				{
+					"text": "Vierzig Euro, bitte schön. *Herr Vogel ti podá čtyři bankovky po deseti eurech.* Genau vierzig. Du rechnest sehr gut!",
+					"opens": false,
+					"choices": [
+						{
+							"text": "Danke schön! Auf Wiedersehen, Herr Vogel!",
+							"next": -1,
+							"sets": "sold_vogel"
+						}
+					]
+				},
+				{
+					"text": "So, jetzt bin ich dran! (Teď jsem na řadě já!) Ich möchte den Atlas. Aber wo steht der Preis? Ich verstehe das nicht. Frag doch das Mädchen dort am Stand! (Zeptej se té dívky u stánku!)",
+					"opens": true,
+					"requires": "sold_hoffmann",
+					"choices": [
+						{
+							"text": "Ich frage sie. (Zeptám se jí.)",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Die Frau mit dem Jungen war zuerst da. Bitte zuerst sie! (Ta paní s chlapcem tu byla první. Nejdřív ona, prosím!)",
+					"opens": true,
+					"requires": "at_till",
+					"choices": [
+						{
+							"text": "Okay, einen Moment!",
+							"next": -1
+						}
+					]
+				},
+				{
+					"text": "Guten Tag! Ich bin Herr Vogel. Ich lese sehr gern. Aber die Kasse ist noch zu, oder? (Ale pokladna je ještě zavřená, ne?)",
+					"opens": true,
+					"choices": [
+						{
+							"text": "Ja, einen Moment, bitte!",
+							"next": -1
+						}
+					]
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "zahlenkarte",
+			"name": "Taháček: Zahlen und Geld",
+			"place": "haltestelle",
+			"pos": [
+				-1.5,
+				3
+			],
+			"color": "#f2c14e",
+			"description": "Tvůj taháček z kurzu pana Schulze (Deutschkurs für Kinder).\nČÍSLA 11–20: 11 elf, 12 zwölf, 13 dreizehn, 14 vierzehn, 15 fünfzehn, 16 sechzehn, 17 siebzehn, 18 achtzehn, 19 neunzehn, 20 zwanzig\nDESÍTKY: 10 zehn, 20 zwanzig, 30 dreißig, 40 vierzig, 50 fünfzig, 60 sechzig, 70 siebzig, 80 achtzig, 90 neunzig, 100 hundert\nPozor: -zehn = -náct, -zig/-ßig = -cet. vierzehn (14) × vierzig (40), fünfzehn (15) × fünfzig (50)\nPOČÍTÁNÍ (rechnen): 12 + 8 = zwölf und acht ist zwanzig. 50 − 20 = fünfzig weniger zwanzig ist dreißig.\nDas macht zwanzig Euro. = To dělá dvacet eur.   zählen = počítat (eins, zwei, drei …)\nSLOVA: das Geld = peníze, der Euro = euro, die Zahl = číslo, das Wort – die Wörter = slovo – slova, der Satz = věta, die Seite = strana, der Bus = autobus\nMNOŽNÉ ČÍSLO: ein Buch – zwei Bücher, ein Heft – drei Hefte, der Mann – die Männer\nLIDÉ: der Mann = muž, die Frau = žena, der Junge = chlapec, das Mädchen = dívka\nSLOVESA: gehen = jít, fahren = jet, lesen = číst, fragen = ptát se, antworten = odpovídat, verstehen = rozumět, nehmen = vzít, öffnen = otevřít\n„SIE“: Dospělým, které neznáš, říkáš „Sie“: Öffnen Sie das Buch! = Otevřete knihu! Nehmen Sie …! = Vezměte si …! Zählen Sie bitte! = Počítejte, prosím!\nKamarádům a dětem říkáš „du“: Öffne das Buch! Nimm …! Zähl bitte!"
+		},
+		{
+			"id": "tasche",
+			"name": "Taška s knihami paní Winterové",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#7fa37a",
+			"description": "Látková taška od paní Winterové. Uvnitř je dvanáct knih (zwölf Bücher): romány, obrázkové knížky (Bilderbücher) a jeden velký atlas. Patří na bleší trh."
+		},
+		{
+			"id": "kasse",
+			"name": "Pokladna (die Kasse)",
+			"place": "",
+			"pos": [
+				0,
+				0
+			],
+			"color": "#4bacc6",
+			"description": "Plechová pokladna na peníze (das Geld). Uvnitř je fünfzig Euro: fünf Scheine zu zehn Euro (pět bankovek po deseti eurech). Z nich budeš vracet peníze."
+		}
+	]
+}
