@@ -65,6 +65,8 @@ func _run() -> void:
 	await test_play_mode_talk_pick_up_and_travel()
 	current = "test_play_mode_touch"
 	await test_play_mode_touch()
+	current = "test_music_loops_and_mutes"
+	await test_music_loops_and_mutes()
 	current = "test_rivers_block_and_bridges_cross"
 	await test_rivers_block_and_bridges_cross()
 	current = "test_animals_wander_and_react"
@@ -460,6 +462,38 @@ func _drag(index: int, from: Vector2, to: Vector2) -> void:
 
 func _walk_input() -> Vector2:
 	return Input.get_vector("move_left", "move_right", "move_forward", "move_back")
+
+
+func test_music_loops_and_mutes() -> void:
+	for song in PlayMode.MUSIC:
+		var quiet := PlayMode.without_drums(song)
+		check(ResourceLoader.exists(song) and ResourceLoader.exists(quiet), "%s is there, with and without drums" % song)
+		check(is_equal_approx(load(song).get_length(), load(quiet).get_length()), "both versions of %s are as long" % song)
+	var play = PlayMode.new()
+	play.setup(sample())
+	root.add_child(play)
+	await _frames(2)
+	check(play.music_button.visible, "the music is there")
+	check(play.music.playing and play.music.stream.loop, "music plays and loops")
+	var first: String = play.song
+	check(play.music.stream.resource_path == first, "it starts with drums")
+	play.music_button.pressed.emit()
+	check(play.music.playing and play.music.stream.loop, "music still plays and loops without drums")
+	check(play.music.stream.resource_path == PlayMode.without_drums(first), "the button takes the drums out")
+	play.music_button.pressed.emit()
+	check(not play.music.playing, "the button then turns the music off")
+	play.queue_free()
+	await _frames(2)
+	play = PlayMode.new()
+	play.setup(sample())
+	root.add_child(play)
+	await _frames(2)
+	check(not play.music.playing, "it stays off in the next story")
+	check(play.song != first, "the next story has another song")
+	play.music_button.pressed.emit()
+	check(play.music.playing and play.music.stream.resource_path == play.song, "the button turns it back on, with drums")
+	play.queue_free()
+	await _frames(2)
 
 
 func test_play_mode_touch() -> void:

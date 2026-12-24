@@ -21,10 +21,22 @@ const TextFiles = preload("res://scripts/text_files.gd")
 const QUIZ_LENGTH := 6
 ## Prop kinds students can't stand in; a jump into them puts the student back.
 const WATER := ["river", "pond", "fountain"]
+## Made by scripts/make_music.py. Each story opened plays the next one.
+const MUSIC: Array[String] = [
+	"res://audio/lofi_sunny_walk.ogg",
+	"res://audio/lofi_window_seat.ogg",
+	"res://audio/lofi_bike_ride.ogg",
+]
+## What the music button switches between, in order.
+const MUSIC_MODES: Array[String] = ["on", "no drums", "off"]
+const MUSIC_VOLUME_DB := -12.0
 
 ## True on phones and tablets, and anywhere once the screen has been touched.
 ## Kept between stories, so the joystick stays after "Play again".
 static var touch := OS.has_feature("mobile") or OS.has_feature("web_android") or OS.has_feature("web_ios")
+## One of MUSIC_MODES. Also kept between stories.
+static var music_mode := "on"
+static var next_song := 0
 
 var story: Dictionary
 var exit_text := "Exit"
@@ -44,6 +56,9 @@ var goal_label: Label
 var backpack: HFlowContainer
 var prompt: Button
 var exit_button: Button
+var music: AudioStreamPlayer
+var music_button: Button
+var song := ""
 var stick: Control
 var jump_button: Control
 var toasts: VBoxContainer
@@ -88,6 +103,7 @@ func _ready() -> void:
 	player.seat_changed.connect(_update_prompt)
 	player.splashed.connect(_toast.bind("Splash! The water is too deep."))
 	_build_hud()
+	_start_music()
 	if touch:
 		_use_touch()
 	_start()
@@ -350,6 +366,34 @@ func _restart() -> void:
 	_start()
 
 
+func _start_music() -> void:
+	music = AudioStreamPlayer.new()
+	music.volume_db = MUSIC_VOLUME_DB
+	add_child(music)
+	song = MUSIC[next_song]
+	next_song = (next_song + 1) % MUSIC.size()
+	music_button.visible = ResourceLoader.exists(song)
+	if music_button.visible:
+		_set_music(music_mode)
+
+
+func _set_music(mode: String) -> void:
+	music_mode = mode
+	music_button.text = "Music: " + mode
+	# Both versions of a song are the same length, so switching keeps the place.
+	var at := music.get_playback_position() if music.playing else 0.0
+	music.stop()
+	if mode == "off":
+		return
+	music.stream = load(without_drums(song) if mode == "no drums" else song)
+	music.stream.loop = true
+	music.play(at)
+
+
+static func without_drums(path: String) -> String:
+	return path.replace(".ogg", "_no_drums.ogg")
+
+
 # Words -----------------------------------------------------------------------
 
 ## Notes the story's words that appear in `text`, which the student just read.
@@ -514,6 +558,11 @@ func _build_hud() -> void:
 	gap.custom_minimum_size.x = 10
 	_ignore(gap)
 	top.add_child(gap)
+	music_button = Button.new()
+	music_button.focus_mode = Control.FOCUS_NONE
+	music_button.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
+	music_button.pressed.connect(func(): _set_music(MUSIC_MODES[(MUSIC_MODES.find(music_mode) + 1) % MUSIC_MODES.size()]))
+	top.add_child(music_button)
 	exit_button = Button.new()
 	exit_button.text = exit_text
 	exit_button.focus_mode = Control.FOCUS_NONE

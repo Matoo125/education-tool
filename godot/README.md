@@ -86,6 +86,10 @@ the right mouse button and dragging looks around. On a tablet, students walk
 with an on-screen joystick, jump with the round Jump button, drag to look
 around, pinch to zoom and tap to talk.
 
+Quiet lofi music plays during a story; the "Music" button at the top right switches
+between music with drums, without drums, and off. The choice holds for later
+stories until the app is closed.
+
 V (or the Words button) opens the student's word notebook. It is kept on the
 device, in the browser on the web, and gathers words across every story.
 Export saves it as a file and Import adds the words from such a file, so a
@@ -114,6 +118,17 @@ class: the checks can tell that it works, not that it teaches well.
 
 `python3 scripts/make_story.py --check story.json` checks a story file and
 prints its link without calling Claude.
+
+## Music
+
+The three lofi loops in `audio/`, each with and without drums, are written in code. Each story you open
+plays the next one. To change a tune, edit its tempo, chords, melody and
+drums in `SONGS` in `scripts/make_music.py`, then:
+
+```sh
+pip install numpy soundfile
+python3 scripts/make_music.py
+```
 
 ## Story files
 
