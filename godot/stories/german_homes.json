@@ -1407,5 +1407,9 @@
 			"color": "#4bacc6",
 			"description": "Plastový kelímek. Der Becher = kelímek. Zvíře do něj strčí čumák za zbytkem sladkého pití a nemůže ho sundat."
 		}
+	],
+	"wordlists": [
+		"deutsch_tiere",
+		"deutsch_natur_und_muell"
 	]
 }

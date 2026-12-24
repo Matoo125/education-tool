@@ -1230,5 +1230,8 @@
 			"color": "#c0504d",
 			"description": "Měkká teplá deka. Die Decke = deka. Komu je zima, říká: Mir ist kalt."
 		}
+	],
+	"wordlists": [
+		"deutsch_gefuehle"
 	]
 }

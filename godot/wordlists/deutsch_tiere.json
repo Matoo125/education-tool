@@ -1,0 +1,41 @@
+{
+	"title": "Deutsch: Tiere",
+	"words": [
+		{
+			"word": "der Hund",
+			"meaning": "pes"
+		},
+		{
+			"word": "die Katze",
+			"meaning": "kočka"
+		},
+		{
+			"word": "die Kuh",
+			"meaning": "kráva"
+		},
+		{
+			"word": "das Schaf",
+			"meaning": "ovce"
+		},
+		{
+			"word": "die Ente",
+			"meaning": "kachna"
+		},
+		{
+			"word": "das Huhn",
+			"meaning": "slepice"
+		},
+		{
+			"word": "die Eule",
+			"meaning": "sova"
+		},
+		{
+			"word": "der Fuchs",
+			"meaning": "liška"
+		},
+		{
+			"word": "das Kaninchen",
+			"meaning": "králík"
+		}
+	]
+}

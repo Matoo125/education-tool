@@ -1,0 +1,53 @@
+{
+	"title": "Deutsch: Wie geht es dir?",
+	"words": [
+		{
+			"word": "Ich habe Hunger.",
+			"meaning": "Mám hlad."
+		},
+		{
+			"word": "Ich habe Durst.",
+			"meaning": "Mám žízeň."
+		},
+		{
+			"word": "Mir ist kalt.",
+			"meaning": "Je mi zima."
+		},
+		{
+			"word": "Ich bin müde.",
+			"meaning": "Jsem unavený / unavená."
+		},
+		{
+			"word": "Ich bin traurig.",
+			"meaning": "Jsem smutný / smutná."
+		},
+		{
+			"word": "Ich bin allein.",
+			"meaning": "Jsem sám / sama."
+		},
+		{
+			"word": "Ich bin glücklich.",
+			"meaning": "Jsem šťastný / šťastná."
+		},
+		{
+			"word": "Ich brauche …",
+			"meaning": "Potřebuji …"
+		},
+		{
+			"word": "das Wasser",
+			"meaning": "voda"
+		},
+		{
+			"word": "das Heu",
+			"meaning": "seno"
+		},
+		{
+			"word": "die Decke",
+			"meaning": "deka"
+		},
+		{
+			"word": "die Ruhe",
+			"meaning": "klid"
+		}
+	]
+}
