@@ -90,8 +90,8 @@ static func fill_place(place: Dictionary) -> void:
 	place["indoor"] = bool(place.get("indoor", false))
 	var default_size := 16.0 if place["indoor"] else 36.0
 	place["size"] = clampf(float(place.get("size", default_size)), 8.0, 120.0)
-	_text(place, "ground", "#c9a77c" if place["indoor"] else "#86b85e")
-	_text(place, "sky", "#efe1c6" if place["indoor"] else "#8ec5ff")
+	_color(place, "ground", "#c9a77c" if place["indoor"] else "#86b85e")
+	_color(place, "sky", "#efe1c6" if place["indoor"] else "#8ec5ff")
 	_text(place, "weather", "clear")
 	if not WEATHERS.has(place["weather"]):
 		place["weather"] = "clear"
@@ -102,7 +102,7 @@ static func fill_place(place: Dictionary) -> void:
 			prop["kind"] = "crate"
 		prop["pos"] = _pos(prop.get("pos"))
 		prop["rot"] = float(prop.get("rot", 0.0))
-		_text(prop, "color", PROP_COLORS[prop["kind"]])
+		_color(prop, "color", PROP_COLORS[prop["kind"]])
 	place["doors"] = _list(place.get("doors"))
 	for door in place["doors"]:
 		door["pos"] = _pos(door.get("pos"))
@@ -117,7 +117,7 @@ static func fill_character(character: Dictionary) -> void:
 	_text(character, "place")
 	character["pos"] = _pos(character.get("pos"))
 	character["rot"] = float(character.get("rot", 0.0))
-	_text(character, "color", "#d9825b")
+	_color(character, "color", "#d9825b")
 	## "person", or one of ANIMALS for a talking animal.
 	_text(character, "look", "person")
 	if not ANIMALS.has(character["look"]):
@@ -144,7 +144,7 @@ static func fill_item(item: Dictionary) -> void:
 	_text(item, "description")
 	_text(item, "place")
 	item["pos"] = _pos(item.get("pos"))
-	_text(item, "color", "#f2c14e")
+	_color(item, "color", "#f2c14e")
 
 
 static func new_line(text := "Hello!") -> Dictionary:
@@ -345,6 +345,13 @@ static func save_file(story: Dictionary, path: String) -> String:
 static func _text(d: Dictionary, key: String, fallback := "") -> void:
 	var value = d.get(key)
 	d[key] = fallback if value == null else str(value)
+
+
+## Colours stay as written when they're valid; anything else (missing, empty,
+## a typo) becomes the fallback, so a bad colour can't break a place.
+static func _color(d: Dictionary, key: String, fallback: String) -> void:
+	var value = d.get(key)
+	d[key] = str(value) if value is String and Color.html_is_valid(value) else fallback
 
 
 static func _list(value) -> Array:
