@@ -797,5 +797,9 @@
 			"color": "#9bbb59",
 			"description": "Kaninchen brauchen Freunde, Platz, Heu und Wasser.\nKrálík není rád sám: potřebuje druhého králíka.\nPotřebuje hodně místa na běhání a skákání, malá klec nestačí.\nJí hlavně seno a potřebuje čerstvou vodu.\nVětšina králíků se bojí, když je někdo zvedne ze země. Sedni si k nim a počkej, až přijdou sami."
 		}
+	],
+	"wordlists": [
+		"deutsch_tiere",
+		"deutsch_kaninchen"
 	]
 }

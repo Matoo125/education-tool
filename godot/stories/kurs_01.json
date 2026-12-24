@@ -1423,5 +1423,8 @@
 			"color": "#9bbb59",
 			"description": "Mapa Německa od paní Winterové. die Karte = mapa. Je na ní Lindenberg a vpravo (na východě) sousední Česko – Tschechien."
 		}
+	],
+	"wordlists": [
+		"deutsch_kurs_01"
 	]
 }

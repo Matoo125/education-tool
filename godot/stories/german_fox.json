@@ -864,5 +864,9 @@
 			"color": "#9bbb59",
 			"description": "der Kopf = hlava   das Ohr = ucho   das Auge = oko   die Nase = nos   das Bein = noha\nMein Bein tut weh. = Bolí mě noha.   Sein Bein tut weh. = Bolí ho noha.\nlangsam = pomalu   schnell = rychle   leise = potichu   laut = nahlas\nIch habe Angst. = Mám strach.   Keine Angst! = Neboj se!   Hilfe! = Pomoc!\nder Fuchs = liška   die Eule = sova   der Stein = kámen   die Tierärztin = veterinářka\nPamatuj: divoké zvíře se lidí bojí. Nesahej na něj a řekni o něm dospělému."
 		}
+	],
+	"wordlists": [
+		"deutsch_tiere",
+		"deutsch_koerper"
 	]
 }

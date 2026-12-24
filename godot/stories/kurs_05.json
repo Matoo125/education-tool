@@ -1486,5 +1486,8 @@
 			"color": "#333333",
 			"description": "Černá kalkulačka. Na zadní straně je nálepka s fotbalovým míčem a nápis „MAX K.“."
 		}
+	],
+	"wordlists": [
+		"deutsch_kurs_05"
 	]
 }

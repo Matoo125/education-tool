@@ -1010,5 +1010,9 @@
 			"color": "#f2c14e",
 			"description": "Darf ich ...? = Smím ...?   Darf ich dich streicheln? = Smím tě pohladit?\nDarf ich Ihren Hund streicheln? = Smím pohladit vašeho psa? (dospělým vykáme)\nJa, gern! = Ano, rád / ráda!   Nein, danke. = Ne, děkuji.\nJetzt nicht. = Teď ne.   später = později   Ich warte. = Počkám.\nIch esse gerade. = Zrovna jím.   Ich bin fertig. = Jsem hotový / hotová.\nIch möchte Ruhe. = Chci klid.   Ich habe Angst. = Mám strach.   Keine Angst! = Neboj se!\nfragen = ptát se   auch = také   die Hand = ruka   langsam = pomalu\nder Schwanz = ocas   wedeln = vrtět   das Wildtier = divoké zvíře\nKein Problem! = To nevadí!   Ich schaue nur. = Jenom se dívám.\nPamatuj: nejdřív se zeptej. A „Nein“ znamená ne."
 		}
+	],
+	"wordlists": [
+		"deutsch_tiere",
+		"deutsch_darf_ich"
 	]
 }

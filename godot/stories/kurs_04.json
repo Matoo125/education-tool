@@ -1132,5 +1132,8 @@
 			"color": "#f4f1ea",
 			"description": "Regenjacke, blau: 34,50 €\nHandschuhe, Fleece (1 Paar): 8,50 €\nWanderschuhe, vegan (1 Paar), Lieferung am Freitag: 29,90 €\nZUSAMMEN (celkem): 72,90 €\nGEGEBEN (dáno): 80,00 €\nZURÜCK (vráceno): 7,10 €\nLieferadresse (adresa doručení): Mühlenstraße 8, Lindenberg"
 		}
+	],
+	"wordlists": [
+		"deutsch_kurs_04"
 	]
 }

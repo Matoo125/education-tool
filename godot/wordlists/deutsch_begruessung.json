@@ -1,0 +1,57 @@
+{
+	"title": "Deutsch: Begrüßen und Vorstellen",
+	"words": [
+		{
+			"word": "Hallo!",
+			"meaning": "Ahoj!"
+		},
+		{
+			"word": "Guten Morgen!",
+			"meaning": "Dobré ráno!"
+		},
+		{
+			"word": "Guten Tag!",
+			"meaning": "Dobrý den!"
+		},
+		{
+			"word": "Gute Nacht!",
+			"meaning": "Dobrou noc!"
+		},
+		{
+			"word": "Tschüss!",
+			"meaning": "Ahoj! (při loučení)"
+		},
+		{
+			"word": "Auf Wiedersehen!",
+			"meaning": "Na shledanou!"
+		},
+		{
+			"word": "Wie heißt du?",
+			"meaning": "Jak se jmenuješ?"
+		},
+		{
+			"word": "Ich heiße …",
+			"meaning": "Jmenuji se …"
+		},
+		{
+			"word": "Freut mich!",
+			"meaning": "Těší mě!"
+		},
+		{
+			"word": "Willkommen!",
+			"meaning": "Vítej!"
+		},
+		{
+			"word": "Wie geht's?",
+			"meaning": "Jak se máš?"
+		},
+		{
+			"word": "Danke!",
+			"meaning": "Děkuji!"
+		},
+		{
+			"word": "Bitte!",
+			"meaning": "Prosím!"
+		}
+	]
+}

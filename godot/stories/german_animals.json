@@ -1144,5 +1144,9 @@
 			"color": "#f2c14e",
 			"description": "Tiere (zvířata): der Hund = pes, die Katze = kočka, die Kuh = kráva, das Schaf = ovce, die Ente = kachna, das Huhn = slepice, die Eule = sova\nFarben (barvy): braun = hnědý, schwarz = černý, weiß = bílý, blau = modrý, rot = červený\ngroß = velký   klein = malý   nicht = ne (nicht groß = není velký)\nder Wald = les   das Haus = dům   das Wasser = voda   im Wald = v lese\nIch bin ... = Já jsem ...   Er ist ... = On je ...   Wo ist ...? = Kde je ...?\nJa = ano   Nein = ne"
 		}
+	],
+	"wordlists": [
+		"deutsch_tiere",
+		"deutsch_farben_und_orte"
 	]
 }

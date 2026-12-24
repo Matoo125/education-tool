@@ -1007,5 +1007,8 @@
 			"color": "#f4e9d0",
 			"description": "Jedna láhev ovesného mléka: eine Flasche Hafermilch."
 		}
+	],
+	"wordlists": [
+		"deutsch_markt"
 	]
 }

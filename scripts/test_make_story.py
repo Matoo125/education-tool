@@ -145,6 +145,72 @@ class Links(unittest.TestCase):
         self.assertEqual(tidied, {"pos": [0.0, 0.0], "opens": False, "lines": [{}]})
 
 
+class WordList(unittest.TestCase):
+    def test_vocabulary_is_normalized(self):
+        story = make_story.normalized({"vocabulary": [
+            {"word": " die Tafel ", "meaning": "tabule"}, {"word": ""}, {"meaning": "x"}, {"word": "lesen"}, "no"]})
+        self.assertEqual(story["vocabulary"], [{"word": "die Tafel", "meaning": "tabule"},
+                                               {"word": "lesen", "meaning": ""}])
+        self.assertEqual(make_story.normalized({})["vocabulary"], [])
+
+    def test_words_are_found_like_play_mode_finds_them(self):
+        words = [{"word": "die Tafel", "meaning": ""}, {"word": "Guten Morgen", "meaning": ""},
+                 {"word": "lesen", "meaning": ""}]
+        self.assertEqual(make_story.found_in("Guten Morgen! Das ist eine Tafel.", words), [0, 1])
+        self.assertEqual(make_story.found_in("Ich lese. „Lesen“!", words), [2])
+        self.assertEqual(make_story.found_in("Tafeln", words), [])
+
+    def test_notes_on_the_word_list(self):
+        story = sample()
+        self.assertEqual(make_story.word_notes(story), [])
+        story["vocabulary"] = [{"word": "Evaporation", "meaning": ""}, {"word": "der Zauberstab", "meaning": "wand"},
+                               {"word": "evaporation", "meaning": "x"}]
+        notes = make_story.word_notes(story)
+        self.assertIn('Word list: "Evaporation" has no meaning.', notes)
+        self.assertTrue(any("Zauberstab" in n and "never collect" in n for n in notes))
+        self.assertTrue(any("listed twice" in n for n in notes))
+        found, _ = make_story.check(story)
+        self.assertEqual(found, [], "notes on the word list don't stop a story from playing")
+
+    def test_shared_lists_give_their_words(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            (folder / "farben.json").write_text(json.dumps({"title": "Farben", "words": [
+                {"word": "rot", "meaning": "červená"}, {"word": "blau", "meaning": "modrá"}]}), encoding="utf-8")
+            story = make_story.normalized({"wordlists": ["farben", "farben", "nowhere", ""],
+                                           "vocabulary": [{"word": "Blau", "meaning": "x"}, {"word": "grün", "meaning": "zelená"}]})
+            self.assertEqual(story["wordlists"], ["farben", "nowhere"])
+            self.assertEqual([e["word"] for e in make_story.words_for(story, folder)], ["rot", "blau", "grün"])
+            inside = make_story.with_words_inside(story, folder)
+            self.assertEqual(inside["wordlists"], ["nowhere"])
+            self.assertEqual(len(inside["vocabulary"]), 3)
+            notes = make_story.word_notes(story, folder)
+            self.assertTrue(any('no shared list "nowhere"' in n for n in notes))
+            self.assertFalse(any('"rot"' in n for n in notes), "list words a story doesn't use are fine")
+
+    def test_every_built_in_list_is_valid_and_used(self):
+        used = set()
+        for path in (make_story.REPO / "godot" / "stories").glob("*.json"):
+            used.update(make_story.normalized(json.loads(path.read_text(encoding="utf-8")))["wordlists"])
+        for path in make_story.WORDLISTS.glob("*.json"):
+            words = make_story.load_list(path.stem)["words"]
+            self.assertGreaterEqual(len(words), 2, path.name)
+            self.assertTrue(all(e["meaning"] for e in words), path.name)
+            self.assertIn(path.stem, used, f"{path.name} isn't used by any story")
+
+    def test_a_link_carries_the_list_words(self):
+        story = make_story.normalized(json.loads((make_story.REPO / "godot/stories/kurs_01.json").read_text(encoding="utf-8")))
+        code = make_story.link_for(make_story.tidy(story)).split("#story=")[1]
+        linked = make_story.normalized(make_story.from_code(code))
+        self.assertEqual(linked["wordlists"], [])
+        self.assertEqual(linked["vocabulary"], make_story.load_list("deutsch_kurs_01")["words"])
+
+    def test_the_prompt_and_schema_ask_for_a_word_list(self):
+        self.assertIn("vocabulary", make_story.STORY_SCHEMA["properties"])
+        self.assertIn('"vocabulary"', make_story.system_prompt())
+
+
 class Generating(unittest.TestCase):
     def test_asks_again_with_the_problems_until_the_story_passes(self):
         broken = sample()

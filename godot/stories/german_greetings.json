@@ -788,5 +788,8 @@
 			"color": "#b9772e",
 			"description": "Teplý slaný preclík od Jonase. „Eine Brezel für dich“ znamená „preclík pro tebe“."
 		}
+	],
+	"wordlists": [
+		"deutsch_begruessung"
 	]
 }

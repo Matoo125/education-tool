@@ -1438,5 +1438,8 @@
 			"color": "#4bacc6",
 			"description": "Plechová pokladna na peníze (das Geld). Uvnitř je fünfzig Euro: fünf Scheine zu zehn Euro (pět bankovek po deseti eurech). Z nich budeš vracet peníze."
 		}
+	],
+	"wordlists": [
+		"deutsch_kurs_03"
 	]
 }

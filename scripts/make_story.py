@@ -25,6 +25,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 SAMPLE = REPO / "godot" / "stories" / "water_cycle.json"
+## Built-in word lists that stories can share (word_lists.gd).
+WORDLISTS = REPO / "godot" / "wordlists"
 
 DEFAULT_MODEL = "claude-opus-5-5"
 DEFAULT_SITE = "https://matoo125.github.io/education-tool/stories/"
@@ -132,6 +134,17 @@ def normalized(story):
         _text(item, "description")
         _text(item, "place")
         item["pos"] = _pos(item.get("pos"))
+    s["vocabulary"] = [
+        {"word": str(entry.get("word") or "").strip(), "meaning": str(entry.get("meaning") or "").strip()}
+        for entry in _list(s.get("vocabulary"))
+    ]
+    s["vocabulary"] = [entry for entry in s["vocabulary"] if entry["word"]]
+    lists = s.get("wordlists") if isinstance(s.get("wordlists"), list) else []
+    s["wordlists"] = []
+    for id in lists:
+        id = str(id).strip()
+        if id and id not in s["wordlists"]:
+            s["wordlists"].append(id)
     _text(s, "start_place")
     if s["places"] and s["start_place"] not in [p["id"] for p in s["places"]]:
         s["start_place"] = s["places"][0]["id"]
@@ -143,7 +156,8 @@ def tidy(value):
     """Drops empty text fields, so the file stays readable and Godot fills in
     its own defaults (an empty colour would not be one)."""
     if isinstance(value, dict):
-        return {k: tidy(v) for k, v in value.items() if v != "" and v is not None}
+        return {k: tidy(v) for k, v in value.items()
+                if v != "" and v is not None and not (k in ("wordlists", "vocabulary") and v == [])}
     if isinstance(value, list):
         return [tidy(v) for v in value]
     return value
@@ -231,6 +245,110 @@ def problems(story):
     if not has_ending:
         out.append("No choice ends the story.")
     return out
+
+
+# Word list (vocabulary.gd) -------------------------------------------------
+
+LEADING = {"der", "die", "das", "den", "dem", "des", "ein", "eine", "einen",
+           "the", "a", "an", "to", "le", "la", "les", "un", "une", "el", "los", "las"}
+PUNCTUATION = ".,;:!?¡¿\"'„“”‚‘’«»()[]{}…–—-/*"
+
+
+def _plain(text):
+    text = text.lower()
+    for c in PUNCTUATION:
+        text = text.replace(c, " ")
+    return " ".join(text.split())
+
+
+def _keys(word):
+    plain = _plain(word)
+    if not plain:
+        return []
+    parts = plain.split(" ", 1)
+    return [plain, parts[1]] if len(parts) == 2 and parts[0] in LEADING else [plain]
+
+
+def found_in(text, vocabulary):
+    """Indices of the entries that appear in text as whole words, as play mode finds them."""
+    plain = f" {_plain(text)} "
+    return [i for i, entry in enumerate(vocabulary)
+            if any(f" {key} " in plain for key in _keys(entry["word"]))]
+
+
+def read_text(story):
+    """Everything a student can read while playing: lines, choices and items."""
+    parts = []
+    for character in story["characters"]:
+        for line in character["lines"]:
+            parts.append(line["text"])
+            parts.extend(choice["text"] for choice in line["choices"])
+    for item in story["items"]:
+        parts.extend([item["name"], item["description"]])
+    return "\n".join(parts)
+
+
+def load_list(id, folder=None):
+    """The shared word list with this id as {title, words}, or None."""
+    path = (folder or WORDLISTS) / f"{id}.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if not isinstance(data, dict):
+        return None
+    words = normalized({"vocabulary": data.get("words")})["vocabulary"]
+    return {"title": str(data.get("title") or id), "words": words}
+
+
+def words_for(story, folder=None):
+    """The story's words: its lists' words in order, then its own, each word once."""
+    out, seen = [], set()
+    sources = [(load_list(id, folder) or {}).get("words", []) for id in story["wordlists"]]
+    for words in sources + [story["vocabulary"]]:
+        for entry in words:
+            if entry["word"].lower() not in seen:
+                seen.add(entry["word"].lower())
+                out.append(entry)
+    return out
+
+
+def with_words_inside(story, folder=None):
+    """The story carrying its lists' words itself, for a link that works anywhere."""
+    copy = json.loads(json.dumps(story))
+    copy["vocabulary"] = words_for(story, folder)
+    copy["wordlists"] = [id for id in story["wordlists"] if load_list(id, folder) is None]
+    return copy
+
+
+def word_notes(story, folder=None):
+    """Advice about the story's words. These don't stop a story from playing.
+
+    A shared list can hold words a story doesn't use, so only the story's own
+    words are checked against its text."""
+    notes = []
+    for id in story["wordlists"]:
+        if load_list(id, folder) is None:
+            notes.append(f'Word list: there is no shared list "{id}" in godot/wordlists.')
+    words = words_for(story, folder)
+    if not words:
+        return notes
+    own = story["vocabulary"]
+    met = set(found_in(read_text(story), own))
+    for i, entry in enumerate(own):
+        if i not in met:
+            notes.append(f'Word list: "{entry["word"]}" isn\'t in anything students read, so they never collect it.')
+    for entry in words:
+        if not entry["meaning"]:
+            notes.append(f'Word list: "{entry["word"]}" has no meaning.')
+    listed = [entry["word"].lower() for entry in own]
+    for word in sorted({w for w in listed if listed.count(w) > 1}):
+        notes.append(f'Word list: "{word}" is listed twice.')
+    if story["wordlists"] and not found_in(read_text(story), words):
+        notes.append("Word list: none of the shared lists' words appear in the story's text.")
+    if len([e for e in words if e["meaning"]]) < 2:
+        notes.append("Word list: the end-of-story quiz needs at least two words with meanings.")
+    return notes
 
 
 def layout_problems(story):
@@ -397,7 +515,9 @@ def from_code(code):
 
 
 def link_for(story, site=DEFAULT_SITE):
-    return site.rstrip("/") + "/#story=" + to_code(story)
+    """A link that plays the story; it carries the words of the story's word lists."""
+    story = normalized(story)
+    return site.rstrip("/") + "/#story=" + to_code(tidy(with_words_inside(story)))
 
 
 def slug(text):
@@ -478,6 +598,12 @@ rot 0). Indoors, the door back sits on a wall facing in (for size 16, a door at 
 - A character's "look" is "person" or an animal kind, for a talking animal. Give characters different colours.
 - "weather" is clear, cloudy or rain (outdoor places only). Colours are "#rrggbb"; leave a prop's colour \
 empty for its usual colour, and "ground" and "sky" empty for the usual grass and sky.
+- "vocabulary" is the story's word list: 8 to 15 words or short phrases the lesson teaches, each with its \
+"meaning". Students collect a word in their notebook when it appears in something they read (a line, a choice \
+or an item), and the game ends with a quiz on the list. So every word must appear, written the same way, in \
+the story's text. In a language lesson, "word" is in the language being learnt and "meaning" in the students' \
+own language; write nouns with their article ("die Tafel"), which also gives article questions. In other \
+lessons, "word" is a key term and "meaning" a short definition of it.
 - Use an empty string for any text field you don't need (conditions, effects, an item's place when a \
 character gives it).
 
@@ -560,6 +686,10 @@ STORY_SCHEMA = _object({
         "pos": _POS,
         "color": _STR,
         "description": _STR,
+    })},
+    "vocabulary": {"type": "array", "items": _object({
+        "word": _STR,
+        "meaning": _STR,
     })},
 })
 
@@ -651,6 +781,11 @@ def _ask(client, model, effort, messages):
 # Command line --------------------------------------------------------------
 
 def report(story, found, steps, log=print):
+    notes = word_notes(story)
+    if notes:
+        log(f"{len(notes)} note(s) on the word list:")
+        for note in notes:
+            log(f"  - {note}")
     if found:
         log(f"{len(found)} problem(s):")
         for problem in found:

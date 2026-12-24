@@ -1,0 +1,65 @@
+{
+	"title": "Deutsch: Die Schule",
+	"words": [
+		{
+			"word": "die Klasse",
+			"meaning": "třída"
+		},
+		{
+			"word": "die Lehrerin",
+			"meaning": "učitelka"
+		},
+		{
+			"word": "die Tafel",
+			"meaning": "tabule"
+		},
+		{
+			"word": "der Tisch",
+			"meaning": "stůl"
+		},
+		{
+			"word": "der Stift",
+			"meaning": "pero"
+		},
+		{
+			"word": "der Bleistift",
+			"meaning": "tužka"
+		},
+		{
+			"word": "das Heft",
+			"meaning": "sešit"
+		},
+		{
+			"word": "das Lineal",
+			"meaning": "pravítko"
+		},
+		{
+			"word": "das Federmäppchen",
+			"meaning": "penál"
+		},
+		{
+			"word": "Mathe",
+			"meaning": "matematika"
+		},
+		{
+			"word": "Kunst",
+			"meaning": "výtvarná výchova"
+		},
+		{
+			"word": "Musik",
+			"meaning": "hudební výchova"
+		},
+		{
+			"word": "links",
+			"meaning": "vlevo"
+		},
+		{
+			"word": "rechts",
+			"meaning": "vpravo"
+		},
+		{
+			"word": "Wie bitte?",
+			"meaning": "Prosím? (když jsi neslyšel/a)"
+		}
+	]
+}

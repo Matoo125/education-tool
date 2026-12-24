@@ -815,5 +815,8 @@
 			"color": "#6b4226",
 			"description": "Tabulka čokolády. Die Schokolade = čokoláda. Pro lidi dobrota, pro zvířata jed!"
 		}
+	],
+	"wordlists": [
+		"deutsch_futter"
 	]
 }

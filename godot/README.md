@@ -70,6 +70,14 @@ special headers.
   the lesson itself.
 - **Conditions** ("Only if they have" / "Not if they have") check items and
   facts, so people can say different things as the story goes on.
+- **Words** (on the Story page): tick shared word lists the story uses, and
+  add words of its own. Students collect a word in their notebook when they
+  read it in a line, a choice or an item, and the ending offers a quiz on the
+  words (meaning, word, and der/die/das for nouns written with their
+  article). "Save as shared list" turns the story's own words into a list
+  other stories can use; lists made this way are kept on the device and can
+  be edited there. Built-in lists live in `wordlists/` as
+  `{"title": "...", "words": [{"word": "...", "meaning": "..."}]}`.
 
 Students walk with WASD or the arrow keys, jump with Space, and press E (or
 Enter) to talk, pick things up, go through doors and sit on benches; moving,
@@ -81,6 +89,11 @@ around, pinch to zoom and tap to talk.
 Quiet lofi music plays during a story; the "Music" button at the top right switches
 between music with drums, without drums, and off. The choice holds for later
 stories until the app is closed.
+
+V (or the Words button) opens the student's word notebook. It is kept on the
+device, in the browser on the web, and gathers words across every story.
+Export saves it as a file and Import adds the words from such a file, so a
+student can take their words to another device or browser.
 
 The left panel lists problems to fix before playing, such as doors that lead
 nowhere or a story with no ending. Play tries the story straight from the
@@ -134,12 +147,16 @@ Stories are JSON (`stories/water_cycle.json` is a full example):
                              "choices": [{"text": "...", "next": 1, "requires": "", "unless": "",
                                           "gives": "", "takes": "", "sets": "quest", "ending": ""}]}]}],
   "items": [{"id": "notebook", "name": "Cloud notebook", "place": "library", "pos": [0, 0],
-             "description": "..."}]
+             "description": "..."}],
+  "wordlists": ["deutsch_kurs_01"],
+  "vocabulary": [{"word": "evaporation", "meaning": "..."}]
 }
 ```
 
 Positions are `[x, z]` in metres on the ground, with `z` towards the camera.
 `next` is a line index, or -1 to stop talking. Missing fields get defaults.
+`wordlists` names shared lists by file name; `vocabulary` holds the story's
+own words. A story link carries its lists' words, so it works on any device.
 
 ## Code
 
@@ -157,6 +174,8 @@ Positions are `[x, z]` in metres on the ground, with `z` towards the camera.
 | `scripts/touch_stick.gd`, `jump_button.gd` | The on-screen joystick and Jump button for tablets |
 | `scripts/drifter.gd`, `rain.gd`, `shaders/water.gdshader` | Clouds, rain and water |
 | `scripts/animals.gd`, `animal.gd` | Animal models, and how they wander and react |
+| `scripts/vocabulary.gd`, `word_lists.gd` | Finding words in text, quizzes, the student's notebook; shared word lists |
+| `scripts/quiz_panel.gd`, `notebook_panel.gd`, `text_files.gd` | The quiz and notebook screens; exporting and importing the notebook |
 
 ## Tests
 
