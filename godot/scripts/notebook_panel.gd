@@ -6,6 +6,8 @@ extends PanelContainer
 signal closed
 ## The student wants a quiz over every word in the notebook.
 signal practise
+## The student wants to review the words that are due.
+signal review
 ## The student wants to save the notebook as a file, to take it elsewhere.
 signal export_requested
 ## The student wants to add the words from a saved notebook.
@@ -15,6 +17,8 @@ signal import_requested
 var touch := false
 var list: VBoxContainer
 var scroll: ScrollContainer
+var due_label: Label
+var review_button: Button
 var practise_button: Button
 var close_button: Button
 var export_button: Button
@@ -34,6 +38,15 @@ func _init() -> void:
 	heading.theme_type_variation = "HeaderLabel"
 	heading.add_theme_font_size_override("font_size", 30)
 	box.add_child(heading)
+	var due_row := HBoxContainer.new()
+	due_row.add_theme_constant_override("separation", 12)
+	box.add_child(due_row)
+	due_label = Label.new()
+	due_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	due_row.add_child(due_label)
+	review_button = _button("Review", func(): review.emit())
+	review_button.theme_type_variation = "AccentButton"
+	due_row.add_child(review_button)
 	scroll = ScrollContainer.new()
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	scroll.custom_minimum_size = Vector2(600, 420)
@@ -74,8 +87,11 @@ func _init() -> void:
 
 
 ## `met` is this story's words met so far ([{word, meaning}]); `others` is
-## [{story, words}] for the other stories in the notebook.
-func show_words(met: Array, others: Array, can_practise: bool) -> void:
+## [{story, words}] for the other stories in the notebook. `due` is how many
+## words are waiting for a review.
+func show_words(met: Array, others: Array, can_practise: bool, due := 0) -> void:
+	due_label.text = "1 word is due today" if due == 1 else "%d words are due today" % due
+	due_label.get_parent().visible = due > 0 and can_practise
 	for child in list.get_children():
 		list.remove_child(child)
 		child.queue_free()
@@ -90,7 +106,7 @@ func show_words(met: Array, others: Array, can_practise: bool) -> void:
 			_word(entry)
 	practise_button.visible = can_practise
 	export_button.disabled = met.is_empty() and others.is_empty()
-	for button in [practise_button, close_button, export_button, import_button]:
+	for button in [review_button, practise_button, close_button, export_button, import_button]:
 		button.custom_minimum_size = Vector2(150, 64) if touch else Vector2.ZERO
 	scroll.scroll_vertical = 0
 

@@ -122,10 +122,16 @@ static func _question(vocabulary: Array, i: int, rng: RandomNumberGenerator) -> 
 
 
 ## The other entries' values for `key`, without repeats or the right answer.
+## Entries that would also be right are left out: the same word from another
+## story, or another word with the same meaning.
 static func _others(vocabulary: Array, i: int, key: String, right: String) -> Array:
 	var out := []
+	var asked := "word" if key == "meaning" else "meaning"
+	var given: String = vocabulary[i][asked].strip_edges().to_lower()
 	for j in vocabulary.size():
 		if j == i or not _usable(vocabulary[j]):
+			continue
+		if vocabulary[j][asked].strip_edges().to_lower() == given:
 			continue
 		var value: String = vocabulary[j][key].strip_edges()
 		if value.to_lower() != right.to_lower() and not out.has(value):
@@ -142,11 +148,17 @@ static func _shuffle(list: Array, rng: RandomNumberGenerator) -> void:
 
 
 ## The words a student has met, from every story they played, kept on the
-## device. Each entry is {word, meaning, story, right, wrong}: right and wrong
-## count quiz answers, so the notebook can show which words need practice.
+## device. Each entry is {word, meaning, story, right, wrong, step, due}: right
+## and wrong count quiz answers, so the notebook can show which words need
+## practice. `due` is the day to review the word (see today()), and `step` is
+## how many reviews in a row went well; each one makes the next wait longer.
 class Notebook:
 	extends RefCounted
 	const PATH := "user://notebook.json"
+	## Days until the next review, by step. A wrong answer goes back to step 0.
+	const WAITS := [1, 3, 7, 14, 30, 60]
+	## Words in one review, so a long break doesn't end in an endless quiz.
+	const REVIEW_LENGTH := 10
 
 	var path: String
 	var entries: Array = []
@@ -160,7 +172,12 @@ class Notebook:
 		if FileAccess.file_exists(path):
 			entries = Notebook.parse(FileAccess.get_file_as_string(path))
 
-	## The words in notebook text, or [] when it isn't a notebook.
+	## Today's date on this device, as a number of days.
+	static func today() -> int:
+		return floori(Time.get_unix_time_from_datetime_dict(Time.get_date_dict_from_system()) / 86400.0)
+
+	## The words in notebook text, or [] when it isn't a notebook. Words from
+	## before there were reviews have no `due` day, so they are due right away.
 	static func parse(text: String) -> Array:
 		var out := []
 		var json := JSON.new()
@@ -172,6 +189,9 @@ class Notebook:
 					"word": str(entry["word"]).strip_edges(), "meaning": str(entry.get("meaning", "")),
 					"story": str(entry.get("story", "")),
 					"right": maxi(0, int(entry.get("right", 0))), "wrong": maxi(0, int(entry.get("wrong", 0))),
+					"step": clampi(int(entry.get("step", 0)), 0, WAITS.size() - 1),
+					# Never further off than the longest wait, in case a clock was wrong.
+					"due": clampi(int(entry.get("due", 0)), 0, today() + WAITS[-1]),
 				})
 		return out
 
@@ -180,8 +200,9 @@ class Notebook:
 		return JSON.stringify({"notebook": "Educore Stories", "words": entries}, "\t") + "\n"
 
 	## Adds the words of an exported notebook to this one. Words already here
-	## keep the higher quiz counts. Returns how many words were new, or -1 if
-	## the text isn't a notebook.
+	## keep the higher quiz counts, and the review day of the notebook where
+	## they were practised more. Returns how many words were new, or -1 if the
+	## text isn't a notebook.
 	func merge(text: String) -> int:
 		var json := JSON.new()
 		if json.parse(text) != OK or not json.data is Dictionary or not json.data.get("words") is Array:
@@ -193,6 +214,9 @@ class Notebook:
 				entries.append(entry)
 				added += 1
 			else:
+				if entry["right"] + entry["wrong"] > entries[i]["right"] + entries[i]["wrong"]:
+					entries[i]["step"] = entry["step"]
+					entries[i]["due"] = entry["due"]
 				entries[i]["right"] = maxi(entries[i]["right"], entry["right"])
 				entries[i]["wrong"] = maxi(entries[i]["wrong"], entry["wrong"])
 				if entries[i]["meaning"] == "":
@@ -210,19 +234,67 @@ class Notebook:
 				return i
 		return -1
 
-	## Adds a word met in `story`. Returns true if it's new to the notebook.
-	func add(word: String, meaning: String, story: String) -> bool:
+	## Adds a word met in `story`, to review from the next day on. Returns true
+	## if it's new to the notebook. A word already known from another story
+	## keeps its review day.
+	func add(word: String, meaning: String, story: String, day := today()) -> bool:
 		var i := find(word, story)
 		if i >= 0:
 			entries[i]["meaning"] = meaning
 			return false
-		entries.append({"word": word, "meaning": meaning, "story": story, "right": 0, "wrong": 0})
+		var entry := {"word": word, "meaning": meaning, "story": story, "right": 0, "wrong": 0,
+				"step": 0, "due": day + WAITS[0]}
+		for known in _copies(entry):
+			entry["step"] = known["step"]
+			entry["due"] = known["due"]
+			break
+		entries.append(entry)
 		return true
 
-	func record(word: String, story: String, correct: bool) -> void:
+	## Counts a quiz answer and picks the next review day. A right answer only
+	## moves a word on when it was due: practising it five times in one day
+	## isn't the same as still knowing it a week later.
+	func record(word: String, story: String, correct: bool, day := today()) -> void:
 		var i := find(word, story)
-		if i >= 0:
-			entries[i]["right" if correct else "wrong"] += 1
+		if i < 0:
+			return
+		entries[i]["right" if correct else "wrong"] += 1
+		var copies := _copies(entries[i])
+		var step: int = entries[i]["step"]
+		if not correct:
+			step = 0
+		elif copies.any(func(e): return e["due"] <= day):
+			step = mini(step + 1, WAITS.size() - 1)
+		else:
+			return
+		for entry in copies:
+			entry["step"] = step
+			entry["due"] = day + WAITS[step]
+
+	## The entries for the same word with the same meaning, from any story.
+	func _copies(entry: Dictionary) -> Array:
+		return entries.filter(func(e): return e["word"] == entry["word"] and e["meaning"] == entry["meaning"])
+
+	## The indices of the words to review, longest overdue first. A word met in
+	## several stories is there once.
+	func due(day := today()) -> Array[int]:
+		var out: Array[int] = []
+		var seen := {}
+		for i in entries.size():
+			var key := [entries[i]["word"], entries[i]["meaning"]]
+			if entries[i]["due"] > day or seen.has(key) or entries[i]["meaning"].strip_edges() == "":
+				continue
+			seen[key] = true
+			out.append(i)
+		out.sort_custom(func(a, b): return [entries[a]["due"], a] < [entries[b]["due"], b])
+		return out
+
+	## A quiz over the words that are due, at most REVIEW_LENGTH of them.
+	func review(rng: RandomNumberGenerator, day := today()) -> Array:
+		var indices := due(day).slice(0, REVIEW_LENGTH)
+		if indices.is_empty():
+			return []
+		return load("res://scripts/vocabulary.gd").make_quiz(as_vocabulary(), REVIEW_LENGTH, rng, indices)
 
 	## The stories in the notebook, in the order their first word was added.
 	func stories() -> Array:

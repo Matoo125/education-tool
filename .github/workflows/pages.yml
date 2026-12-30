@@ -62,10 +62,18 @@ jobs:
           unzip -q "Godot_v${GODOT}_export_templates.tpz"
           mv templates/* "$templates/"
 
+      - name: Test Educore Stories
+        run: |
+          godot --headless --path godot --import
+          set -o pipefail
+          godot --headless --path godot -s res://tests/run_tests.gd 2>&1 | tee "$RUNNER_TEMP/godot_tests.log"
+          # A script error stops a test early without failing it, so look for those too.
+          if grep -E "SCRIPT ERROR|Parse Error" "$RUNNER_TEMP/godot_tests.log"; then exit 1; fi
+          grep -q " checks, 0 failed" "$RUNNER_TEMP/godot_tests.log"
+
       - name: Export Educore Stories for the web
         run: |
           mkdir -p _site/stories
-          godot --headless --path godot --import
           godot --headless --path godot --export-release Web "$PWD/_site/stories/index.html"
 
       - name: Upload Pages artifact
