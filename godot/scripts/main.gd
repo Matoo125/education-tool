@@ -16,6 +16,7 @@ const CameraRig = preload("res://scripts/camera_rig.gd")
 const PlayMode = preload("res://scripts/play_mode.gd")
 const StoryEditor = preload("res://scripts/editor_mode.gd")
 const StoryFiles = preload("res://scripts/story_files.gd")
+const ReviewMode = preload("res://scripts/review_mode.gd")
 
 const SAMPLE := "res://stories/water_cycle.json"
 
@@ -118,6 +119,9 @@ func _show_menu() -> void:
 	tagline.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	box.add_child(tagline)
 	box.add_child(_menu_button("Play the sample story", _play_sample, true))
+	var due := ReviewMode.due_count()
+	if due > 0:
+		box.add_child(_menu_button("Review your words (%d due today)" % due, _review))
 	var draft := StoryFiles.load_draft()
 	if not draft.is_empty():
 		box.add_child(_menu_button("Continue editing \"%s\"" % draft["title"], func(): _edit(draft, "")))
@@ -230,6 +234,12 @@ func _play(story: Dictionary) -> void:
 	play.setup(story, "Menu")
 	play.exited.connect(_show_menu, CONNECT_DEFERRED)
 	_set_screen(play)
+
+
+func _review() -> void:
+	var review := ReviewMode.new()
+	review.exited.connect(_show_menu, CONNECT_DEFERRED)
+	_set_screen(review)
 
 
 func _edit(story: Dictionary, file_path: String) -> void:

@@ -18,6 +18,8 @@ var questions: Array = []
 var current := 0
 var score := 0
 var missed: Array = []
+## Shown under the score when every answer was right.
+var praise := "Every word is in your notebook. Press Words any time to look at them again."
 var _answered := false
 
 var heading: Label
@@ -152,7 +154,7 @@ func _show_score() -> void:
 		prompt.text = "You got %d of %d right." % [score, total]
 	feedback.theme_type_variation = "MutedLabel"
 	if missed.is_empty():
-		feedback.text = "Every word is in your notebook. Press Words any time to look at them again."
+		feedback.text = praise
 	else:
 		var lines := ["Words to practise:"]
 		for q in questions:

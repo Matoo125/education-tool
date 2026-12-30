@@ -12,6 +12,7 @@ const Controls = preload("res://scripts/controls.gd")
 const PlayMode = preload("res://scripts/play_mode.gd")
 const StoryEditor = preload("res://scripts/editor_mode.gd")
 const Vocabulary = preload("res://scripts/vocabulary.gd")
+const ReviewMode = preload("res://scripts/review_mode.gd")
 const WordLists = preload("res://scripts/word_lists.gd")
 
 const SAMPLE := "res://stories/water_cycle.json"
@@ -58,6 +59,9 @@ func _run() -> void:
 		"test_notebook_keeps_words",
 		"test_shared_word_lists",
 		"test_notebook_export_and_import",
+		"test_words_come_back_when_due",
+		"test_words_shared_by_stories_are_reviewed_once",
+		"test_quiz_has_one_right_answer",
 	]:
 		current = test
 		call(test)
@@ -79,6 +83,8 @@ func _run() -> void:
 	await test_sitting_on_benches()
 	current = "test_play_mode_words_and_quiz"
 	await test_play_mode_words_and_quiz()
+	current = "test_review_from_the_menu_and_notebook"
+	await test_review_from_the_menu_and_notebook()
 	current = "test_editor_vocabulary_table"
 	await test_editor_vocabulary_table()
 	current = "test_play_mode_with_a_shared_list"
@@ -1134,6 +1140,115 @@ func test_notebook_export_and_import() -> void:
 	check(not play.notebook_panel.export_button.disabled, "with words, the notebook can be exported")
 	play.queue_free()
 	await process_frame
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
+
+
+func test_words_come_back_when_due() -> void:
+	var book = Vocabulary.Notebook.new("user://test_notebook_none.json")
+	book.add("lesen", "číst", "Kurs 1", 100)
+	check(book.due(100).is_empty() and book.due(101) == [0], "a new word is due the next day")
+	book.record("lesen", "Kurs 1", true, 100)
+	check(book.due(101) == [0], "practising before a word is due doesn't put it off")
+	var day := 101
+	for wait in [3, 7, 14, 30, 60, 60]:
+		book.record("lesen", "Kurs 1", true, day)
+		check(book.due(day + wait - 1).is_empty() and book.due(day + wait) == [0], "a known word waits %d days" % wait)
+		day += wait
+	book.record("lesen", "Kurs 1", false, day)
+	check(book.entries[0]["step"] == 0 and book.due(day + 1) == [0], "a wrong answer brings it back the next day")
+
+	var old := Vocabulary.Notebook.parse("{\"words\": [{\"word\": \"lesen\", \"meaning\": \"číst\", \"story\": \"Kurs 1\"}]}")
+	check(old[0]["due"] <= Vocabulary.Notebook.today(), "words from an older notebook are due right away")
+
+	var other = Vocabulary.Notebook.new("user://test_notebook_none.json")
+	other.merge(book.to_text())
+	check(other.entries[0]["step"] == 0 and other.entries[0]["due"] == book.entries[0]["due"], "the review day is exported and imported")
+	other.record("lesen", "Kurs 1", true, day + 1)
+	book.merge(other.to_text())
+	check(book.entries[0]["due"] == day + 4, "importing keeps the review day of the notebook practised more")
+
+	var many = Vocabulary.Notebook.new("user://test_notebook_none.json")
+	for n in 15:
+		many.add("Wort %d" % n, "slovo %d" % n, "Kurs 1", 100 - n)
+	var quiz: Array = many.review(RandomNumberGenerator.new(), 200)
+	check(quiz.size() == 10 and quiz.all(func(q): return q["entry"] >= 5), "a review is short and starts with the longest overdue")
+
+
+func test_words_shared_by_stories_are_reviewed_once() -> void:
+	var book = Vocabulary.Notebook.new("user://test_notebook_none.json")
+	book.add("der Hund", "pes", "Kurs 1", 100)
+	book.add("der Hund", "pes", "Tiere", 100)
+	book.add("die Tafel", "", "Tiere", 100)
+	check(book.due(101) == [0], "the same word is due once, and words without a meaning never")
+	book.record("der Hund", "Kurs 1", true, 101)
+	check(book.due(103).is_empty(), "reviewing it counts for every story")
+	book.add("der Hund", "pes", "Kurs 2", 102)
+	check(book.due(103).is_empty(), "meeting a known word again keeps its review day")
+
+
+func test_quiz_has_one_right_answer() -> void:
+	var rng := RandomNumberGenerator.new()
+	var list := [{"word": "Hallo", "meaning": "ahoj"}, {"word": "Servus", "meaning": "ahoj"},
+			{"word": "lesen", "meaning": "číst"}, {"word": "Lesen", "meaning": "čtení"}]
+	for n in 40:
+		for q in Vocabulary.make_quiz(list, 4, rng):
+			if q["kind"] == "word" and q["meaning"] == "ahoj":
+				check(not (q["options"].has("Hallo") and q["options"].has("Servus")), "words with the same meaning aren't offered together")
+			elif q["kind"] == "meaning" and q["word"].to_lower() == "lesen":
+				check(not (q["options"].has("číst") and q["options"].has("čtení")), "two meanings of a word aren't offered together")
+
+
+func test_review_from_the_menu_and_notebook() -> void:
+	DirAccess.remove_absolute(TEST_NOTEBOOK)
+	check(ReviewMode.due_count() == 0, "with no words, nothing is due")
+	var today: int = Vocabulary.Notebook.today()
+	var book = Vocabulary.Notebook.new(TEST_NOTEBOOK)
+	book.add("lesen", "číst", "Kurs 1", today - 5)
+	book.add("malen", "malovat", "Kurs 2", today - 5)
+	book.add("singen", "zpívat", "Kurs 2", today)
+	book.save()
+	check(ReviewMode.due_count() == 2, "the menu counts the words due today")
+
+	var review = ReviewMode.new()
+	var left := [false]
+	review.exited.connect(func(): left[0] = true)
+	root.add_child(review)
+	await _frames(2)
+	var quiz = review.quiz_panel
+	check(quiz.questions.size() == 2, "the review asks the words that are due")
+	quiz.pick((quiz.questions[0]["answer"] + 1) % quiz.questions[0]["options"].size())
+	quiz.next()
+	quiz.pick(quiz.questions[1]["answer"])
+	quiz.next()
+	check(ReviewMode.due_count() == 0, "the answers are saved, and nothing is due any more")
+	quiz.buttons.get_child(0).pressed.emit()
+	check(quiz.questions.size() == 1 and not quiz.finished(), "missed words can be practised again")
+	_key(KEY_ESCAPE)
+	await _frames(1)
+	check(left[0], "Escape leaves the review")
+	left[0] = false
+	review.menu_button.pressed.emit()
+	check(left[0], "and so does the Menu button")
+	review.queue_free()
+
+	book = Vocabulary.Notebook.new(TEST_NOTEBOOK)
+	book.entries[0]["due"] = today
+	book.save()
+	var play = PlayMode.new()
+	play.setup(no_words_story())
+	root.add_child(play)
+	await _frames(3)
+	play._close_card()
+	play._open_notebook()
+	check(play.notebook_panel.review_button.is_visible_in_tree() and play.notebook_panel.due_label.text.begins_with("1 word is"),
+			"the notebook says how many words are due")
+	play.notebook_panel.review_button.pressed.emit()
+	check(play.quiz_panel.visible and play.quiz_panel.questions.size() == 1, "and starts the review")
+	play.quiz_panel.pick(play.quiz_panel.questions[0]["answer"])
+	play._open_notebook()
+	check(not play.notebook_panel.review_button.is_visible_in_tree(), "once nothing is due, the button goes away")
+	play.queue_free()
+	await _frames(1)
 	DirAccess.remove_absolute(TEST_NOTEBOOK)
 
 

@@ -95,6 +95,12 @@ device, in the browser on the web, and gathers words across every story.
 Export saves it as a file and Import adds the words from such a file, so a
 student can take their words to another device or browser.
 
+Words come back for review: a new word the next day, then after 3, 7, 14, 30
+and 60 days as long as the student still knows it. A wrong answer brings it
+back the next day. When words are due, the menu and the notebook offer a short
+review (up to ten words, from every story). Extra practice on the same day
+doesn't put a review off.
+
 The left panel lists problems to fix before playing, such as doors that lead
 nowhere or a story with no ending. Play tries the story straight from the
 editor.
@@ -175,6 +181,7 @@ own words. A story link carries its lists' words, so it works on any device.
 | `scripts/drifter.gd`, `rain.gd`, `shaders/water.gdshader` | Clouds, rain and water |
 | `scripts/animals.gd`, `animal.gd` | Animal models, and how they wander and react |
 | `scripts/vocabulary.gd`, `word_lists.gd` | Finding words in text, quizzes, the student's notebook; shared word lists |
+| `scripts/review_mode.gd` | The review of due words, opened from the menu |
 | `scripts/quiz_panel.gd`, `notebook_panel.gd`, `text_files.gd` | The quiz and notebook screens; exporting and importing the notebook |
 
 ## Tests
@@ -184,4 +191,5 @@ godot --headless --path godot -s res://tests/run_tests.gd
 ```
 
 They check the story logic, a full walkthrough of the sample, building every
-place, and drive play mode and the editor without a window.
+place, and drive play mode and the editor without a window. CI runs them on
+every push, and before the web version is published.

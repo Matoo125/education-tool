@@ -433,7 +433,7 @@ func _open_notebook() -> void:
 	for title in notebook.stories():
 		if title != story["title"]:
 			others.append({"story": title, "words": notebook.in_story(title)})
-	notebook_panel.show_words(here, others, _quiz_ready(notebook.as_vocabulary()))
+	notebook_panel.show_words(here, others, _quiz_ready(notebook.as_vocabulary()), notebook.due().size())
 	notebook_panel.show_status("")
 	_open_sheet(notebook_panel)
 
@@ -461,7 +461,15 @@ func _quiz_ready(vocabulary: Array) -> bool:
 ## A quiz over `vocabulary`; with `only`, over those entries (indices); the
 ## `prefer` entries are asked first.
 func _start_quiz(vocabulary: Array, only: Array = [], title := "Word quiz", prefer: Array = []) -> void:
-	var questions := Vocabulary.make_quiz(vocabulary, QUIZ_LENGTH, _rng, only, prefer)
+	_ask(Vocabulary.make_quiz(vocabulary, QUIZ_LENGTH, _rng, only, prefer), vocabulary, title)
+
+
+## A quiz over the words due for review, from every story.
+func _start_review() -> void:
+	_ask(notebook.review(_rng), notebook.as_vocabulary(), "Words due today")
+
+
+func _ask(questions: Array, vocabulary: Array, title: String) -> void:
 	if questions.is_empty():
 		return
 	_quiz_vocabulary = vocabulary
@@ -649,6 +657,7 @@ func _build_hud() -> void:
 	notebook_files.failed.connect(func(message): notebook_panel.show_status(message, false))
 	add_child(notebook_files)
 	notebook_panel.practise.connect(func(): _start_quiz(notebook.as_vocabulary(), [], "Practise your words"))
+	notebook_panel.review.connect(_start_review)
 	sheet_center.add_child(notebook_panel)
 	quiz_panel = QuizPanel.new()
 	quiz_panel.answered.connect(_on_quiz_answer)
