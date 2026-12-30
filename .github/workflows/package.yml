@@ -54,6 +54,9 @@ jobs:
     runs-on: windows-latest
     if: github.ref == 'refs/heads/main'
     needs: Test-Linux
+    # Creating a release needs more than the read-only token forks get.
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: ilammy/msvc-dev-cmd@v1
