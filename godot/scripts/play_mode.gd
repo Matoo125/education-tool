@@ -17,6 +17,7 @@ const WordLists = preload("res://scripts/word_lists.gd")
 const QuizPanel = preload("res://scripts/quiz_panel.gd")
 const NotebookPanel = preload("res://scripts/notebook_panel.gd")
 const TextFiles = preload("res://scripts/text_files.gd")
+const Speech = preload("res://scripts/speech.gd")
 ## Questions in a word quiz.
 const QUIZ_LENGTH := 6
 ## Prop kinds students can't stand in; a jump into them puts the student back.
@@ -30,6 +31,8 @@ const MUSIC: Array[String] = [
 ## What the music button switches between, in order.
 const MUSIC_MODES: Array[String] = ["on", "no drums", "off"]
 const MUSIC_VOLUME_DB := -12.0
+## The music while someone speaks.
+const QUIET_MUSIC_DB := -26.0
 
 ## True on phones and tablets, and anywhere once the screen has been touched.
 ## Kept between stories, so the joystick stays after "Play again".
@@ -58,6 +61,8 @@ var prompt: Button
 var exit_button: Button
 var music: AudioStreamPlayer
 var music_button: Button
+## Plays the recorded lines and words.
+var speech
 var song := ""
 var stick: Control
 var jump_button: Control
@@ -102,6 +107,11 @@ func _ready() -> void:
 	player.rig = rig
 	player.seat_changed.connect(_update_prompt)
 	player.splashed.connect(_toast.bind("Splash! The water is too deep."))
+	speech = Speech.new()
+	speech.started.connect(func(): music.volume_db = QUIET_MUSIC_DB)
+	speech.stopped.connect(func(): music.volume_db = MUSIC_VOLUME_DB)
+	speech.failed.connect(_toast.bind("Couldn't load the recording."))
+	add_child(speech)
 	_build_hud()
 	_start_music()
 	if touch:
@@ -193,6 +203,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 		return
 	if dialogue.visible:
+		if event.is_action_pressed("listen"):
+			get_viewport().set_input_as_handled()
+			_listen()
+			return
 		# Space jumps, but in a conversation it still moves the talk on.
 		if event is InputEventKey and event.pressed and not event.echo and event.keycode >= KEY_1 and event.keycode <= KEY_9:
 			dialogue.pick(event.keycode - KEY_1)
@@ -254,7 +268,16 @@ func _say(index: int) -> void:
 	for option in options:
 		said += "\n" + option["text"]
 	_meet(said)
-	dialogue.show_line(speaking["name"], Color(speaking["color"]), speaking["lines"][index]["text"], options)
+	var text: String = speaking["lines"][index]["text"]
+	speech.stop()
+	speech.prepare(speaking["name"], text)
+	dialogue.show_line(speaking["name"], Color(speaking["color"]), text, options, Speech.has_clip(speaking["name"], text))
+
+
+## Says the line on screen, if it was recorded.
+func _listen() -> void:
+	if not speaking.is_empty():
+		speech.say(speaking["name"], speaking["lines"][line]["text"])
 
 
 func _on_chosen(index: int) -> void:
@@ -274,6 +297,7 @@ func _on_chosen(index: int) -> void:
 
 
 func _end_talk() -> void:
+	speech.stop()
 	dialogue.close()
 	var node = place_node.get_meta("entities").get("character:" + str(speaking.get("id", "")))
 	if node:
@@ -497,6 +521,7 @@ func _open_sheet(panel: Control) -> void:
 
 ## Closes the notebook or quiz: back to the ending if the story is over.
 func _close_sheet() -> void:
+	speech.stop()
 	sheet.visible = false
 	if state.ending != "":
 		_show_ending()
@@ -597,6 +622,7 @@ func _build_hud() -> void:
 	dialogue = DialogueBox.new()
 	dialogue.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	dialogue.chosen.connect(_on_chosen)
+	dialogue.listen.connect(_listen)
 	bottom.add_child(dialogue)
 
 	var toast_margin := MarginContainer.new()
@@ -647,6 +673,7 @@ func _build_hud() -> void:
 	sheet_center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	sheet.add_child(sheet_center)
 	notebook_panel = NotebookPanel.new()
+	notebook_panel.speech = speech
 	notebook_panel.closed.connect(_close_sheet)
 	notebook_panel.export_requested.connect(_export_notebook)
 	notebook_panel.import_requested.connect(func(): notebook_files.ask_open())
@@ -660,6 +687,7 @@ func _build_hud() -> void:
 	notebook_panel.review.connect(_start_review)
 	sheet_center.add_child(notebook_panel)
 	quiz_panel = QuizPanel.new()
+	quiz_panel.speech = speech
 	quiz_panel.answered.connect(_on_quiz_answer)
 	quiz_panel.done.connect(_close_sheet)
 	quiz_panel.practise.connect(func(entries: Array): _start_quiz(_quiz_vocabulary, entries, "Practise again"))

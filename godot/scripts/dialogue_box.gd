@@ -4,8 +4,12 @@ extends PanelContainer
 ## On a touch screen, tapping the box does what the interact key does.
 
 signal chosen(index: int)
+## The student wants to hear the line.
+signal listen
 
 var speaker: Label
+## Shown when the line has a recording.
+var listen_button: Button
 var body: RichTextLabel
 var options: VBoxContainer
 ## Set by play mode on touch screens: makes the choices bigger to tap.
@@ -23,7 +27,15 @@ func _init() -> void:
 	add_child(box)
 	speaker = Label.new()
 	speaker.theme_type_variation = "HeaderLabel"
-	box.add_child(speaker)
+	speaker.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var head := HBoxContainer.new()
+	box.add_child(head)
+	head.add_child(speaker)
+	listen_button = Button.new()
+	listen_button.focus_mode = Control.FOCUS_NONE
+	listen_button.visible = false
+	listen_button.pressed.connect(func(): listen.emit())
+	head.add_child(listen_button)
 	body = RichTextLabel.new()
 	body.fit_content = true
 	body.scroll_active = false
@@ -37,8 +49,12 @@ func _init() -> void:
 
 
 ## `choices` is [{index, text}]; a choice with index -1 ends the conversation.
-func show_line(who: String, color: Color, text: String, choices: Array) -> void:
+## `can_listen` shows the Listen button.
+func show_line(who: String, color: Color, text: String, choices: Array, can_listen := false) -> void:
 	visible = true
+	listen_button.visible = can_listen
+	listen_button.text = "Listen" if touch else "L   Listen"
+	listen_button.custom_minimum_size = Vector2(140, 56) if touch else Vector2.ZERO
 	speaker.text = who
 	speaker.add_theme_color_override("font_color", color.darkened(0.3))
 	body.text = text

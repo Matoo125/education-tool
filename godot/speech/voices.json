@@ -1,0 +1,9 @@
+{
+	"Words": {"voice_id": "", "about": "Reads the vocabulary: a clear, calm adult, standard German"},
+	"Lena": {"voice_id": "", "about": "A girl of about ten, friendly and quick"},
+	"Paul": {"voice_id": "", "about": "Lena's brother, six, excited"},
+	"Sofia": {"voice_id": "", "about": "A girl of about ten, from Italy"},
+	"Frau Winter": {"voice_id": "", "about": "An older neighbour, warm"},
+	"Frau Brandt": {"voice_id": "", "about": "The librarian, middle-aged, kind"},
+	"Herr Schulz": {"voice_id": "", "about": "The teacher, middle-aged, patient and clear"}
+}

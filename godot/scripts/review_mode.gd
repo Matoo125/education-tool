@@ -5,6 +5,7 @@ extends Node
 const Vocabulary = preload("res://scripts/vocabulary.gd")
 const QuizPanel = preload("res://scripts/quiz_panel.gd")
 const PlayMode = preload("res://scripts/play_mode.gd")
+const Speech = preload("res://scripts/speech.gd")
 
 signal exited
 
@@ -36,6 +37,8 @@ func _ready() -> void:
 	background.add_child(center)
 	quiz_panel = QuizPanel.new()
 	quiz_panel.touch = PlayMode.touch
+	quiz_panel.speech = Speech.new()
+	add_child(quiz_panel.speech)
 	quiz_panel.praise = "Each word comes back in a few days, and later each time you still know it."
 	quiz_panel.answered.connect(_on_answer)
 	quiz_panel.done.connect(func(): exited.emit())

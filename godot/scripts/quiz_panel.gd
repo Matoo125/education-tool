@@ -14,6 +14,8 @@ signal practise(entries: Array)
 
 ## Set by play mode on touch screens: bigger buttons.
 var touch := false
+## Plays recorded words; set by whoever shows the quiz.
+var speech
 var questions: Array = []
 var current := 0
 var score := 0
@@ -131,6 +133,12 @@ func pick(n: int) -> void:
 	answered.emit(q["entry"], correct)
 	var last := current == questions.size() - 1
 	_set_buttons([["See your score" if last else "Next", next]])
+	# Only now: before the answer, hearing the word could give it away.
+	var listen: Button = speech.word_button(q["word"]) if speech else null
+	if listen:
+		listen.custom_minimum_size = buttons.get_child(0).custom_minimum_size
+		buttons.add_child(listen)
+		buttons.move_child(listen, 0)
 
 
 func next() -> void:

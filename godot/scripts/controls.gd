@@ -9,6 +9,7 @@ const KEYS := {
 	"interact": [KEY_E, KEY_ENTER],
 	"jump": [KEY_SPACE],
 	"notebook": [KEY_V],
+	"listen": [KEY_L],
 }
 ## Gamepad buttons for actions that have one.
 const BUTTONS := {

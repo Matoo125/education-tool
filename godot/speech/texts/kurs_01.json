@@ -1,0 +1,245 @@
+{
+	"story": "kurs_01",
+	"lines": [
+		{
+			"who": "Lena",
+			"text": "Herr Schulz braucht eine Karte und ein Wörterbuch? Hmm, ich habe keine Karte und kein Wörterbuch. (Nemám mapu ani slovník.) Frag Frau Brandt in der Bibliothek! (Zeptej se paní Brandtové v knihovně!)",
+			"say": "Herr Schulz braucht eine Karte und ein Wörterbuch? Hmm, ich habe keine Karte und kein Wörterbuch. Frag Frau Brandt in der Bibliothek!"
+		},
+		{
+			"who": "Lena",
+			"text": "Der Deutschkurs beginnt gleich! (Kurz němčiny hned začne!) Und vergiss das Vokabelheft nicht! (A nezapomeň na slovníček!)",
+			"say": "Der Deutschkurs beginnt gleich! Und vergiss das Vokabelheft nicht!"
+		},
+		{
+			"who": "Lena",
+			"text": "Die Bibliothek ist dort, das große Haus! (Knihovna je tamhle, ten velký dům!)",
+			"say": "Die Bibliothek ist dort, das große Haus!"
+		},
+		{
+			"who": "Lena",
+			"text": "Hallo! Ich heiße Lena. Und das ist Paul, mein Bruder. Wie heißt du? (Jak se jmenuješ?)",
+			"say": "Hallo! Ich heiße Lena. Und das ist Paul, mein Bruder. Wie heißt du?"
+		},
+		{
+			"who": "Lena",
+			"text": "Hihi, nein! Na otázku „Wie heißt du?“ řekni své jméno: „Ich heiße …“",
+			"say": "Hihi, nein! Wie heißt du? Ich heiße …"
+		},
+		{
+			"who": "Lena",
+			"text": "Freut mich! (Těší mě!) Du bist neu in Lindenberg, oder? Heute beginnt der Deutschkurs für Kinder in der Bibliothek, bei Herrn Schulz. (Dnes začíná kurz němčiny pro děti v knihovně, u pana Schulze.) Und schau: Dort bei der Lampe liegt ein Vokabelheft für den Kurs! (Tamhle u lampy leží slovníček pro kurz!)",
+			"say": "Freut mich! Du bist neu in Lindenberg, oder? Heute beginnt der Deutschkurs für Kinder in der Bibliothek, bei Herrn Schulz. Und schau: Dort bei der Lampe liegt ein Vokabelheft für den Kurs!"
+		},
+		{
+			"who": "Paul",
+			"text": "Lampe, Lampe! Das ist eine Lampe! Hihi!",
+			"say": "Lampe, Lampe! Das ist eine Lampe! Hihi!"
+		},
+		{
+			"who": "Paul",
+			"text": "Hallo! Ich bin Paul. Ich bin sechs! Was ist das? (Co je to?) *Paul ukazuje na pouliční lampu.*",
+			"say": "Hallo! Ich bin Paul. Ich bin sechs! Was ist das?"
+		},
+		{
+			"who": "Paul",
+			"text": "Nein, nein! Lena sagt: die Lampe. Takže: eine Lampe! (die → eine)",
+			"say": "Nein, nein! Lena sagt: die Lampe. Eine Lampe!"
+		},
+		{
+			"who": "Paul",
+			"text": "Ja! Eine Lampe! Super! *Paul se směje a tleská.*",
+			"say": "Ja! Eine Lampe! Super!"
+		},
+		{
+			"who": "Frau Winter",
+			"text": "Viel Spaß im Deutschkurs! (Ať tě kurz baví!) Und grüß Herrn Schulz von mir! (A pozdravuj ode mě pana Schulze!)",
+			"say": "Viel Spaß im Deutschkurs! Und grüß Herrn Schulz von mir!"
+		},
+		{
+			"who": "Frau Winter",
+			"text": "Ah, hallo! Du bist das Kind von nebenan, aus Tschechien! (Ty jsi to dítě od vedle, z Česka!) Brauchst du etwas? (Potřebuješ něco?)",
+			"say": "Ah, hallo! Du bist das Kind von nebenan, aus Tschechien! Brauchst du etwas?"
+		},
+		{
+			"who": "Frau Winter",
+			"text": "Hihi! „Du“ sage ich zu Kindern. (Já říkám „du“ dětem.) Dospělým se vyká: „Haben Sie …?“",
+			"say": "Hihi! „Du“ sage ich zu Kindern. Haben Sie …?"
+		},
+		{
+			"who": "Frau Winter",
+			"text": "„Ein Karte“? Hmm, fast! Pozor: die Karte, takže eine Karte. Podívej se do slovníčku.",
+			"say": "Hmm, fast! Die Karte, eine Karte."
+		},
+		{
+			"who": "Frau Winter",
+			"text": "Ja, ich habe eine Karte! Ich wandere gern. (Ráda chodím na výlety.) Hier, bitte: eine Karte von Deutschland. Lindenberg ist hier, und Tschechien ist dort, rechts. (Lindenberg je tady a Česko je tamhle, vpravo.)",
+			"say": "Ja, ich habe eine Karte! Ich wandere gern. Hier, bitte: eine Karte von Deutschland. Lindenberg ist hier, und Tschechien ist dort, rechts."
+		},
+		{
+			"who": "Frau Winter",
+			"text": "Guten Tag! Ich bin Frau Winter, eure Nachbarin. (Jsem paní Winterová, vaše sousedka.) Ich sitze gern hier und lese. (Ráda tu sedím a čtu.)",
+			"say": "Guten Tag! Ich bin Frau Winter, eure Nachbarin. Ich sitze gern hier und lese."
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Du hast eine Karte und ein Wörterbuch. Super! Herr Schulz wartet im Kursraum. (Pan Schulz čeká v učebně.)",
+			"say": "Du hast eine Karte und ein Wörterbuch. Super! Herr Schulz wartet im Kursraum."
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Frau Winter hat eine Karte. Sie sitzt draußen auf der Bank. (Paní Winterová má mapu. Sedí venku na lavičce.)",
+			"say": "Frau Winter hat eine Karte. Sie sitzt draußen auf der Bank."
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Hallo! Brauchst du etwas? (Potřebuješ něco?)",
+			"say": "Hallo! Brauchst du etwas?"
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Oh, „du“? Zu Erwachsenen sagt man „Sie“. (Dospělým se říká „Sie“.) Zeptej se: „Haben Sie …?“",
+			"say": "Oh, „du“? Zu Erwachsenen sagt man „Sie“. Haben Sie …?"
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Eine Karte? Nein, ich habe keine Karte. Aber ich habe ein Wörterbuch. Brauchst du ein Wörterbuch?",
+			"say": "Eine Karte? Nein, ich habe keine Karte. Aber ich habe ein Wörterbuch. Brauchst du ein Wörterbuch?"
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Hmm, poslouchej pozorně: „keine Karte“ = žádná mapa. Mapu nemám, ale mám slovník (das Wörterbuch). A ten pan Schulz taky potřebuje, ne?",
+			"say": "Hmm, keine Karte."
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Bitte schön, ein Wörterbuch! (Tady máš slovník.) Und eine Karte hat Frau Winter. Sie sitzt draußen auf der Bank. (A mapu má paní Winterová. Sedí venku na lavičce.)",
+			"say": "Bitte schön, ein Wörterbuch! Und eine Karte hat Frau Winter. Sie sitzt draußen auf der Bank."
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Guten Tag! Ich bin Frau Brandt. Das ist die Bibliothek. (Tohle je knihovna.)",
+			"say": "Guten Tag! Ich bin Frau Brandt. Das ist die Bibliothek."
+		},
+		{
+			"who": "Frau Brandt",
+			"text": "Der Deutschkurs ist dort rechts, im Kursraum. (Kurz němčiny je tamhle vpravo, v učebně.)",
+			"say": "Der Deutschkurs ist dort rechts, im Kursraum."
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "So, wir beginnen! Was ist das? *Pan Schulz ukazuje na tabuli.*",
+			"say": "So, wir beginnen! Was ist das?"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Fast! Ale: die Tafel, takže eine Tafel. (die → eine)",
+			"say": "Fast! Die Tafel, eine Tafel."
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Nein, das ist kein Tisch! (To není stůl!) Tohle je velká zelená deska, na kterou se píše křídou.",
+			"say": "Nein, das ist kein Tisch!"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Richtig! Das ist eine Tafel. Und was ist das? *Ťuká na svůj stůl.*",
+			"say": "Richtig! Das ist eine Tafel. Und was ist das?"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Fast! Ale: der Tisch, takže ein Tisch. (der → ein)",
+			"say": "Fast! Der Tisch, ein Tisch."
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Nein, das ist keine Lampe! (To není lampa!) Na tomhle se píše a sedí se u toho.",
+			"say": "Nein, das ist keine Lampe!"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Sehr gut! Und jetzt eine Frage für dich: Hast du ein Heft? (Máš sešit?)",
+			"say": "Sehr gut! Und jetzt eine Frage für dich: Hast du ein Heft?"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Nicht ganz. Řekni „ne, nemám“: Nein, ich habe kein … – a das Heft, takže kein Heft. (das → kein, die → keine)",
+			"say": "Nicht ganz. Nein, ich habe kein … Das Heft, kein Heft."
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Kein Problem! Hier ist ein Heft für dich. Hör gut zu und schreib: die Frage, die Antwort. (Poslouchej dobře a piš: otázka, odpověď.)",
+			"say": "Kein Problem! Hier ist ein Heft für dich. Hör gut zu und schreib: die Frage, die Antwort."
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Oh, du bist wieder da! (Jsi zpátky!)",
+			"say": "Oh, du bist wieder da!"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Eine Karte von Deutschland! Wunderbar, danke! (Báječné, díky!) Und hast du auch ein Wörterbuch?",
+			"say": "Eine Karte von Deutschland! Wunderbar, danke! Und hast du auch ein Wörterbuch?"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Ich brauche eine Karte und ein Wörterbuch. Frag Frau Brandt in der Bibliothek! (Zeptej se paní Brandtové v knihovně!)",
+			"say": "Ich brauche eine Karte und ein Wörterbuch. Frag Frau Brandt in der Bibliothek!"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "In der Halle, dort! (V hale, tamhle!) Sie ist die Bibliothekarin. (Je to knihovnice.)",
+			"say": "In der Halle, dort! Sie ist die Bibliothekarin."
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Guten Tag! Ich bin Herr Schulz, der Lehrer. Du bist neu, oder? Wie heißt du? (Jak se jmenuješ?)",
+			"say": "Guten Tag! Ich bin Herr Schulz, der Lehrer. Du bist neu, oder? Wie heißt du?"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Freut mich! Und was lernst du hier? (A co se tu učíš?)",
+			"say": "Freut mich! Und was lernst du hier?"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Nein, nein, Herr Schulz bin ich! (Pan Schulz jsem já!) Řekni své jméno: „Ich heiße …“",
+			"say": "Nein, nein, Herr Schulz bin ich! Ich heiße …"
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Hm, nicht ganz. „Učím se němčinu“ se řekne: „Ich lerne Deutsch.“",
+			"say": "Hm, nicht ganz. Ich lerne Deutsch."
+		},
+		{
+			"who": "Herr Schulz",
+			"text": "Super! Aber oh nein: Für die Stunde brauche ich eine Karte und ein Wörterbuch. Ich habe keine Karte und kein Wörterbuch! (Na hodinu potřebuju mapu a slovník. Nemám mapu ani slovník!) Bitte frag Frau Brandt, die Bibliothekarin. (Zeptej se prosím paní Brandtové, knihovnice.)",
+			"say": "Super! Aber oh nein: Für die Stunde brauche ich eine Karte und ein Wörterbuch. Ich habe keine Karte und kein Wörterbuch! Bitte frag Frau Brandt, die Bibliothekarin."
+		},
+		{
+			"who": "Sofia",
+			"text": "Psst! Herr Schulz fragt dich! (Pan Schulz se tě ptá!)",
+			"say": "Psst! Herr Schulz fragt dich!"
+		},
+		{
+			"who": "Sofia",
+			"text": "Wir lernen zusammen Deutsch. Das ist super! (Učíme se spolu němčinu. To je super!)",
+			"say": "Wir lernen zusammen Deutsch. Das ist super!"
+		},
+		{
+			"who": "Sofia",
+			"text": "Hallo! Ich heiße Sofia. Ich komme aus Italien. (Jsem z Itálie.) Und du? Woher kommst du? (Odkud jsi?)",
+			"say": "Hallo! Ich heiße Sofia. Ich komme aus Italien. Und du? Woher kommst du?"
+		},
+		{
+			"who": "Sofia",
+			"text": "Hm? Odkud jsi, řekneš: „Ich komme aus …“ – a Česko je německy Tschechien.",
+			"say": "Hm? Ich komme aus … Tschechien."
+		},
+		{
+			"who": "Sofia",
+			"text": "Aus Tschechien! Cool! Ich bin auch neu hier. (Taky jsem tu nová.) Wir lernen zusammen Deutsch!",
+			"say": "Aus Tschechien! Cool! Ich bin auch neu hier. Wir lernen zusammen Deutsch!"
+		}
+	]
+}
