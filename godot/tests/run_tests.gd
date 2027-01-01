@@ -14,6 +14,7 @@ const StoryEditor = preload("res://scripts/editor_mode.gd")
 const Vocabulary = preload("res://scripts/vocabulary.gd")
 const ReviewMode = preload("res://scripts/review_mode.gd")
 const WordLists = preload("res://scripts/word_lists.gd")
+const Speech = preload("res://scripts/speech.gd")
 
 const SAMPLE := "res://stories/water_cycle.json"
 ## Play mode keeps its word notebook here during tests, not in the real one.
@@ -85,6 +86,8 @@ func _run() -> void:
 	await test_play_mode_words_and_quiz()
 	current = "test_review_from_the_menu_and_notebook"
 	await test_review_from_the_menu_and_notebook()
+	current = "test_listening_to_lines_and_words"
+	await test_listening_to_lines_and_words()
 	current = "test_editor_vocabulary_table"
 	await test_editor_vocabulary_table()
 	current = "test_play_mode_with_a_shared_list"
@@ -1314,3 +1317,55 @@ func test_editor_shared_word_lists() -> void:
 	editor.queue_free()
 	await _frames(1)
 	_clear_test_lists()
+
+
+func test_listening_to_lines_and_words() -> void:
+	var story: Dictionary = StoryData.load_file("res://stories/kurs_01.json")["story"]
+	var lena: Dictionary = story["characters"][0]
+	var wav := AudioStreamWAV.new()
+	wav.data = PackedByteArray()
+	wav.data.resize(44100)
+	Speech.index = {"Words\nder Tisch": "word.mp3", "Lena\nmissing": "missing.mp3"}
+	for entry in lena["lines"]:
+		Speech.index["Lena\n" + entry["text"]] = "line.mp3"
+	Speech.cache = {"line.mp3": wav, "word.mp3": wav}
+	var play = PlayMode.new()
+	play.setup(story)
+	root.add_child(play)
+	await process_frame
+	play._close_card()
+	var node = play.place_node.get_meta("entities")["character:" + lena["id"]]
+	play._talk({"kind": "character", "id": lena["id"], "node": node})
+	check(play.dialogue.listen_button.visible, "a recorded line has a Listen button")
+	check(not play.speech.player.playing, "nothing is said until the student asks")
+	var key := InputEventKey.new()
+	key.physical_keycode = KEY_L
+	key.pressed = true
+	play._unhandled_input(key)
+	check(play.speech.player.playing, "L says the line")
+	check(play.music.volume_db == PlayMode.QUIET_MUSIC_DB, "the music turns down")
+	play._end_talk()
+	check(not play.speech.player.playing, "ending the talk stops the voice")
+	check(play.music.volume_db == PlayMode.MUSIC_VOLUME_DB, "the music comes back")
+	var paul: Dictionary = story["characters"][1]
+	node = play.place_node.get_meta("entities")["character:" + paul["id"]]
+	play._talk({"kind": "character", "id": paul["id"], "node": node})
+	check(not play.dialogue.listen_button.visible, "a line without a recording has no button")
+	play._end_talk()
+	var word_button: Button = play.speech.word_button("der Tisch")
+	check(word_button != null, "a recorded word has a button")
+	word_button.free()
+	check(play.speech.word_button("die Tafel") == null, "another word has none")
+	var failed := [0]
+	play.speech.failed.connect(func(): failed[0] += 1)
+	play.speech.say("Lena", "missing")
+	check(failed[0] == 1 and not play.speech.player.playing, "a lost recording is reported")
+	play._quiz_vocabulary = [{"word": "der Tisch", "meaning": "stůl"}]
+	play.quiz_panel.start([{"prompt": "?", "word": "der Tisch", "meaning": "stůl", "options": ["a", "b"], "answer": 0, "entry": 0}])
+	check(play.quiz_panel.buttons.get_child_count() == 0, "the quiz doesn't offer the word before the answer")
+	play.quiz_panel.pick(1)
+	check(play.quiz_panel.buttons.get_child_count() == 2, "after the answer it can be heard")
+	play.queue_free()
+	await process_frame
+	Speech.index = null
+	Speech.cache = {}

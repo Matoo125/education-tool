@@ -1,0 +1,75 @@
+{
+	"wordlist": "deutsch_kurs_01",
+	"lines": [
+		{
+			"who": "Words",
+			"text": "der Tisch",
+			"say": "der Tisch"
+		},
+		{
+			"who": "Words",
+			"text": "der Lehrer",
+			"say": "der Lehrer"
+		},
+		{
+			"who": "Words",
+			"text": "die Tafel",
+			"say": "die Tafel"
+		},
+		{
+			"who": "Words",
+			"text": "die Lampe",
+			"say": "die Lampe"
+		},
+		{
+			"who": "Words",
+			"text": "die Karte",
+			"say": "die Karte"
+		},
+		{
+			"who": "Words",
+			"text": "die Frage",
+			"say": "die Frage"
+		},
+		{
+			"who": "Words",
+			"text": "die Antwort",
+			"say": "die Antwort"
+		},
+		{
+			"who": "Words",
+			"text": "das Heft",
+			"say": "das Heft"
+		},
+		{
+			"who": "Words",
+			"text": "das Vokabelheft",
+			"say": "das Vokabelheft"
+		},
+		{
+			"who": "Words",
+			"text": "das Wörterbuch",
+			"say": "das Wörterbuch"
+		},
+		{
+			"who": "Words",
+			"text": "haben",
+			"say": "haben"
+		},
+		{
+			"who": "Words",
+			"text": "lernen",
+			"say": "lernen"
+		},
+		{
+			"who": "Words",
+			"text": "Was ist das?",
+			"say": "Was ist das?"
+		},
+		{
+			"who": "Words",
+			"text": "Ich heiße …",
+			"say": "Ich heiße"
+		}
+	]
+}

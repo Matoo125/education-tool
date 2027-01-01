@@ -101,6 +101,9 @@ back the next day. When words are due, the menu and the notebook offer a short
 review (up to ten words, from every story). Extra practice on the same day
 doesn't put a review off.
 
+When a line or word has a recording, a Listen button (or L in a conversation)
+plays it, and the music turns down meanwhile. See "Speech" below.
+
 The left panel lists problems to fix before playing, such as doors that lead
 nowhere or a story with no ending. Play tries the story straight from the
 editor.
@@ -135,6 +138,33 @@ drums in `SONGS` in `scripts/make_music.py`, then:
 pip install numpy soundfile
 python3 scripts/make_music.py
 ```
+
+## Speech
+
+`scripts/make_speech.py` records German lines and words with ElevenLabs, once,
+as MP3 files. Nothing is sent to ElevenLabs while students play. So far only
+the texts for *Kurs 1* and its word list are prepared.
+
+```sh
+python3 scripts/make_speech.py --check         # check the texts, no network
+export ELEVENLABS_API_KEY=...
+python3 scripts/make_speech.py --list-voices   # then fill in speech/voices.json
+python3 scripts/make_speech.py --sample 5      # try a few lines
+python3 scripts/make_speech.py                 # record what's missing
+```
+
+- `speech/texts/` holds what is spoken for each text on screen: only the
+  German, without the Czech, stage directions or wrong examples. Student
+  replies aren't recorded, because some are wrong on purpose.
+- `speech/clips/` holds the recordings and `speech/clips.json` lists them. Texts
+  without a recording have no Listen button. Neither does a line that has been
+  edited since, so a student never hears something else than they read.
+- Someone who speaks German well should listen to every clip before students do.
+- ElevenLabs' free plan has no commercial licence and requires attribution.
+
+The clips aren't part of the web export. The page fetches each one from
+`speech/` beside it, so after a local export copy them there:
+`mkdir -p build/web/speech && cp godot/speech/clips/*.mp3 build/web/speech/`.
 
 ## Story files
 

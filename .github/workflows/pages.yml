@@ -75,6 +75,9 @@ jobs:
         run: |
           mkdir -p _site/stories
           godot --headless --path godot --export-release Web "$PWD/_site/stories/index.html"
+          # Recorded speech isn't in the export: the page fetches clips one by one.
+          mkdir -p _site/stories/speech
+          find godot/speech/clips -name '*.mp3' -exec cp -t _site/stories/speech {} +
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

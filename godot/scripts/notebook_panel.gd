@@ -15,6 +15,8 @@ signal import_requested
 
 ## Set by play mode on touch screens: bigger buttons.
 var touch := false
+## Plays recorded words; set by play mode.
+var speech
 var list: VBoxContainer
 var scroll: ScrollContainer
 var due_label: Label
@@ -154,6 +156,11 @@ func _word(entry: Dictionary) -> void:
 		mark.tooltip_text = "You got this word wrong in a quiz more often than right."
 		mark.mouse_filter = Control.MOUSE_FILTER_PASS
 		row.add_child(mark)
+	var listen: Button = speech.word_button(entry["word"]) if speech else null
+	if listen:
+		if touch:
+			listen.custom_minimum_size = Vector2(120, 56)
+		row.add_child(listen)
 	list.add_child(row)
 
 
